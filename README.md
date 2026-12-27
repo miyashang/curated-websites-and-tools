@@ -1,0 +1,2048 @@
+# Curated Websites and Tools
+
+A curated directory of useful websites, online tools, and digital resources for learning, productivity, creativity, research, and everyday tasks.
+
+## Contents
+
+- [Google Drive](#google-drive)
+- [Movies and TV](#movies-and-tv)
+- [Anime and Television](#anime-and-television)
+- [Books and Magazines](#books-and-magazines)
+- [Manga and Comics](#manga-and-comics)
+- [Music](#music)
+- [Software and Apps](#software-and-apps)
+- [Conversion and Editing](#conversion-and-editing)
+- [Games and Piano](#games-and-piano)
+- [Writing](#writing)
+- [Art and History](#art-and-history)
+- [Jobs and Remote Work](#jobs-and-remote-work)
+- [Selling Art and Design](#selling-art-and-design)
+- [Privacy and Communication](#privacy-and-communication)
+- [Calculations and Conversions](#calculations-and-conversions)
+- [Research and Learning](#research-and-learning)
+- [Documents and Utilities](#documents-and-utilities)
+- [Trackers and Directories](#trackers-and-directories)
+
+## Google Drive
+
+- [Movies](https://drive.google.com/drive/folders/1TDckZfKcngRefOLUMggSYve-KTZnsE3u) — A collection of films from different countries and eras.
+- [TV Series and Soap Operas](https://drive.google.com/drive/folders/1UXKmelWJFxr7-WtySHRxiah4DPeXp_Cu) — An archive of TV series, miniseries, soap operas and Asian dramas.
+- [Anime](https://drive.google.com/drive/folders/1wz55rzadv8MmbwzibSrDf7wV2P8w-BWp) — Anime collections organized by title.
+- [Animation](https://drive.google.com/drive/folders/1DX0oYyIOiN_4u4AtQx12Zck4FvJQVbIA) — Animated series and films.
+- [Music](https://drive.google.com/drive/folders/1ss5zWMtlLvUKv2nZXKU5R22CIJfELEGr) — Albums and tracks organized by artist.
+- [Marvel and DC Comics](https://drive.google.com/drive/folders/1SrhJm41EdkocyVUomA7vwYioqMU_P5Dv) — Superhero comic collections, including Captain Marvel.
+- [X-Men • General Collection](https://drive.google.com/drive/folders/1-0l8nxmAB20xCxYzxtkKdOmb0XVs4XpH) — Stories featuring the X-Men and other Marvel mutants.
+- [X-Men • Origins](https://drive.google.com/drive/folders/1xmoufLATxkW8wSpsE_u6fgWTPITAVk4c) — Origin stories for characters such as Cyclops, Colossus and Wolverine.
+- [X-Men • Publication Timeline](https://drive.google.com/drive/folders/1jv2hoj_hmbL9ezKIqtP91-6MVJ5wQBKJ) — X-Men stories organized by publication year.
+- [12,000 Kindle Books!](https://drive.google.com/drive/folders/1EoF3QomxBsoMTBGMEc_J5JW6r6cC-oCy?usp=drive_link) — An organized selection of Kindle books across a wide range of subjects.
+- [Older SENAI Study Guides](https://drive.google.com/drive/folders/1cidsj7wAg4iGMAvyVQtzg8pxL5D569ZS) — Study guides on automation, management, building electrical systems and more.
+- [Competitive Exam Materials](https://drive.google.com/drive/folders/1bZyXHZP8BZfxAARxOHR0eURaZ9R_Ducz?usp=drive_link) — A folder of core subjects for Brazilian competitive exams.
+- [Xand’s Drive](https://drive.google.com/drive/folders/1-DjHgdiNyeGXIAmPrzyk-JjLHEqCfcuV) — Several gigabytes of archived documents, with plenty of material for Brazil's EFOMM, ESA, EsPCEx and IME entrance exams.
+
+[↑ Back to contents](#contents)
+
+
+## Movies and TV
+
+- [Apollo D. Yagami’s Google Drive](https://drive.google.com/drive/folders/18oeYtjfbRipkgSVeIkNx66FGl03na5LR) — A Google Drive collection of manga translations, with more content planned.
+- [Tela Brasil](https://telabrasil.cultura.gov.br/) — Free public streaming of Brazilian cinema, including shorts, feature films, documentaries and animation.
+- [Tubi](https://tubitv.com/) — Free streaming with ads.
+- [Pluto TV](https://pluto.tv/) — Free live channels and on-demand movies with ads.
+- [LGBTFlix](https://vote.org.br/flix/) — Short films featuring LGBTQIA+ stories and characters.
+- [Libreflix](https://libreflix.org/) — A collaborative platform for independently produced films available for free distribution.
+- [NetMovies](https://www.netmovies.com.br/) — Free Brazilian movie and TV streaming with ads.
+- [Itaú Cultural Play](https://www.itauculturalplay.com.br/) — Film programs and curated selections of Brazilian cinema from Itaú Cultural.
+- [Porta Curtas](https://portacurtas.org.br/) — A catalog of Brazilian short films for research and viewing.
+- [Cine.ar Play](https://play.cine.ar/bienvenida/) — An Argentine platform for locally produced films and TV series.
+- [Cinemateca Brasileira](https://bcc.org.br/) — The Brazilian Cinematheque's collection of films and audiovisual documents.
+- [JustWatch Brasil](https://www.justwatch.com/br) — Shows where to watch movies and TV series in Brazil, with filters by price.
+- [Rakuten Viki](https://www.viki.com/) — Asian dramas and films with subtitles in several languages.
+- [OpenSubtitles](https://ai.opensubtitles.com/pt/search) — Search for subtitles by title and language.
+- [Cine Humberto Mauro](https://www.cinehumbertomauromais.com/) — Screenings at Cine Humberto Mauro and programs from FestCurtasBH.
+- [Universiflix](https://universiflix.wixsite.com/universiflix) — A student film catalog organized by category.
+- [Anarcoflix](https://docs.google.com/document/d/1SC91lQKvLacjrMg7P6eKI65puY2PUjkj6KwC45GswXs/edit) — An index of movies, TV series and books shared on Google Drive.
+- [Eu Amo Filmes Indianos](https://euamofilmesindianos.wixsite.com/filmesindianos) — A Portuguese-language site dedicated to Indian films.
+- [Cine Challo](https://cinechallo.weebly.com/) — A showcase for Indian cinema.
+- [Bollywood Online BR](https://bollywoodonlinebr.wixsite.com/bollywood-onlinebr) — A selection of Bollywood films for Brazilian viewers.
+- [Einthusan](https://einthusan.tv/intro/) — South Asian films in several languages.
+- [Aether](https://rentry.co/aetherdomains) — An alternative to the now-defunct P-Stream and its instances. Streams movies and TV series in 1080p, or up to 4K with a Febbox token, extension or custom proxy.
+- [Bcine](https://bcine.ru/) — Includes autoplay, a theme selector, a built-in player, live sports, synced favorites and an option to turn off ads in Settings.
+- [BluDV](https://bludv1.xyz/) — A selection of Blu-ray rips, including releases in 1080p, 3D or 4K.
+- [BRFLIX](https://brflix.lat/) — HD streaming for movies and TV series, with dubbed and subtitled versions. Releases are available in 1080p or 720p, with blockbusters also offered in Full HD.
+- [Catálogo BeTor](https://catalogo.betor.top/) — Find which aggregator has what you're looking for, including BluDv, Torrent dos Filmes and Comando.
+- [CinemaOS](https://cinemaos.live/) — Brazilian Portuguese subtitles for blockbusters and popular TV series, plus free IPTV channels.
+- [EZTV](https://eztvx.to/) — A file-sharing forum with plenty of seeders, though Brazilian Portuguese dubbing is often unavailable.
+- [FenixPlayerBOT](https://t.me/+kRrkPbcUMdgzOGU5) — A Telegram bot with over 16,000 movies and 2,500 TV series.
+- [OpenSubtitles](https://opensubtitles.com/) — A vast subtitle database with 2.6 billion words in 60 languages, covering virtually any movie or TV show.
+- [Polemic Filmes](https://t.me/polemicfilmes) — Watch major box-office hits without leaving Telegram.
+- [Pomfy](https://pomfy.online/) — Thousands of international and Brazilian movies and TV series in original and dubbed versions, always in the best available quality.
+- [Rede Torrent](https://redetorrent.com/) — An easy-to-use site with fast links and, in the author's view, the best audiovisual quality in Brazil.
+- [RIVO](https://rivo.st/) — Movies and TV series with multiple servers per title and automatic switching if one fails. Subtitles are available in several languages, including Portuguese.
+- [Seu Seriado](https://seuseriados.com/) — Watch some of the best TV series for free without signing up, with virtually no buffering.
+- [Stream Verde](https://streamverde.net/) — A site created by the team behind Steam Verde. Open to everyone, with soap operas, Asian dramas, TV series and films.
+- [uCinema](https://ucinema.so/) — A range of films from classics to blockbusters, with subtitles in multiple languages.
+- [1Waves](http://1flow.st/) — Movie and TV streaming up to 4K, with no pop-ups.
+- [4KHDHub](https://4khdhub.one/) — Direct downloads of movies and TV series up to 4K.
+- [7Movies](https://7movies.mn/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [Aether](https://aether.st/) — P-Stream-based movie and TV streaming with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [AniCine](https://anicine.live/) — Movie and TV streaming with no pop-ups.
+- [AnimeFillerList](https://animefillerlist.com/) — Movie and TV streaming.
+- [arc018](https://arc018.stream/) — Movie and TV streaming up to 1080p, with no pop-ups.
+- [ArrowTV](https://arrowtv.net/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [Atlantic](https://atlantic.st/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [Basement](https://basement.rest/) — P-Stream-based movie and TV streaming with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [Bazarr](https://bazarr.media/) — Search for and download subtitles.
+- [Best Series](https://bstsrs.in/) — Streaming for TV series and shows.
+- [Bikiniflix](https://bikiniflix.xyz/) — Movie and TV streaming up to 4K, with dual audio and external subtitles.
+- [BiliBili](https://bilibili.com/) — A video streaming platform.
+- [BingeBang](https://bingebang.sx/) — An aggregator of movie and TV streaming sources with up to 4K resolution, external subtitles and an option to disable ads.
+- [BingeClock](https://bingeclock.com/) — Movie and TV streaming.
+- [Catflix](https://catflix.mov/) — An aggregator of movie and TV streaming sources with up to 4K resolution, external subtitles and an option to disable ads.
+- [Chillflix](https://chillflix.lol/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [Cinejoy](https://cinejoy.pk/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [CineLite](https://cinelite.st/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio and an option to disable ads.
+- [Cno](https://cno.to/) — Movie and TV streaming up to 4K, with external subtitles and no pop-ups.
+- [Cuebox](https://cuebox.tv/) — An aggregator of movie and TV streaming sources with up to 4K resolution, external subtitles and an option to disable ads.
+- [Dailymotion](https://dailymotion.com/) — A video streaming platform.
+- [DDLBase](https://ddlbase.com/) — Direct downloads of movies and TV series up to 4K.
+- [Drama Day](https://dramaday.me/) — Direct downloads of movies and TV series.
+- [dulo](https://dulo.mov/) — An aggregator of movie and TV streaming sources with up to 4K resolution, external subtitles and an option to disable ads.
+- [EE3](https://ee3.me/) — Movie and TV streaming up to 1080p, with no pop-ups.
+- [Fireflix](https://fireflix4.pages.dev/) — Movie and TV streaming.
+- [Flixer](https://flixer.gd/) — An aggregator of movie and TV streaming sources with up to 1080p resolution and an option to disable ads.
+- [FlyStream](https://flystream.net/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [Ghostflix](https://ghostflix.st/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [Internet Archive](https://archive.org/details/moviesandfilms) — A classic film collection and audiovisual archive.
+- [Kodasusaka](https://kodasusaka.com/movies) — Movie and TV streaming.
+- [LE MOVIE](https://lemovie.site/) — Movie and TV streaming up to 4K, with dual audio and an option to disable ads.
+- [MeowTV](https://meowtv.ru/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio, external subtitles and an option to disable ads.
+- [MKV BASE](https://mkvbase.site/) — Direct downloads of movies and TV series up to 4K.
+- [MKVDrama](https://mkvdrama.net/) — Direct downloads of movies and TV series.
+- [moanatv.](https://moanatv.lfmx.app/beta) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [MovieParadise](https://movieparadise.org/) — Direct downloads of movies and TV series up to 4K.
+- [Movy](https://movy.sx/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [MST3K FOREVER-a-thon](https://youtube.com/@MST3K/streams) — Movie and TV streaming with rooms for watching together.
+- [NEPU](https://nepu.io/) — Movie and TV streaming up to 4K.
+- [Nexa](https://nexa.mov/) — An aggregator of movie and TV streaming sources with up to 4K resolution and no pop-ups.
+- [Nico Nico](https://nicovideo.jp/) — A video streaming platform.
+- [NOXX](https://noxx.gg/) — Streaming for TV series and shows.
+- [OK](https://ok.ru/video) — A video streaming platform.
+- [Plex](https://watch.plex.tv/) — Free movie and TV streaming with ads, up to 720p.
+- [PopcornMovies](https://popcornmovies.st/) — An aggregator of movie and TV streaming sources with up to 4K resolution, external subtitles and an option to disable ads.
+- [Primeshows](https://primeshows.org/) — Movie and TV streaming with an option to disable ads.
+- [Quality / Release Type Guide](https://reddit.com/r/Piracy/wiki/guides/video_quality_and_types_of_releases) — Movie and TV streaming.
+- [r/DownUnderTV](https://reddit.com/r/DownUnderTV) — Direct downloads of movies and TV series.
+- [RareFilmm](https://rarefilmm.com/) — Movie and TV streaming.
+- [RiffTrax Twitch](https://twitch.tv/rifftrax) — Movie and TV streaming with rooms for watching together.
+- [Rive](https://watch.corsflix.net/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [ShuttleTV](https://shuttletv.pk/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [Sleepy](https://sleepy.lat/) — An aggregator of movie and TV streaming sources with up to 4K resolution, external subtitles and no pop-ups.
+- [Spacedom](https://spacedom.live/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio and no pop-ups.
+- [SweetFox](https://sweetfox.st/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [The Library of Congress](https://loc.gov/film-and-videos) — A classic film collection and audiovisual archive.
+- [TungTube](https://media.tung.download/) — Movie and TV streaming up to 4K, with dual audio and no pop-ups.
+- [Ubu](https://ubu.com/film) — Movie and TV streaming.
+- [USNationalArchives](https://youtube.com/@USNationalArchives) — A classic film collection and audiovisual archive.
+- [VegaMovies](https://1vegamovies.baby/) — Direct downloads of movies and TV series up to 4K.
+- [Vimeo](https://vimeo.com/watch) — Movie and TV streaming.
+- [Vivarium](https://vivarium.st/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [VK](https://vkvideo.ru/) — A video streaming platform.
+- [Vumeto](https://vumeto.live/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [Way2Movies](https://way2movies.vip/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [WCO](https://wco.tv/) — Streaming for cartoons and animation.
+- [WhereYouWatch](https://reddit.com/r/movieleaks) — A release calendar for movies and TV series.
+- [XDMovies](https://xdmovies.com/) — Direct downloads of movies and TV series up to 4K.
+- [YouTube](https://youtube.com/) — A video streaming platform.
+- [ZetMoon](https://zetmoon.live/) — Movie and TV streaming with no pop-ups.
+- [Addic7ed](https://addic7ed.com/) — A movie and TV subtitle database with collaborative online translations in 18 languages.
+- [Cadê o Filme 7.0](https://t.me/+3j6I2jzuik1hMjgx) — A Telegram channel or bot for movies and TV series.
+- [Clube do Dual](https://clubedodual.com/index.php?app=core\&module=system\&controller=login) — A forum for sharing Brazilian Portuguese dubbing tracks. You can try requesting an invitation through our Lemmy group.
+- [Comando](https://comando1.com/) — A torrent site or index for movies and TV series.
+- [DashFlix](https://dashflix.top/) — A handpicked, varied selection of films.
+- [Donkey](https://donkey.to/) — Paid entertainment with movies and TV shows from around the world for a wide range of audiences.
+- [Doramogo](https://doramogo.net/) — Doramogo has streamed subtitled Asian dramas since February 2025. The site recommends enabling an ad blocker because the player displays third-party ads.
+- [Encontrei.me](https://encontre.me/) — Free movie and TV streaming.
+- [FilmeX](https://filmex.to/) — Watch your favorite shows and movies for free, with quick access.
+- [FshareTV](https://fsharetv.co/) — A streaming platform with a large collection of older movies, TV shows and animation.
+- [HDR Torrent](https://hdrtorrent.com/) — A torrent site or index for movies and TV series.
+- [Heartive](https://heartive.pages.dev/) — Explore a collection of new movies and web series.
+- [Kairou](https://kairou.space/) — A fast player with multiple HLS servers, Google Cast and AirPlay support, touch gestures on mobile and a clean interface without intrusive ads.
+- [KStream](https://kdesa.stream/) — Watch movies and TV series in your browser without signing up. Audio and subtitle options vary by source.
+- [Legendas.net](https://legendas.net/) — Search for and download movie and TV subtitles.
+- [Legendasdivx.pt](https://legendasdivx.pt/forum/ucp.php?mode=register) — Search for and download movie and TV subtitles.
+- [MemóriadaTV](https://memoriadatv.com/) — Preserved film and TV classics available to download through MEGA or Terabox. Support the site by donating or becoming a VIP member.
+- [NetCine](https://netcinex.si/) — Use nuMatrix to block third-party requests that serve malicious ads.
+- [PressPlayz](https://pressplay.top/) — A large collection of movies and episodes with exceptionally high-quality video and sound.
+- [Rive](https://rivestream.xyz/) — Watch all videos for free with fast access and no login or registration.
+- [Sem Torrent](https://semtorrent.com/) — A torrent site or index for movies and TV series.
+- [Starck Filmes](https://starckfilmes-v8.com/) — A torrent site or index for movies and TV series.
+- [SubDl](https://subdl.com/) — Search for and download movie and TV subtitles.
+- [Torrent dos Filmes](https://torrentdosfilmes-v2.xyz/) — A torrent site or index for movies and TV series.
+- [YassFlix](https://yassflix.net/) — Watch acclaimed TV series, movies, anime and documentaries for free.
+- [35mm](https://35mm.online/en) — A classic film collection and audiovisual archive.
+- [3DS Movies](https://rentry.co/FMHYB64) — Movie and TV streaming.
+- [3eyedraven](https://3eyedraven.watch/) — An aggregator of movie and TV streaming sources with up to 1080p resolution and an option to disable ads.
+- [4Movie](https://4movie.in/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio, external subtitles and an option to disable ads.
+- [Adult Swim](https://adultswim.com/videos) — Streaming for TV series and shows.
+- [Aloso](https://aloso.vercel.app/) — Movie and TV streaming with no pop-ups.
+- [AniChart](https://anichart.net/) — A release calendar for movies and TV series.
+- [Anilinks](https://anilinks.neocities.org/) — Movie and TV streaming.
+- [Anime Skip](https://anime-skip.com/) — Movie and TV streaming.
+- [ARTE](https://arte.tv/en) — Free movie and TV streaming with ads.
+- [asbplayer](https://app.asbplayer.dev/) — Search for and download subtitles.
+- [Asiaflix](https://asiaflix.net/) — Streaming for Asian dramas and other Asian productions.
+- [AsianCrush](https://asiancrush.com/) — Streaming for Asian dramas and other Asian productions.
+- [asstosrt-wasm](https://sorz.github.io/asstosrt-wasm) — Search for and download subtitles.
+- [Atom Central](https://atomcentral.com/) — A classic film collection and audiovisual archive.
+- [Audiovault](https://audiovault.net/) — Movie and TV streaming.
+- [AuroraScreen](https://aurorascreen.mov/) — Movie and TV streaming.
+- [Austrian Film Museum](https://filmmuseum.at/jart/prj3/filmmuseum/main.jart?rel=en) — A classic film collection and audiovisual archive.
+- [AV1Core](https://av1core.pages.dev/) — Direct downloads of movies and TV series up to 4K.
+- [AwardStreams](https://awardstreams.pages.dev/) — Streaming for TV series and shows.
+- [AZ Series](https://azseries.org/) — Streaming for TV series and shows.
+- [AZMovies](https://azmovies.to/) — Movie and TV streaming up to 1080p, with external subtitles.
+- [B98](https://b98.tv/home) — Streaming for cartoons and animation.
+- [Baked.live](https://baked.live/) — Movie and TV streaming with rooms for watching together.
+- [BBC iPlayer](https://bbc.co.uk/iplayer) — Free movie and TV streaming with ads.
+- [Bechdel Test](https://bechdeltest.com/) — Movie and TV streaming.
+- [Behind the Voice Actors](https://behindthevoiceactors.com/) — Movie and TV streaming.
+- [Best-MovieZ](https://best-moviez.ws/) — Direct downloads of movies and TV series up to 4K.
+- [BFIPlayer](https://player.bfi.org.uk/free) — A classic film collection and audiovisual archive.
+- [Bingeflix](https://bingeflix.tv/) — Movie and TV streaming.
+- [Bingr](https://bingr.st/home) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [Bowd](https://bowdtv.com/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio and no pop-ups.
+- [British Pathé](https://britishpathe.com/) — A classic film collection and audiovisual archive.
+- [BrokenSilenze](https://brokensilenze.net/) — Streaming for TV series and shows.
+- [BYUtv](https://byutv.org/) — Free movie and TV streaming with ads.
+- [CandleStream](https://candlestream.xyz/) — Movie and TV streaming with no pop-ups.
+- [Chicago Film Archives](https://chicagofilmarchives.org/) — A classic film collection and audiovisual archive.
+- [Chillnight](https://chillnight.cc/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio and external subtitles.
+- [CineBros](https://cinebros.net/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio, external subtitles and no pop-ups.
+- [CinebyTV](https://cinebytv.com/) — Movie and TV streaming.
+- [Cinefork](https://cinefork.net/) — P-Stream-based movie and TV streaming with up to 1080p resolution, dual audio, external subtitles and no pop-ups.
+- [Cinefy](https://cinefy.cc/) — A Telegram channel for downloading movies and TV series.
+- [CinemaCity](https://cinemacity.cc/) — Movie and TV streaming with dual audio and no pop-ups.
+- [Cinemata](https://cinemata.org/) — A classic film collection and audiovisual archive.
+- [Cinematheque](https://cinematheque.fr/henri/english) — A classic film collection and audiovisual archive.
+- [CineNest](https://cine-nest-nine.vercel.app/) — Movie and TV streaming with no pop-ups.
+- [cineruv](https://cineruv.website/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio, external subtitles and no pop-ups.
+- [Cineshine](https://cineshine.org/) — Movie and TV streaming with no pop-ups.
+- [Cinetaro](https://cinetaro.mov/) — Direct downloads of movies and TV series up to 4K.
+- [Cinetimes](https://cinetimes.org/en) — A classic film collection and audiovisual archive.
+- [Cineverse](https://streaming.cineverse.com/) — Free movie and TV streaming with ads.
+- [CineWave](https://watch.cinewave.qzz.io/) — Movie and TV streaming.
+- [Comvie](https://comvie.lol/) — Movie and TV streaming with no pop-ups.
+- [CondensedAudioCatalog](https://condensedaudiocatalog.com/) — Direct downloads of movies and TV series.
+- [Cyneva](https://cyneva.space/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and no pop-ups.
+- [cytube](https://cytu.be/) — Movie and TV streaming with rooms for watching together.
+- [DarkRoom](https://darkroom.film/) — Free movie and TV streaming with ads.
+- [DC Media List](https://docs.google.com/spreadsheets/d/1znGm7MswCG0yuRHSvyHDUuIdeNSS7DP-yWOEqKYTAIY/edit?gid=1873657259) — Movie and TV streaming.
+- [DisneyNOW](https://disneynow.com/) — Streaming for TV series and shows.
+- [DMT](https://dmtalkies.com/) — Movie and TV streaming.
+- [DownloadHub](https://d3.downloadhub.tw/) — Direct downloads of movies and TV series up to 4K.
+- [Downloads-Anymovies](https://downloads-anymovies.co/) — Movie and TV streaming up to 1080p.
+- [DownSub](https://downsub.com/) — Search for and download subtitles.
+- [DPAN](https://dpan.tv/) — Movie and TV streaming.
+- [DramaFren](https://dramafren.org/) — Streaming for Asian dramas and other Asian productions.
+- [Dramahood](https://dramahood.mom/) — Streaming for Asian dramas and other Asian productions.
+- [DramaHQ](https://dramahq.tv/) — Streaming for Asian dramas and other Asian productions.
+- [DramaNice](https://dramanice.boo/) — Streaming for Asian dramas and other Asian productions.
+- [DramaWiki](https://wiki.d-addicts.com/) — Movie and TV streaming.
+- [DuaFile](https://download.duafile.com/) — Movie and TV streaming.
+- [DVDeez](https://dvdeez.top/) — A torrent site for movies and TV series.
+- [DVIDS](https://defenceimagery.mod.uk/) — A classic film collection and audiovisual archive.
+- [Eastern European Movies](https://easterneuropeanmovies.com/) — A classic film collection and audiovisual archive.
+- [Eddvault](https://eddvault.notion.site/Eddvault-3b7700da57bd4d429b927c1733ccb772) — Streaming for cartoons and animation.
+- [elSubtitle](https://subtitleone.cc/) — Search for and download subtitles.
+- [European Film Gateway](https://europeanfilmgateway.eu/) — A classic film collection and audiovisual archive.
+- [Ev01](https://ev01.ws/) — Movie and TV streaming.
+- [Fandango](https://athome.fandango.com/content/browse/free) — Free movie and TV streaming with ads.
+- [Fanedit.org](https://fanedit.org/) — Direct downloads of movies and TV series.
+- [Fawesome](https://fawesome.tv/) — Free movie and TV streaming with ads.
+- [FilmFans](https://filmfans.org/) — Direct downloads of movies and TV series up to 4K.
+- [FilmGo](https://filmgo.live/) — Direct downloads of movies and TV series up to 1080p.
+- [Filmo](https://filmo.to/) — Movie and TV streaming up to 720p, with dual audio and no pop-ups.
+- [FilmsByTheYear](https://youtube.com/@FilmsbyTheYear/playlists) — A classic film collection and audiovisual archive.
+- [Filmzie](https://filmzie.com/) — Free movie and TV streaming with ads.
+- [Find Movie](https://find-movie.info/) — Movie and TV streaming.
+- [FishyStream](https://fishystream-app.pages.dev/) — Movie and TV streaming with no pop-ups.
+- [FlickChart](https://flickchart.com/) — Movie and TV streaming.
+- [FlixFusion](https://flixfusion.cyou/) — Movie and TV streaming.
+- [FlixHeaven](https://flixheaven.com/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio and an option to disable ads.
+- [FlixHouse](https://flixhouse.com/) — Free movie and TV streaming with ads.
+- [Flixtrz](https://flixtrz.com/) — Movie and TV streaming up to 720p, with dual audio and an option to disable ads.
+- [Flixvo](https://flixvo.fun/) — Movie and TV streaming with no pop-ups.
+- [Flyflix](https://flyflix.app/) — Movie and TV streaming with no pop-ups.
+- [FMFAU](https://fmfau.com/) — P-Stream-based movie and TV streaming with up to 1080p resolution, dual audio, external subtitles and no pop-ups.
+- [Forever Dreaming](https://transcripts.foreverdreaming.org/) — Movie and TV streaming.
+- [Found TV](https://watch.foundtv.com/) — Free movie and TV streaming with ads.
+- [frameXTV](https://framextv.fun/) — An aggregator of movie and TV streaming sources with up to 4K resolution and external subtitles.
+- [Free Movies](https://free-movies.to/) — Direct downloads of movies and TV series up to 4K.
+- [Free Official YT Cartoons](https://github.com/superlincoln953/Free-Official-Youtube-Content?tab=readme-ov-file) — Streaming for cartoons and animation.
+- [Free-Official-Youtube-Content](https://github.com/superlincoln953/Free-Official-Youtube-Content) — Free movie and TV streaming with ads.
+- [FunnierMoments](https://funniermoments.net/) — Streaming for cartoons and animation.
+- [Fusion Movies](https://www4.fusionmovies.to/) — Movie and TV streaming.
+- [GlobalShakespeares](https://globalshakespeares.mit.edu/) — Movie and TV streaming.
+- [GreyBox](https://greyboxtv.stream/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio and no pop-ups.
+- [HDclump](https://hdclump.com/) — Streaming for TV series and shows.
+- [HDEncode](https://hdencode.org/) — Direct downloads of movies and TV series up to 4K.
+- [HDHub4u](https://hdhub4u.fr/) — Direct downloads of movies and TV series up to 4K.
+- [HDToday](https://hdtoday.com.tr/) — Movie and TV streaming with no pop-ups.
+- [Heartive](https://heartivewatch.pages.dev/) — Movie and TV streaming with an option to disable ads.
+- [HindMoviez](https://hindmoviez.cafe/) — Direct downloads of movies and TV series up to 4K.
+- [Historic Films](https://historicfilms.com/) — A classic film collection and audiovisual archive.
+- [HISTORY](https://play.history.com/) — Streaming for TV series and shows.
+- [HiveX](https://hivex.stream/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [HollyMovieHD](https://yeshd.net/) — Movie and TV streaming up to 1080p.
+- [HomeMovies101](https://homemovies100.it/en) — Movie and TV streaming.
+- [HuntleyArchives](https://huntleyarchives.com/) — A classic film collection and audiovisual archive.
+- [HydraHD](https://hydrahd.com/) — Movie and TV streaming.
+- [IMAX Guide](https://143190.xyz/) — Movie and TV streaming.
+- [IMDb Link em All](https://greasyfork.org/en/scripts/17154-imdb-link-em-all) — A torrent site for movies and TV series.
+- [IMDb-Scout-Mod](https://greasyfork.org/en/scripts/407284) — Movie and TV streaming.
+- [IMFDB](https://imfdb.org/wiki/Main_Page) — Movie and TV streaming.
+- [Imperial War Museums](https://iwm.org.uk/) — A classic film collection and audiovisual archive.
+- [IndexSubtitle](https://indexsubtitle.cc/) — Search for and download subtitles.
+- [IndianCine](https://indiancine.ma/) — A classic film collection and audiovisual archive.
+- [Interactive Player](https://github.com/Eveep23/Interactive-Player) — Movie and TV streaming.
+- [Internet Movie Cars Database](https://imcdb.org/) — Movie and TV streaming.
+- [Japanese Animated Film Classics](https://animation.filmarchives.jp/index.html) — Streaming for cartoons and animation.
+- [JapaneseTorrents](https://japanesetorrents.wordpress.com/) — A torrent site for movies and TV series.
+- [JustSubtitles](https://justsubtitles.com/) — Search for and download subtitles.
+- [Kaizoku](https://kaizoku.site/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio and no pop-ups.
+- [Kanopy](https://kanopy.com/) — Free movie and TV streaming with ads.
+- [KatMovieHD](https://new.katmoviehd.top/) — Direct downloads of movies and TV series up to 4K.
+- [KimoiTV](https://kimoitv.com/) — Direct downloads of movies and TV series.
+- [KissAsian](https://kissasian.com.gr/) — Streaming for Asian dramas and other Asian productions.
+- [KissBae](https://kissbae.com/) — Streaming for Asian dramas and other Asian productions.
+- [KissKH](https://kisskh.ovh/) — Streaming for Asian dramas and other Asian productions.
+- [KissKH.dk](https://kisskh.dk/) — Streaming for Asian dramas and other Asian productions.
+- [KissNeo](https://kissneo.co/) — Streaming for Asian dramas and other Asian productions.
+- [KMMOVIES](https://kmmovies.shop/category/english) — Direct downloads of movies and TV series up to 4K.
+- [Koddo](https://koddo.to/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [Kofi](https://kofi.mov/) — An aggregator of movie and TV streaming sources with up to 720p resolution.
+- [Kontrast](https://kontrast.top/) — A torrent site for movies and TV series.
+- [Kosmi](https://app.kosmi.io/room/lobby) — Movie and TV streaming with rooms for watching together.
+- [Levidia](https://levidia.ch/) — Movie and TV streaming up to 720p.
+- [LightCone](https://lightcone.org/en) — Movie and TV streaming.
+- [Lightflix](https://lightflix.app/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [LIMA](https://li-ma.nl/) — Movie and TV streaming.
+- [LimeTorrents](https://limetorrents.fun/) — A torrent site for movies and TV series.
+- [LookMovie](https://lookmovie2.to/) — Movie and TV streaming with external subtitles and no pop-ups.
+- [M-Zone](https://m-zone.cc/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio, external subtitles and no pop-ups.
+- [M4uHD](https://m4uhd.vip/) — Movie and TV streaming up to 1080p, with no pop-ups.
+- [Mapple](https://mapple.fun/) — An aggregator of movie and TV streaming sources with up to 4K resolution and external subtitles.
+- [MCU Order](https://aaronperris.com/mcu) — Movie and TV streaming.
+- [Medeberiya](https://medeberiya.net/) — Direct downloads of movies and TV series up to 4K.
+- [MegaCartoons](https://megacartoons.net/) — Streaming for cartoons and animation.
+- [Meowly](https://meowly.qzz.io/) — Movie and TV streaming.
+- [MilkBox](https://milkbox.fyi/) — Movie and TV streaming with no pop-ups.
+- [mkv-extract](https://qgustavor.github.io/mkv-extract) — Search for and download subtitles.
+- [MkvDefaultTrackChanger](https://mkvdefaulttrackchanger.pages.dev/) — Search for and download subtitles.
+- [Moonflix](https://moonflix.website/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio and no pop-ups.
+- [MotionBox](https://omega.gg/MotionBox) — A video streaming platform.
+- [mov-cli](https://mov-cli.github.io/) — Direct downloads of movies and TV series.
+- [Movi47](https://movi47.site/) — An aggregator of movie and TV streaming sources with up to 4K resolution and dual audio.
+- [Movie Night](https://movienig.ht/) — An aggregator of movie and TV streaming sources with up to 1080p resolution and an option to disable ads.
+- [Movie Vector Map](https://mikeyguinness.com/movies) — A movie and TV discovery and recommendation tool.
+- [Movie-Locations](https://movie-locations.com/) — Movie and TV streaming.
+- [MovieBox](https://movieboxonline.net/) — Movie and TV streaming up to 1080p, with no pop-ups.
+- [MovieCommentaries](https://youtube.com/@moviecommentaries) — Movie and TV streaming.
+- [MovieNerds](https://movienerds.site/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio and no pop-ups.
+- [Moviepire](https://moviepire.ru/) — Movie and TV streaming.
+- [MoviePooper](https://moviepooper.com/) — Movie and TV streaming.
+- [Movies Ni Pipay](https://moviesnipipay.me/) — Direct downloads of movies and TV series up to 1080p.
+- [Movies To Watch](https://moviestowatch.top/) — Movie and TV streaming with no pop-ups.
+- [MSearch](https://msearch.vercel.app/) — A torrent site for movies and TV series.
+- [MultiShows](https://multishows.top/) — Direct downloads of movies and TV series up to 4K.
+- [MyAsianTV](https://myasiantv.com.bz/) — Streaming for Asian dramas and other Asian productions.
+- [MyRM](https://myrunningman.com/) — Streaming for TV series and shows.
+- [Naijavault](https://naijavault.com/) — Direct downloads of movies and TV series up to 720p.
+- [National Film Archive of Japan](https://meiji.filmarchives.jp/) — A classic film collection and audiovisual archive.
+- [National Film Preservation Foundation](https://filmpreservation.org/preserved-films/screening-room) — A classic film collection and audiovisual archive.
+- [NetPlay](https://netplayz.icu/) — An aggregator of movie and TV streaming sources with up to 1080p resolution and external subtitles.
+- [nfb.ca](https://nfb.ca/) — A classic film collection and audiovisual archive.
+- [Nflix](https://nflixtv.cc/) — An aggregator of movie and TV streaming sources with up to 4K resolution, external subtitles and no pop-ups.
+- [NFSA](https://nfsa.gov.au/) — A classic film collection and audiovisual archive.
+- [NGA Taonga](https://ngataonga.org.nz/search-use-collection/search) — A classic film collection and audiovisual archive.
+- [nKiri](https://thenkiri.com/) — Direct downloads of movies and TV series up to 720p.
+- [NLS](https://nls.uk/) — A classic film collection and audiovisual archive.
+- [No-Laughing Batsu Game List](https://redd.it/2fgm9p) — Streaming for TV series and shows.
+- [NontonFlix](https://nontonflix.com/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio, external subtitles and no pop-ups.
+- [Northern Ireland Screen](https://ifiarchiveplayer.ie/) — A classic film collection and audiovisual archive.
+- [NOVA](https://novahd.cc/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio and no pop-ups.
+- [NUUH](https://nuuh.lat/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio and no pop-ups.
+- [Nxsha](https://web.nxsha.app/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio and external subtitles.
+- [odysee](https://odysee.com/) — A video streaming platform.
+- [OlaMovies](https://olamovies.dad/) — Direct downloads of movies and TV series up to 4K.
+- [Old Timey Computer Show](https://otcs.minuspoint.com/schedule.html) — A classic film collection and audiovisual archive.
+- [OnDemandChina](https://ondemandchina.com/) — Streaming for Asian dramas and other Asian productions.
+- [OnionPlay](https://onionplay.ae/) — Movie and TV streaming up to 1080p.
+- [Pahe](https://pahe.ink/) — Direct downloads of movies and TV series up to 4K.
+- [Parade TV](https://taylor.fyi/parade) — Streaming for TV series and shows.
+- [PeerTube](https://joinpeertube.org/) — A video streaming platform.
+- [PhonoFilm](https://phonofilm.cc/) — A Telegram channel for downloading movies and TV series.
+- [PirateXplay](https://piratexplay.cc/home) — Streaming for cartoons and animation.
+- [Platfo Filmo](https://filmo.platfo.es/pages/home) — A classic film collection and audiovisual archive.
+- [Play4u](https://play4u.org/) — Movie and TV streaming up to 1080p, with dual audio and no pop-ups.
+- [Playary](https://playary.com/) — Free movie and TV streaming with ads.
+- [PopcornFlix](https://popcornflix.com/) — Free movie and TV streaming with ads.
+- [PrimeWire](https://primewire.mov/) — Movie and TV streaming up to 1080p.
+- [PSArips](https://psarips.is/) — Direct downloads of movies and TV series up to 4K.
+- [psp-tv](http://sync.coconono.org/) — Movie and TV streaming with rooms for watching together.
+- [Public Domain Movie Torrents](https://publicdomaintorrents.info/) — A torrent site for movies and TV series.
+- [Public Domain Movies](https://publicdomainmovie.net/) — A classic film collection and audiovisual archive.
+- [Q62](https://q62flix.ws/) — Movie and TV streaming up to 1080p, with dual audio and no pop-ups.
+- [r/Animepiracy Wiki](https://thewiki.moe/) — Movie and TV streaming.
+- [r/Panelshow](https://reddit.com/r/panelshow) — Streaming for TV series and shows.
+- [RARBGLite](https://rarbglite.github.io/) — A torrent site for movies and TV series.
+- [RareDoramas](https://raredoramas.com/) — Direct downloads of movies and TV series.
+- [React.tv](https://react.tv/) — Movie and TV streaming with rooms for watching together.
+- [Red Bull TV](https://redbull.tv/) — Streaming for TV series and shows.
+- [Reeflix](https://reeflix.st/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and an option to disable ads.
+- [Reelby](https://reelby.st/) — An aggregator of movie and TV streaming sources with up to 4K resolution, external subtitles and no pop-ups.
+- [RetroFlix](https://retroflix.org/) — A classic film collection and audiovisual archive.
+- [RetroStrange](https://retrostrange.com/) — Movie and TV streaming with rooms for watching together.
+- [RidoMovies](https://ridomovie.to/) — Movie and TV streaming up to 1080p, with external subtitles.
+- [RLSXTVT](https://rlsxtvt.icu/) — Direct downloads of movies and TV series up to 4K.
+- [Rohesia Hamilton Metcalfe](https://panix.com/~hamiltro/links) — Movie and TV streaming.
+- [Roku](https://therokuchannel.roku.com/) — Free movie and TV streaming with ads.
+- [Rumble](https://rumble.com/) — A video streaming platform.
+- [RunPee](https://runpee.com/) — Movie and TV streaming.
+- [RussianFilmHub](https://russianfilmhub.com/) — A classic film collection and audiovisual archive.
+- [rutube](https://rutube.ru/) — A video streaming platform.
+- [Screenscape](https://screenscape.me/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio and external subtitles.
+- [SearchMoviesBot](https://t.me/SearchMoviesBot) — A Telegram channel for downloading movies and TV series.
+- [SeriesVault](https://seriesvault.win/) — Direct downloads of movies and TV series up to 1080p.
+- [SFBTV](https://diva.sfsu.edu/collections/sfbatv) — Streaming for TV series and shows.
+- [ShareBB](https://sharebb.me/) — Direct downloads of movies and TV series up to 4K.
+- [Shout! TV](https://shout-tv.com/) — Free movie and TV streaming with ads.
+- [ShowBox](https://showbox.media/) — Movie and TV streaming up to 4K, with dual audio, external subtitles and no pop-ups.
+- [Shrooms](https://shrooms.llc/) — An aggregator of movie and TV streaming sources with up to 4K resolution, external subtitles and no pop-ups.
+- [Sling](https://watch.sling.com/) — Free movie and TV streaming with ads.
+- [Smashystream](https://smashystream.xyz/) — An aggregator of movie and TV streaming sources with up to 1080p resolution and external subtitles.
+- [SolidarityCinema](https://solidaritycinema.com/) — Direct downloads of movies and TV series up to 1080p.
+- [SPELUNKR](https://spelunkr.tv/) — Movie and TV streaming with rooms for watching together.
+- [Sprocket School](https://sprocketschool.org/wiki/Main_Page) — Movie and TV streaming.
+- [srrextra](https://github.com/srrDB/srrextra) — A torrent site for movies and TV series.
+- [SSR Movies](https://ssrmovies.blue/) — Direct downloads of movies and TV series up to 4K.
+- [StagaTV](https://stagatv.com/) — Direct downloads of movies and TV series.
+- [Starring the Computer](https://starringthecomputer.com/) — Movie and TV streaming.
+- [Stellar](https://stellar.rip/) — An aggregator of movie and TV streaming sources with up to 4K resolution, external subtitles and no pop-ups.
+- [Stiftung imai](https://stiftung-imai.de/) — A classic film collection and audiovisual archive.
+- [StreameX](https://streamex.ws/) — Movie and TV streaming with no pop-ups.
+- [StreamingUnity](https://streamingunity.day/) — Movie and TV streaming up to 720p, with dual audio and no pop-ups.
+- [StreamWatch](https://streamwatch.online/) — P-Stream-based movie and TV streaming with up to 1080p resolution and external subtitles.
+- [Subs4Free](https://subs4free.info/) — Search for and download subtitles.
+- [SubSL](https://subsl.top/) — Movie and TV streaming up to 1080p.
+- [SubsLikeScript](https://subslikescript.com/) — Movie and TV streaming.
+- [Subtitle Cat](https://subtitlecat.com/) — Search for and download subtitles.
+- [SuperCartoons](https://supercartoons.net/) — Streaming for cartoons and animation.
+- [SvStream](https://svstream.cc/) — An aggregator of movie and TV streaming sources with up to 4K resolution, external subtitles and an option to disable ads.
+- [Tape](https://github.com/tapexyz/tape) — A video streaming platform.
+- [TaroFlix](https://taroflix.net/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio and an option to disable ads.
+- [Taskmaster](https://rentry.co/bbbr4cfr) — Streaming for TV series and shows.
+- [TexasArchive](https://texasarchive.org/) — A classic film collection and audiovisual archive.
+- [TFPDL](https://tfpdl.se/category/movies) — Direct downloads of movies and TV series up to 4K.
+- [The Classic Movies](https://the-classic-movies.com/) — A classic film collection and audiovisual archive.
+- [The Silent Library](https://thesilentlibrary.com/) — Streaming for TV series and shows.
+- [The Travel Film Archive](https://travelfilmarchive.com/) — A classic film collection and audiovisual archive.
+- [TheIntroDB](https://theintrodb.org/) — Movie and TV streaming.
+- [ThugTV](https://thugtv.cc/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio and an option to disable ads.
+- [TodayTVSeries](https://todaytvseries1.com/) — Direct downloads of movies and TV series up to 1080p.
+- [TokyVideo](https://tokyvideo.com/) — A video streaming platform.
+- [Tonitrus](https://tonitrus.online/) — An aggregator of movie and TV streaming sources with up to 4K resolution, external subtitles and no pop-ups.
+- [Toonami Aftermath](https://toonamiaftermath.com/) — Movie and TV streaming with rooms for watching together.
+- [ToonTales](https://toontales.net/) — Streaming for cartoons and animation.
+- [TorrentSurf](https://torrentsurf.to/) — A torrent site for movies and TV series.
+- [trace.moe](https://trace.moe/) — Movie and TV streaming.
+- [TranslatesSubtitles](https://translatesubtitles.com/) — Search for and download subtitles.
+- [TTN](https://watchttn.com/) — Movie and TV streaming with rooms for watching together.
+- [TV Shows](https://tvshows.ac/) — Direct downloads of movies and TV series up to 720p.
+- [TVARK](https://tvark.org/) — Movie and TV streaming.
+- [TVids](https://tvids.to/) — Movie and TV streaming.
+- [TVSBoy](https://tvsboy.com/) — Direct downloads of movies and TV series up to 720p.
+- [TvShows4Mobile](https://tvshows4mobile.org/) — Direct downloads of movies and TV series.
+- [TWC Classics](https://twcclassics.com/) — Streaming for TV series and shows.
+- [UHDMovies](https://modlist.in/?type=uhdmovies) — Direct downloads of movies and TV series up to 4K.
+- [ultimedia](https://ultimedia.com/) — A video streaming platform.
+- [Vanillo](https://vanillo.tv/) — A video streaming platform.
+- [VaughnLive](https://vaughn.live/browse/misc) — Movie and TV streaming with rooms for watching together.
+- [VaultPlayer](https://vaultplayer.co.uk/) — An aggregator of movie and TV streaming sources with up to 1080p resolution and no pop-ups.
+- [VersusMedia](https://watch.versusmedia.com/live-channel) — Movie and TV streaming with rooms for watching together.
+- [Vidbox](https://vidbox.wtf/) — Movie and TV streaming with no pop-ups.
+- [Videa](https://videa.hu/) — A video streaming platform.
+- [Video Dictionary](https://videodictionary.kwebpia.net/?m=Full_Movies) — Free movie and TV streaming with ads.
+- [VidPlay](https://vidplay.to/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, external subtitles and no pop-ups.
+- [VylaTube](https://yt.vyla.cc/) — Movie and TV streaming with no pop-ups.
+- [VyseTV](https://vysetv.cc/) — Direct downloads of movies and TV series up to 4K.
+- [Waploaded](https://films.waploaded.com/movie) — Direct downloads of movies and TV series up to 1080p.
+- [watch\_order](https://reddit.com/r/anime/wiki/watch_order) — Movie and TV streaming.
+- [watched](https://watched.cx/) — An aggregator of movie and TV streaming sources with up to 4K resolution, dual audio, external subtitles and no pop-ups.
+- [WatchOrbit](https://watchorbit.me/) — Movie and TV streaming.
+- [WatchSeries](https://watchseries.bar/) — Movie and TV streaming with an option to disable ads.
+- [WhatsatMovie](https://whatsatmovie.com/) — Movie and TV streaming.
+- [WheresTheJump?](https://wheresthejump.com/) — Movie and TV streaming.
+- [Willow](https://willowmovies.com/) — An aggregator of movie and TV streaming sources with up to 4K resolution.
+- [WithSubtitles](https://revoldiv.com/) — Search for and download subtitles.
+- [Wu Tang Collection](https://thewutangcollection.com/) — A classic film collection and audiovisual archive.
+- [YesMovie](https://ww1.yesmovies.ag/) — Movie and TV streaming up to 720p.
+- [yfanefa](https://yfanefa.com/) — A classic film collection and audiovisual archive.
+- [YifySubtitles](https://yifysubtitles.ch/) — Search for and download subtitles.
+- [Youflex](https://youflex.top/) — Movie and TV streaming with no pop-ups.
+- [Youplex](https://youplex.site/) — An aggregator of movie and TV streaming sources with up to 1080p resolution and dual audio.
+- [Youplex Torrents](https://youplex.cc/) — A torrent site for movies and TV series up to 4K.
+- [YOW.tv](https://yow.tv/) — Free movie and TV streaming with ads.
+- [YT Movies Multireddit](https://reddit.com/user/nbatman/m/streaming) — Free movie and TV streaming with ads.
+- [YTCH](https://ytch.tv/) — Movie and TV streaming with rooms for watching together.
+- [YTS](https://yts.pw/) — A torrent site for movies and TV series up to 4K.
+- [YukiSubs Guides](https://iamscum.wordpress.com/guides) — Search for and download subtitles.
+- [Zero1Cine](https://zero1cine.com/) — Movie and TV streaming.
+- [Zoryva X](https://zoryva.me/) — An aggregator of movie and TV streaming sources with up to 1080p resolution, dual audio and external subtitles.
+- [ZXCSTREAM](https://zxcstream.com/) — An aggregator of movie and TV streaming sources with up to 4K resolution, external subtitles and no pop-ups.
+
+[↑ Back to contents](#contents)
+
+
+## Anime and Television
+
+- [Crunchyroll](https://www.crunchyroll.com/pt-br/videos/new) — New anime episodes and movies, with language options depending on the title.
+- [Bungo Stray Dogs](https://bungosd.com/) — A Japanese-language series page with images, character profiles and episode information.
+- [TV Brasil](https://tvbrasil.ebc.com.br/) — Check the public broadcaster’s program schedule, news and airtimes.
+- [TV Brasil Play](https://play.ebc.com.br/) — Watch the broadcaster’s shows and series on demand.
+- [CazéTV](https://www.youtube.com/@CazeTV) — A YouTube channel for live sports, replays and highlights.
+- [IPTV Org](https://github.com/iptv-org/iptv) — A community repository of publicly accessible TV channel lists.
+- [VipoTV](https://vipotv.com/) — A guide to platforms for watching live TV channels.
+- [Olhos na TV](https://www.olhosnatv.com.br/) — Olhos na TV brings together channels you can watch in your browser.
+- [meuguia.TV](https://meuguia.tv/) — Browse TV schedules by channel and time.
+- [AutoM3U](https://autom3u.com/) — Create M3U playlists and see which channels are available.
+- [CrackStreams](https://crackstreams.fi/) — Check the schedule of live sports broadcasts.
+- [Algo Animes](https://t.me/algoanimes) — An anime streaming service and archive.
+- [Brazuca Play](https://telegra.ph/Brazuca-Community-09-13) — Live Brazilian and international soccer matches with Brazilian Portuguese commentary.
+- [BRFLIX TV](https://brflix.online/) — Live free-to-air and cable TV, sports and major events. Coverage includes Brazil's Série A and B, Copa do Brasil and Copa Libertadores.
+- [Dark Mahou](https://darkmahou.io/) — A Brazilian anime site offering free torrent downloads. The site recommends an ad blocker because of frequent malicious ads.
+- [HT Fórum](https://htforum.net/) — A general forum focused on TV where users share IPTV playlists. Popular threads with free playlists include 1, 2 and 3.
+- [Nyaa.si](https://nyaa.si/) — A resource for anime and Asian productions in Japanese, Mandarin, Cantonese and Korean.
+- [TV a Cabo](https://tvacabo.free.nf/) — Free-to-air and cable channels without intrusive ads.
+- [VK Video](https://m.vkvideo.ru/) — Full soccer match replays with Brazilian Portuguese commentary, without the risk of DMCA takedowns.
+- [1Max](https://1max.top/) — Replays and recordings of sporting events.
+- [Ani.pm](https://anipm.pk/) — Anime streaming with subtitled and dubbed options.
+- [Anidap](https://anidap.lol/) — Anime streaming with subtitled and dubbed options.
+- [AniLight](https://anilight.live/) — Anime streaming with subtitled and dubbed options.
+- [animepahe](https://animepahe.pw/) — Anime streaming with subtitled and dubbed options.
+- [AnimeX](https://animex.one/) — Anime streaming with subtitled and dubbed options.
+- [Anistream](https://anistream.one/) — Anime streaming with subtitled and dubbed options.
+- [AniXo](https://anixo.live/) — Anime streaming with subtitled and dubbed options.
+- [Aniyan](https://aniyan.to/) — Anime streaming with subtitled and dubbed options.
+- [AuraSports](https://aurasports.live/) — Live sports broadcasts.
+- [Basketball Video](https://basketball-video.com/) — Replays and recordings of sporting events.
+- [DaddyLive TV](https://daddylive.pk/) — Live TV channels in your browser.
+- [EasyWebTV](https://zhangboheng.github.io/Easy-Web-TV-M3u8/routes/tv.html) — Live TV channels in your browser.
+- [Famelack](https://famelack.com/) — Live TV channels in your browser.
+- [FullRaces](https://fullraces.com/) — Replays and recordings of sporting events.
+- [Gotaku](https://gotaku.to/) — Anime streaming with subtitled and dubbed options.
+- [Hayase](https://hayase.watch/) — A torrent site focused on anime.
+- [IPTVNator](https://4gray.github.io/iptvnator) — An IPTV playlist player.
+- [Miruro](https://miruro.to/) — Anime streaming with subtitled and dubbed options.
+- [MKissa](https://mkissa.to/) — Anime streaming with subtitled and dubbed options.
+- [Nascar Classics](https://classics.nascar.com/) — Replays and recordings of sporting events.
+- [NekoWatch](https://nekowatch.xyz/) — Anime streaming with subtitled and dubbed options.
+- [NTV](https://ntv.st/) — Live TV channels in your browser.
+- [Open TV](https://github.com/fredolx/open-tv) — An IPTV playlist player.
+- [PPV.ST](https://ppv.st/) — Live sports broadcasts.
+- [Re:ANIME](https://reanime.cz/) — Anime streaming with subtitled and dubbed options.
+- [SeaDex](https://seadex.moe/) — A torrent site focused on anime.
+- [SportsBite](https://sportsbite.org/) — Live sports broadcasts.
+- [StreamCorner](https://strmcrnr.st/) — Live sports broadcasts.
+- [StreamFree](https://strmfree.pk/) — Live sports broadcasts.
+- [Watch-Wrestling.eu](https://watch-wrestling.eu/) — Replays and recordings of sporting events.
+- [WeebTube](https://weebtube.cc/) — Anime streaming with subtitled and dubbed options.
+- [ynoTV](https://tbeezy.github.io/ynotvdoc) — An IPTV playlist player.
+- [Ace Stream User Interface](https://acestreamui.app/) — Connects to the Ace Stream engine on your device to find available sports streams. Watch in your browser, VLC or Ace Player.
+- [Ani-cli](https://github.com/pystardust/ani-cli) — A command-line tool similar to GoAnime, available in English for Windows and Linux.
+- [Anime Tosho](https://animetosho.org/) — An automated service that mirrors anime torrents for direct download.
+- [Anime Yabu](https://animeyabu.org/) — An anime streaming service and archive.
+- [AnimeDB](https://anidb.net/) — An international database of anime and subtitles in English and Japanese.
+- [AnimeOut](https://animeout.xyz/) — Anime downloads in 720p and 1080p.
+- [Animes Backup](https://t.me/+XyyvEwpjUxw4N2Vh) — An anime streaming service and archive.
+- [Animes Digital](https://animesdigital.org/) — An anime streaming service and archive.
+- [AnimesFHD](https://animesfhd.net/) — A Portuguese-language anime streaming site with a catalog organized by title, season and episode.
+- [AnimesIce](https://animesice.app/) — A Brazilian anime streaming site with good-quality video, automatically updated releases, custom lists and a built-in community.
+- [Animesonlinecc](https://animesonlinecc.to/) — An anime streaming service and archive.
+- [AniRena](https://anirena.com/) — A simple torrent tracker for anime, dramas and music.
+- [AniTube](https://anitube.news/) — An anime streaming service and archive.
+- [Anroll](https://anroll.cc/) — An anime streaming service and archive.
+- [Buffsports](https://buffsports.io/) — Live sports broadcasts over the internet.
+- [Central dos Animes](https://t.me/Centraldeanimes_Baltigo) — An anime streaming service and archive.
+- [ChauThanh](https://chauthanh.info/) — More than 5,000 TV series available to download for free.
+- [Simple IPTV Client for Kodi](https://kodi.tv/addons/omega/pvr.iptvsimple) — Easy to set up, though playback may buffer more often than with traditional IPTV providers.
+- [CXTV](https://cxtv.com.br/) — Live TV channels and programming over the internet.
+- [DattebayoBR](https://dattebayo-br.com/) — Watch mecha, tokusatsu and isekai in several resolutions. Ads are usually embedded in the video player to reduce the risk of malware.
+- [Erai-Raws](https://erai-raws.info/) — Scanlations in nearly every language, used as a source by several sites focused on seinen.
+- [F1Carreras](https://f1carreras.xyz/application) — A private tracker for motorsport fans, focused on streaming in Hi-Res, 4K UHD/HDR, HD and Full HD, as well as digital media sharing.
+- [Footballia](https://footballia.net/) — Footballia offers free full-match soccer replays. Matches become available 30 days after broadcast.
+- [Formulio](https://formulio.hayd.uk/) — Watch Formula 1 replays from the UK Sky Sports feed. Use the desktop version.
+- [Free TV](https://github.com/Free-TV/IPTV) — M3U playlists of free-to-air and copyright-free broadcasters from Brazil and around the world.
+- [FullFights](https://watchmmafull.com/) — Watch replays of UFC 317 and PFL fights.
+- [FullReplays](https://fullreplays.com/) — An international site for watching Premier League matches as soon as they end.
+- [Fute.plus](https://fute.plus/) — Live sports broadcasts over the internet.
+- [Futemax](https://futemax.luxe/) — Live sports broadcasts over the internet.
+- [GoAnime](https://goanime.fun/) — A terminal app written in Go that uses web scraping to download dubbed or subtitled anime in Brazilian Portuguese from other sites.
+- [Goyabu](https://goyabu.io/) — Browse a wide range of Japanese screen productions by genre and choose what to watch anytime, anywhere.
+- [Hi10 Anime](https://hi10anime.com/) — An anime streaming service and archive.
+- [Hinata Soul](https://hinatasoul.com/) — An anime streaming service and archive.
+- [InfoAnime](https://infoanime.com.br/) — Tracks Brazilian fansub and scanlation projects, focusing on tokusatsu, Asian dramas and manga.
+- [Iptv-Brasil-2025](https://github.com/Ramys/Iptv-Brasil-2023) — A large collection of free IPTV playlists.
+- [Kayoanime](https://kayoanime.com/) — An anime streaming service and archive.
+- [Mangás da Depressão](https://t.me/mangasdepressao) — An anime streaming service and archive.
+- [NBABite](https://nbabite.com/) — Live basketball broadcasts.
+- [New Reiwa](https://newreiwa.com/historia) — A fansub group for Ultraman tokusatsu and Japanese movies, succeeding NewZect and Perfect Zect.
+- [OnePlay](https://github.com/oneplayhd/oneplayhd.github.io) — An aggregator for sports TV channels and dubbed movies, usually free and ad-free.
+- [Pirata TV](https://piratatvs.com/) — Live TV channels and programming over the internet.
+- [Projeto AcgnX](https://share.acgnx.se/) — A tracker with more than 590,000 items and a Chinese-language interface.
+- [rutracker.org > Esportes](https://rutracker.org/forum/index.php?c=28) — A Russian-language sports subforum on RuTracker. Use a translator such as TWP for Firefox to browse torrents for the Summer and Winter Olympics, soccer, hockey, wrestling and more.
+- [Shakaw](https://tracker.shakaw.com.br/) — A private tracker. Join its Discord server for details.
+- [Sport Video](https://sport-video.org.ua/) — Soccer, NFL, NHL, NBA, MLB, NASCAR, UFC, Formula 1, IndyCar and DTM. Join the Telegram channel for additional content unavailable on the official portal.
+- [SportsHD](https://worldcupfootball.me/) — Live MMA, baseball, basketball, American football, hockey, NCAAF and NCAAM broadcasts.
+- [Sportsurge](https://sportsurge.net/) — Live MMA, boxing, motorsport, basketball, Portuguese soccer and hockey broadcasts.
+- [Tokyo Insider](https://tokyoinsider.com/) — An anime streaming service and archive.
+- [Tomato](https://tomatoanimes.com/watch?id=1089) — The homepage and desktop version are affected by a DMCA block. The app still works.
+- [Toonami](https://t.me/toonamibr) — An anime streaming service and archive.
+- [UniOtaku](https://tracker.uniotaku.com/) — A Brazilian private tracker for fansubbed anime, active since 2014.
+- [UP Novelas](https://upnovelas.com/) — Live TV channels and programming over the internet.
+- [Watch F1 Full](https://watchf1full.com/) — Free Formula 1 and MotoGP replays.
+- [#IPTV](https://app.hashtagiptv.com/) — An IPTV playlist player.
+- [123Wrestling](https://123wrestling.com/) — Replays and recordings of sporting events.
+- [1TUbe](https://1tube.org/live-tv) — Live TV channels in your browser.
+- [2Dhive](https://2dhive.com/) — Anime streaming with subtitled and dubbed options.
+- [9anime](https://9animstv.to/) — Anime streaming with subtitled and dubbed options.
+- [Ahdaf-Kooora](https://ahdaf-kooora.net/) — Replays and recordings of sporting events.
+- [AllTheBestFights](https://allthebestfights.com/) — Replays and recordings of sporting events.
+- [AllWrestling24](https://allwrestling24.com/) — Replays and recordings of sporting events.
+- [AniChan](https://anichan.to/) — Anime streaming with subtitled and dubbed options.
+- [Aniclover](https://aniclover.cc/) — Anime streaming with subtitled and dubbed options.
+- [AniconforAnilist](https://github.com/EnArvy/AniconforAnilist) — Direct anime downloads.
+- [AniDL](https://anidl.org/) — Direct downloads of subtitled and dubbed anime.
+- [Anify](https://anify.to/) — Anime streaming with subtitled and dubbed options.
+- [AniGato](https://anigato.lol/) — Anime streaming with subtitled and dubbed options.
+- [AniHQ](https://anihq.cc/) — Anime streaming with subtitled and dubbed options.
+- [Anikage](https://anikage.cc/) — Anime streaming with subtitled and dubbed options.
+- [Anikin](https://github.com/jerry08/Anikin) — An app for watching anime.
+- [Anikura](https://anikura.club/) — Anime streaming with subtitled and dubbed options.
+- [Anime Nexus](https://anime.nexus/) — Anime streaming with subtitled and dubbed options.
+- [Anime Tosho](https://animetosho.net/) — Direct downloads of subtitled and dubbed anime.
+- [anime-dl](https://github.com/gabelluardo/anime-dl) — Direct anime downloads.
+- [Anime-Sharing](https://anime-sharing.com/) — Direct downloads of subtitled and dubbed anime.
+- [Anime2Enjoy](https://anime2enjoy.com/) — Direct anime downloads.
+- [anime7.download](https://anime7.download/) — Direct anime downloads.
+- [AnimeDex](https://animedex.fun/) — Anime streaming with subtitled and dubbed options.
+- [AnimeKhor](https://animekhor.org/) — Anime streaming.
+- [AnimeOnsen](https://animeonsen.xyz/) — Anime streaming up to 720p.
+- [AnimeParadise](https://animeparadise.moe/) — Anime streaming with subtitled and dubbed options.
+- [AnimeSalt](https://animesalt.cx/) — Direct downloads of subtitled and dubbed anime.
+- [AnimeStream](https://anime.uniquestream.net/) — Anime streaming.
+- [animeTVplus](https://animetvplus.xyz/) — Anime streaming with subtitled and dubbed options.
+- [Animevilla](https://animevilla.org/az-list) — Direct downloads of subtitled and dubbed anime.
+- [AnimeXin](https://animexin.dev/) — Anime streaming.
+- [animeY](https://animey.to/) — Anime streaming with subtitled and dubbed options.
+- [AnimoTVSlash](https://animotvslash.org/) — Anime streaming with subtitled and dubbed options.
+- [Aniraku](https://aniraku.tech/) — Anime streaming with subtitled and dubbed options.
+- [AniSnatch](https://anisnatch.cz/) — Anime streaming with subtitled and dubbed options.
+- [AniZone](https://anizone.to/) — Anime streaming.
+- [anv](https://anv.to/) — Anime streaming with subtitled and dubbed options.
+- [AnymeX](https://anymex.vercel.app/) — An app for watching anime.
+- [Archive Wrestling](https://archive.org/details/wrestlingtelevision?sort=date) — Replays and recordings of sporting events.
+- [Awesome IPTV](https://github.com/iptv-org/awesome-iptv) — An IPTV tool or playlist.
+- [bAnime](https://banime.top/) — Anime streaming with subtitled and dubbed options.
+- [BasketballReplays](https://basketballreplays.net/) — Replays and recordings of sporting events.
+- [BINTV](https://bintv.app/) — Live sports broadcasts.
+- [CaberNetwork](https://cabernetwork.github.io/) — An IPTV tool or playlist.
+- [Chiby](https://animechiby.com/) — Direct anime downloads.
+- [CKSub](https://donghua4k.net/) — Anime streaming.
+- [Classic Sports Fanatic](https://youtube.com/@classicsportsfanatic7183/playlists) — Replays and recordings of sporting events.
+- [CMVTV](https://cmv-tv.pages.dev/) — Live sports broadcasts.
+- [CricHD](https://crichd.es/) — Live sports broadcasts.
+- [Crimson Subs](https://crimsonfansubs.com/) — Anime streaming.
+- [CXtv](https://cxtvlive.com/) — Live TV channels in your browser.
+- [DaddyLiveHD](https://daddylive.mov/) — Live sports broadcasts.
+- [DonghuaStream](https://donghuastream.org/) — Anime streaming.
+- [election.run](https://election.run/) — Live TV channels in your browser.
+- [Enma](https://enma.lol/) — Anime streaming with subtitled and dubbed options.
+- [EverythingMoe](https://everythingmoe.com/) — Anime streaming.
+- [F1 Live](https://flive.st/) — Live sports broadcasts.
+- [FalconStreams](https://falconstreams.st/) — Live sports broadcasts.
+- [Fansub Cartel](https://index.fansubcar.tel/) — A torrent site focused on anime.
+- [Fantastic Soda](https://fantasticsoda.com/) — Live sports broadcasts.
+- [FCTV33](https://fctv33go.quest/) — Live sports broadcasts.
+- [FootballOrigin](https://footballorgin.com/) — Replays and recordings of sporting events.
+- [FreeF1](https://freef1.online/) — Live sports broadcasts.
+- [FreeTVGarden](https://freetvgarden.com/) — Live TV channels in your browser.
+- [FSL](https://freestreams-live1k.pk/) — Live sports broadcasts.
+- [Full90](https://full90.org/) — Live sports broadcasts.
+- [FullMatchShows](https://fullmatchshows.com/) — Replays and recordings of sporting events.
+- [Global Free TV](https://globalfreetv.com/) — Live TV channels in your browser.
+- [Guide TV](https://guidetv.live/) — Live sports broadcasts.
+- [GuruXsports](https://gurux.sportsguru.st/) — Live sports broadcasts.
+- [HinataTV](https://hinatatv.site/) — Anime streaming.
+- [HooFoot](https://hoofoot.net/) — Replays and recordings of sporting events.
+- [IPTV Check](https://github.com/peterpt/IPTV-CHECK) — An IPTV tool or playlist.
+- [IPTV Community](https://iptv.community/) — An IPTV tool or playlist.
+- [IPTV Player](https://iptvplayer.stream/) — An IPTV playlist player.
+- [IPTV Player](https://iptv-player.me/) — An IPTV playlist player.
+- [IPTV Surf](https://iptv.surf/) — An IPTV tool or playlist.
+- [Itasha](https://itasha.live/) — Anime streaming with subtitled and dubbed options.
+- [JustAnime](https://justanime.to/) — Anime streaming with subtitled and dubbed options.
+- [JustIndex](https://justindex.cc/) — Anime streaming.
+- [Kari](https://github.com/Dhairya3391/kari) — An app for watching anime.
+- [Kawaii Anime](https://kawaiianime.cc/) — Anime streaming with subtitled and dubbed options.
+- [KickAssAnime](https://kaa.lt/) — Anime streaming with subtitled and dubbed options.
+- [Kitsu](https://kitsu.io/) — An anime catalog and tracking tool.
+- [KOIanime](https://koianime.lol/) — Anime streaming with subtitled and dubbed options.
+- [kool.to](https://kool.ws/) — Live TV channels in your browser.
+- [Koryo TV](https://kcnawatch.us/korea-central-tv-livestream) — Live TV channels in your browser.
+- [KoToTV](https://kototv.to/) — Anime streaming with subtitled and dubbed options.
+- [Kuroiru](https://kuroiru.co/) — Anime streaming.
+- [Kuroko](https://kuroko.cc/) — Anime streaming with subtitled and dubbed options.
+- [Kyren](https://kyren.moe/) — Anime streaming with subtitled and dubbed options.
+- [Live24](https://livelive24.com/) — Live TV channels in your browser.
+- [LivePush](https://livepush.io/hls-player/index.html) — An IPTV playlist player.
+- [LiveXTV](https://livextv.hybrows.workers.dev/replays) — Replays and recordings of sporting events.
+- [LMANIME](https://lmanime.com/) — Anime streaming.
+- [Lucifer Donghua](https://luciferdonghua.in/) — Anime streaming.
+- [Lunar](https://lunarx.to/) — Anime streaming with subtitled and dubbed options.
+- [M3U IPTV](https://m3u-ip.tv/browser) — An IPTV playlist player.
+- [M3U4U](https://m3u4u.com/) — An IPTV tool or playlist.
+- [M3u8DL-RE](https://github.com/nilaoda/N_m3u8DL-RE/blob/main/README.en.md) — An IPTV tool or playlist.
+- [M3Unator](https://github.com/hasanbeder/M3Unator) — An IPTV tool or playlist.
+- [Matchora](https://matchora.st/channels) — Live TV channels in your browser.
+- [MeguAnimes](https://meguanime.com/) — Anime streaming with subtitled and dubbed options.
+- [Miru](https://miru.js.org/en) — An app for watching anime.
+- [Mizuki](http://mizuki.to/) — An app for watching anime.
+- [MLBLive](https://mlblive.net/) — Replays and recordings of sporting events.
+- [MMA Replay All](https://mmareplayall.com/) — Replays and recordings of sporting events.
+- [MotoMundo](https://motomundo.net/) — Replays and recordings of sporting events.
+- [myanimetvbot](https://t.me/myanimetvbot) — Direct anime downloads.
+- [NBAMonster](https://nbamonster.com/) — Live sports broadcasts.
+- [nekoBT](https://nekobt.to/) — A torrent site for subtitled and dubbed anime.
+- [NextPVR](https://nextpvr.com/) — An IPTV tool or playlist.
+- [NFL Video](https://nfl-video.com/) — Replays and recordings of sporting events.
+- [nibl](https://nibl.co.uk/) — Direct downloads of subtitled and dubbed anime.
+- [NontonGP](https://esp32.nontonx.com/) — Live sports broadcasts.
+- [NontonGP](https://replay.nontonx.com/) — Replays and recordings of sporting events.
+- [NTV](https://ntv.cx/) — Live sports broadcasts.
+- [offside.](https://offside.st/) — Live sports broadcasts.
+- [OnDemand](https://ondemand.st/livetv) — Live TV channels in your browser.
+- [OnHockey](https://onhockey.tv/) — Live sports broadcasts.
+- [OvertakeFans](https://overtakefans.com/) — Live sports broadcasts.
+- [Pahenime](https://pahenime.com/) — Anime streaming.
+- [PikaHD](https://pikahd.co/) — Direct downloads of subtitled and dubbed anime.
+- [Pitsport](https://pitsport.st/) — Live sports broadcasts.
+- [PlaylistEditorTV](https://codeberg.org/Isayso/PlaylistEditorTV) — An IPTV tool or playlist.
+- [Puffer](https://puffer.stanford.edu/) — Live TV channels in your browser.
+- [PWrestling](https://pwrestling.com/) — Replays and recordings of sporting events.
+- [r/footballhighlights](https://reddit.com/r/footballhighlights) — Replays and recordings of sporting events.
+- [r/MotorsportsReplays](https://reddit.com/r/MotorsportsReplays) — Replays and recordings of sporting events.
+- [r/rugbystreams](https://reddit.com/r/rugbystreams) — Live sports broadcasts.
+- [RacingLap](https://racinglap.net/) — Live sports broadcasts.
+- [Reedstreams](https://reedstreams.pk/) — Live sports broadcasts.
+- [ReplayZone](https://replay-exc.pages.dev/) — Replays and recordings of sporting events.
+- [Rerace](https://rerace.lol/sports) — Live sports broadcasts.
+- [RoxieStreams](https://roxiestreams.su/) — Live sports broadcasts.
+- [Rugby24](https://rugby24.net/) — Replays and recordings of sporting events.
+- [ScoreZone TV](https://scorezonetv.cv/) — Live sports broadcasts.
+- [Seanime](https://seanime.app/) — An app for watching anime.
+- [ShanaProject](https://shanaproject.com/) — A torrent site focused on anime.
+- [Shonen](https://shonen.to/) — Anime streaming with subtitled and dubbed options.
+- [SHOWROOM](https://showroom-live.com/) — Live TV channels in your browser.
+- [SipTV Converter](https://siptv.eu/converter) — An IPTV tool or playlist.
+- [SoccerFull](https://soccerfull.net/) — Replays and recordings of sporting events.
+- [Sport Video Archive](https://sport-video-archive.pages.dev/) — Replays and recordings of sporting events.
+- [Sportarr](https://sportarr.net/) — Replays and recordings of sporting events.
+- [SportOnTV](https://sportontv.stream/) — Live sports broadcasts.
+- [SportsReplay](https://watchreplay.net/) — Replays and recordings of sporting events.
+- [Sportsurge](https://v2.sportsurge.net/) — Live sports broadcasts.
+- [SquidTV](https://squidtv.net/) — Live TV channels in your browser.
+- [Steves Classic Baseball](https://youtube.com/playlist?list=PLbbmEcFXHSnOHeJdpQr0K808cPVzP0t_B) — Replays and recordings of sporting events.
+- [StreamCheck](https://search.streamcheck.pro/) — An IPTV tool or playlist.
+- [StreamEast](https://streameast.ga/) — Live sports broadcasts.
+- [Streami](https://streamic.st/) — Live sports broadcasts.
+- [StreamSports99](https://streamsports99.is/) — Live sports broadcasts.
+- [Strumyk](https://strumyk.pk/) — Live sports broadcasts.
+- [Tap4Sport](https://tap4sport.st/) — Live sports broadcasts.
+- [Tatakai](https://tatakai.me/browse) — Anime streaming with subtitled and dubbed options.
+- [Tatakai](https://tatakai.app/) — An app for watching anime.
+- [The Index](https://theindex.moe/library/anime) — Anime streaming.
+- [TheTVApp](https://thetvapp.plus/) — Live sports broadcasts.
+- [Time Soccer TV](https://timesoccertv.com/) — Replays and recordings of sporting events.
+- [TitanTV](https://titantv.com/) — Live TV channels in your browser.
+- [Tiz-Cycling](https://tiz-cycling.tv/) — Live sports broadcasts.
+- [TMDB-To-VOD](https://github.com/gogetta69/TMDB-To-VOD-Playlist) — An IPTV tool or playlist.
+- [TNA / Impact Replays](https://youtube.com/playlist?list=PLSadBNbijyoGV44wd96Fda7-GDYh9UktC) — Replays and recordings of sporting events.
+- [TotalSportek](https://totalsport-ek.st/) — Live sports broadcasts.
+- [TsukiHime](https://tsukihime.org/) — A torrent site for subtitled and dubbed anime.
+- [TV Explorer](https://tvexplorer.live/) — Live TV channels in your browser.
+- [TV.Jest](https://tv.jest.one/) — Live TV channels in your browser.
+- [TVAtlas](https://tvatlas.app/) — Live TV channels in your browser.
+- [TVCL](https://tvchannellists.com/) — Live TV channels in your browser.
+- [TVNow](https://tvnow.st/) — Live TV channels in your browser.
+- [VIP Box Sports](https://vipleague.li/) — Live sports broadcasts.
+- [WatchAnimeX](https://watchanimez.me/) — Anime streaming with subtitled and dubbed options.
+- [WatchProWrestling](https://watchprowrestling.store/) — Replays and recordings of sporting events.
+- [WatchSports](https://watchsports.su/) — Live sports broadcasts.
+- [WatchTVs](https://watchtvs.live/) — Live TV channels in your browser.
+- [WatchWrestling.ae](https://watchwrestling.ae/) — Replays and recordings of sporting events.
+- [Way2Movies Anime](https://anime.way2movies.vip/) — Anime streaming with subtitled and dubbed options.
+- [Wotaku](https://wotaku.wiki/websites) — Anime streaming.
+- [Xumo Play](https://play.xumo.com/networks) — Live TV channels in your browser.
+- [XWD](https://xtreme-wrestling-downloads.com/) — Replays and recordings of sporting events.
+- [Yenime](https://yenime.net/) — Anime streaming with subtitled and dubbed options.
+- [Yomi](https://yomi.to/) — Anime streaming with subtitled and dubbed options.
+- [YumeZone](https://yumezone.live/) — Anime streaming with subtitled and dubbed options.
+- [Zanix](https://zanix.tr/) — Anime streaming with subtitled and dubbed options.
+- [Zenbu](https://zen-bu.cc/) — Anime streaming with subtitled and dubbed options.
+
+[↑ Back to contents](#contents)
+
+
+## Books and Magazines
+
+- [MEC Livros](https://meclivros.mec.gov.br/) — The Brazilian Ministry of Education's digital library of free literary works.
+- [BibliON](https://www.biblion.org.br/) — São Paulo's digital library, with book loans, audiobooks and reading clubs.
+- [Brasiliana USP](https://www.bbm.usp.br/) — Books and historical documents from the Guita and José Mindlin collection.
+- [Machado de Assis](https://machado.mec.gov.br/) — The Ministry of Education's portal for the works of Machado de Assis.
+- [Biblioteca Nacional](https://www.gov.br/bn/pt-br) — The official portal for accessing collections, catalogs and research services.
+- [Getty Publications](https://www.getty.edu/publications-reports/) — A publishing catalog covering art history, conservation and photography.
+- [Revista Bula](https://www.revistabula.com/23022-15-sites-para-baixar-livros-gratuitos-literarios-tecnicos-e-academicos/) — Revista Bula's selection of 15 digital libraries across different fields.
+- [Google News • Archive](https://news.google.com/newspapers?hl=pt-BR) — Digitized editions of historic newspapers on Google News.
+- [Portal da Crônica Brasileira](https://cronicabrasileira.org.br/) — Brazilian crônicas searchable by author and topic.
+- [Open Library](https://openlibrary.org/) — A collaborative book catalog with digital loans for part of its collection.
+- [Project Gutenberg](https://www.gutenberg.org/) — A free library of classics in formats including EPUB and plain text.
+- [Internet Archive](https://archive.org/details/texts) — Digitized texts from the Internet Archive, including books and periodicals.
+- [Smashwords](https://www.smashwords.com/shelves/home/1/free/any) — An independent book shelf with a filter for free titles.
+- [Godot Manual](https://docs.godotengine.org/pt-br/4.x/) — Portuguese-language tutorials and documentation for making 2D and 3D games.
+- [freeCodeCamp](https://www.freecodecamp.org/portuguese/) — Programming courses and exercises in Portuguese.
+- [DevDocs](https://devdocs.io/) — Search documentation for programming languages and libraries in one place.
+- [Kindle Brasil](https://www.amazon.com.br/s/ref=sr_ex_p_72_0?rh=n%3A5308307011%2Cn%3A%215475876011%2Cn%3A%215475887011%2Cn%3A6311441011\&bbn=6311441011\&ie=UTF8\&qid=1438321162\&tag=rnwap-20) — A selection of free Kindle e-books on Amazon Brazil.
+- [Domínio Público • Fernando Pessoa](https://www.dominiopublico.gov.br/pesquisa/ResultadoPesquisaObraForm.do?first=50\&skip=0\&ds_titulo=\&co_autor=\&no_autor=Fernando%20Pessoa\&co_categoria=2\&pagina=1\&select_action=Submit\&co_midia=2\&co_obra=\&co_idioma=\&colunaOrdenar=DS_TITULO\&ordem=null) — Read works by Fernando Pessoa in PDF format.
+- [I Heart Intelligence](https://iheartintelligence.com/free-books-100-legal-sites-download-literature/) — An article listing sources for free books to read online or download.
+- [BSD Bibliophile](https://www.dropbox.com/sh/w79vfulx97eardf/AAB1kIRBXmq4p4yYNuMGGrCwa?dl=0) — A Japanese literature library connected to the series Bungou Stray Dogs.
+- [Useful Book Sources](https://telegra.ph/Fontes-Uteis-de-Livros-05-13) — A list of book websites and Telegram channels.
+- [Academic Torrents](https://academictorrents.com/) — A large dataset shared through a distributed system, giving researchers access to a scalable, secure data repository designed to avoid single points of failure.
+- [Anna's Archive](https://br.annas-archive.pk/) — Anna's Archive searches major shadow libraries, including Library Genesis, Z-Library and Sci-Hub.
+- [AudioBook Bay](https://audiobookbay.lu/) — A large audiobook collection with substantial overlap with MyAnonamouse. To download without an account, copy the info hash into your torrent client.
+- [FontsHub](https://fontshub.pro/) — Find fonts for headings, quotations, paragraphs, lists and other text elements in your designs.
+- [LibriVox](https://librivox.org/) — Volunteer-produced audiobooks of public-domain works from around the world.
+- [Utopia Cultural Scans](https://t.me/+u4i2ooZPspQ4NGVh) — High-quality Brazilian comic scans.
+- [AppAudioBooks](https://appaudiobooks.com/) — An easy-to-use layout for finding the audiobook you want to hear.
+- [Audio Books & Poetry](https://archive.org/details/audio_bookspoetry) — Free poetry and audiobook recordings from the Naropa Poetics Audio Archive, LibriVox, Project Gutenberg and more.
+- [AudioAZ](https://audioaz.com/) — A large audiobook library anyone can stream or download.
+- [Audiolivros](https://t.me/audiolivros) — A digital library of books and documents to read online or download.
+- [Baixe Livros](https://baixelivros.com.br/) — A digital library of books and documents to read online or download.
+- [Baka-Tsuki](https://baka-tsuki.org/project/index.php?title=Category:Brazilian_Portuguese) — A community of translators and volunteers bringing rare and classic titles to English and other languages.
+- [BIBLIOTECA VIRTUALBR 2](https://t.me/BIBLIOTECAVIRTUALBR2) — A digital library of books and documents to read online or download.
+- [Big AudioBooks](https://bigaudiobooks.com/) — Listen to a wide selection of audiobooks.
+- [Book Audiobooks](https://bookaudiobooks.com/) — Browse a broad selection of audiobooks and start listening immediately.
+- [Boooky](https://iatizei.notion.site/Boooky-2efb6ffcf47a80e19a5fc6c4d2ac2f35) — A national directory of leading virtual libraries.
+- [Brasil Livros 📚](https://t.me/Brasil_Livros_Canal) — A digital library of books and documents to read online or download.
+- [Buscador de Livros Rave](https://ravebooksearch.com/) — A search engine for free e-book and audiobook downloads.
+- [Calibre](https://github.com/kovidgoyal/calibre) — An e-book reader and converter supporting multiple formats and integration with Kindle, Kobo and other e-readers.
+- [CreativeFabrica](https://creativefabrica.com/freebies/free-fonts) — A selection of free fonts for commercial use, with options for your next design project.
+- [Cufon Fonts](https://cufonfonts.com/) — A large repository of free fonts with webfont support for designers and developers.
+- [Datassette](https://datassette.org/) — Vintage books, manuals and magazines on computing, entertainment, video games and other subjects.
+- [DeDRM tools](https://github.com/apprenticeharper/DeDRM_tools) — A Calibre plugin for removing DRM from books purchased on Amazon or Google Books.
+- [Digitalbook](https://digitalbook.io/) — Modern digital storytelling available to stream or download directly.
+- [dlivros](https://dlivros.com/) — A digital library of books and documents to read online or download.
+- [Docero](https://doceru.com/) — Press F12, open the Console tab, then press Ctrl+F and search for getpdf. Copy the <https://stream.doceru.com/getpdf/>... address into another tab.
+- [eBooks e Textos](https://archive.org/details/texts?sort=-publicdate\&and\[]=language%3A"Portuguese") — Find nearly 76,000 open-access books and materials in Portuguese.
+- [elivros](https://elivros.info/) — A digital library of books and documents to read online or download.
+- [FondFont](https://fondfont.com/) — A curated selection of free online fonts from Behance, Dribbble, Google Fonts and other sources.
+- [Font Squirrel](https://fontsquirrel.com/) — Handpicked, high-quality fonts licensed for commercial use.
+- [FontBolt](https://fontbolt.com/) — A growing library of fonts associated with popular culture.
+- [FontGet](https://fontget.com/) — A collection of free downloadable fonts for websites and projects across operating systems.
+- [FontSpace](https://fontspace.com/) — Free access to fonts with valid licenses for design projects.
+- [Free Chinese Font](https://freechinesefont.com/) — Download a selection of free Chinese fonts in simplified or traditional character sets.
+- [Free Japanese Font](https://freejapanesefont.com/) — Download free Japanese fonts covering hiragana, katakana, romaji and kanji.
+- [Free Korean Font](https://freekoreanfont.com/) — Free Korean fonts to download for your next project.
+- [GoldenAudiobook](https://goldenaudiobook.com/) — A broad selection of audiobooks, including romance, business, self-help and nonfiction.
+- [Google Fonts](https://fonts.google.com/) — Free, open-source font families for use on the web.
+- [HakuNeko](https://hakuneko.download/) — A cross-platform manga and anime downloader for saving content from multiple sites for offline use.
+- [Hot Audiobooks](https://hotaudiobooks.com/) — Listen to your favorite audiobooks online for free.
+- [iFonts](https://ifonts.xyz/) — Find and download thousands of free fonts for design work.
+- [Info Livros](https://infolivros.org/) — A digital library of books and documents to read online or download.
+- [Information Security Books](https://t.me/ITSBooks) — A digital library of books and documents to read online or download.
+- [KCC - Kindle Comic Converter](https://github.com/ciromattia/kcc) — A tool for adapting comics, especially manga, to Kindle screen sizes and formats.
+- [LearnOutLoud](https://learnoutloud.com/) — A video and audio learning hub with more than 50,000 instructional titles.
+- [Leitura de Cordel](https://t.me/+sOmQRO0n7lMwYzhh) — A digital library of books and documents to read online or download.
+- [Libation](https://github.com/rmcrackan/Libation) — Download Audible audiobooks and accompanying PDFs without DRM restrictions.
+- [Math Books](https://t.me/LivrosLMat) — A digital library of books and documents to read online or download.
+- [Psychology, Psychoanalysis, Education and Philosophy Books](https://t.me/livrosdapsicologia) — A digital library of books and documents to read or download.
+- [IT Books](https://t.me/booksti) — A digital library of books and documents to read online or download.
+- [Meulivro.biz](https://meulivro.biz/) — A digital library of books and documents to read online or download.
+- [MyAnonamouse](https://myanonamouse.net/) — A private tracker for e-books and audiobooks, from recent bestsellers to hard-to-find titles.
+- [Nerd Fonts](https://nerdfonts.com/font-downloads) — A font and icon patcher and aggregator for developers.
+- [Our Library BR](https://t.me/NOSSABIBLIOTECABR) — A digital library of books and documents to read online or download.
+- [Novel Mania](https://novelmania.com.br/) — Read light novels and web novels across genres in Brazilian Portuguese translation.
+- [NovelsBR](https://novels-br.com/) — A light novel portal for readers who find original-language editions too expensive.
+- [Não Sou Robô AudioBook📚🎧✌️](https://t.me/naosouroboaudiobooks) — A digital library of books and documents to read online or download.
+- [OceanofPDF](https://oceanofpdf.com/category/languages/portuguese-language-books?id=000192234242) — Freely accessible knowledge and information for everyone.
+- [PDF Room](https://pdfroom.com/) — A digital library of books and documents to read online or download.
+- [PDFCOFFEE](https://pdfcoffee.com/) — A digital library of books and documents to read online or download.
+- [Polvo Livros](https://polvolivros.com/) — A Brazilian site that allows one download per day without an account.
+- [REVISTA VIRTUAL BR](https://t.me/REVISTAVIRTUALBR) — A digital library of books and documents to read online or download.
+- [Sci-Hub](https://sci-hub.ru/) — Unlimited access to scientific literature, bypassing academic paywalls since 2011.
+- [Shadow Library Uptime Monitor (SLUM)](https://open-slum.org/) — Tracks which book and research archives are online or offline, including Z-Library, Anna's Archive, Library Genesis and Sci-Hub. Bookmark it for reference.
+- [Storynory](https://storynory.com/) — Audio stories for children, with imaginative tales of fantasy worlds.
+- [Textfonts](https://textfonts.net/) — Free fonts for design projects, including scripts, sans serifs and more.
+- [Tsundoku](https://tsundoku.com.br/) — A space for translation projects, updated daily. Supporters get early access to releases of Japanese works on Discord.
+- [VisionVox](https://visionvox.com.br/) — Makes books across genres more accessible to visually impaired readers in Brazil.
+
+[↑ Back to contents](#contents)
+
+## Manga and Comics
+
+- [MANGA Plus](https://mangaplus.shueisha.co.jp/) — Official manga reading from Shueisha.
+- [Comic Book Plus](https://comicbookplus.com/) — An archive of older comics, with an emphasis on public-domain titles.
+- [WEBTOON](https://www.webtoons.com/en/) — A digital comics platform for vertical-scroll series and original works.
+- [Social Comics](https://socialcomics.com.br/) — A Brazilian digital comics subscription service.
+- [DC Universe Infinite](https://www.dcuniverseinfinite.com/) — A subscription catalog of DC comics.
+- [Aoki Scan](https://aokiscan.tumblr.com/) — A team's page with links to manga translation projects.
+- [Leitor.net](https://leitor.net) — A manga and webtoon site that encourages readers to use official sources.
+- [FY Scan](https://familyyuki.blogspot.com/) — FY Scan's blog for Asian comics translation projects.
+- [MangaDex](https://mangadex.org/titles) — A multilingual catalog organizing chapters by title, language and team.
+- [Otaku Nya Scan](https://otakunyascan.blogspot.com/) — Otaku Nya Scan's blog of fan translations.
+- [Abnormal Scanlator](https://abnormalscanlator.wordpress.com/) — The release page for translation group Abnormal Scanlator.
+- [Vonny Scans](https://vonny-scans.blogspot.com/p/projetos.html) — An index of projects translated by Vonny Scans.
+- [Fracasso Scan](https://fracassoscan.wordpress.com/projetos/) — A list of series worked on by Fracasso Scan.
+- [Literary Heroes](https://akutagawaprize.tumblr.com/post/161993262479/do-you-know-where-i-could-find-the-rest-of-the) — A Tumblr post on where to find Bungou Stray Dogs anthologies.
+- [Just Comics](https://site.soquadrinhos.com/) — A Portuguese-language community for scanning and translating comics.
+- [New Yakult](https://new-yakult.blogspot.com/) — A selection of comics.
+- [Brasil HQ](https://brasil-hq.blogspot.com/) — The Brasil HQ blog, with posts about comics in Portuguese.
+- [Quadrinhos Inglórios](https://quadrinhosinglorios.blogspot.com/) — The Quadrinhos Inglórios blog, with selections of comics.
+- [BatCave](https://batcave.biz/) — A large international collection of comics to read online.
+- [GetComics](https://getcomics.org/) — An international site with a large collection of comics in CBZ and CBR formats.
+- [MangáFire](https://mangafire.to/) — A user-friendly catalog of tankōbon and kanzenban editions. Select the Brazilian Portuguese filter to narrow the results.
+- [Mihon](https://github.com/mihonapp/mihon) — Read manga, webcomics and comics on Android.
+- [WinxClubMagazinesBr](https://winxclubmagazinesbr.blogspot.com/) — WinxClub is a Blogspot archive of Turma da Mônica and Turma da Mônica Jovem comics.
+- [Animetail](https://github.com/Animetailapp/Animetail) — The original Kuukiyomi repository was removed. This link points to an active fork with similar goals.
+- [Animiru](https://github.com/Quickdesh/Animiru) — Animiru is an unofficial fork of Aniyomi, itself an unofficial fork of the free, open-source manga reader Tachiyomi.
+- [Aniyomi](https://aniyomi.org/) — Aniyomi is an unofficial Tachiyomi fork with manga features. Add extensions to watch and download anime and read or download manga.
+- [Darkseid Club](https://site.ds-club.net/) — Darkseid Club is a comics fan group focused on DC. Its site can be slow, but it has a good collection of DC comics translated into Brazilian Portuguese.
+- [HQ Now](https://hq-now.com/) — Scans of popular and classic magazines.
+- [KindleOtaku](https://kindleotaku.blogspot.com/) — Manga posts in Kindle-compatible formats. Downloads require a Terabox account. An account can be created with a disposable email from tempgmail.net or a similar service.
+- [Komikku](https://github.com/komikku-app/komikku) — A free, open-source manga reader based on TachiyomiSY and Mihon.
+- [Kotatsu](https://kotatsu.app/) — A straightforward open-source manga reader designed to help readers find and read their favorite series.
+- [KuroScan](https://kuroscan.blogspot.com/) — KuroScan specializes in Julia Kendall comics. Downloads are available through MediaFire and Mega. Avoid the 4shared links.
+- [MangaBuddy](https://mangabuddy.com/) — A manga database covering every genre and a wide range of themes.
+- [MangaFox](https://fanfox.net/) — Free online access to hundreds of manga titles, with a catalog updated daily.
+- [MangaHub](https://mangahub.io/) — Founded five years ago, the site has built a substantial library of manga, manhwa and manhua.
+- [MangaKatana](https://mangakatana.com/) — Read manga online for free, with updates every hour.
+- [MangaPill](https://mangapill.com/) — Free online manga in English, with new high-quality releases and previously unavailable titles.
+- [Mangaread](https://mangaread.org/) — A reading site for finding the latest releases.
+- [NdranghetaHQs](https://ndrangheta-br.blogspot.com/) — A Blogspot blog on independent comics, focused on European titles.
+- [Sakura Mangás](https://sakuramangas.org/) — Flor de Cerejeira brings together Brazilian and Portuguese scanlation groups to preserve manga and other Asian works.
+- [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server) — A desktop counterpart to Tachiyomi.
+- [Tachimanga](https://tachimanga.app/) — An iOS manga reader. Add sources in the app, such as MangaDex and MangaFire.
+- [TachiyomiSY](https://github.com/jobobby04/TachiyomiSY) — TachiyomiSY builds on the main app's updates and features, with a focus on usability and additional tools.
+- [Toonily](https://toonily.com/) — Read English translations of manhwa sourced directly from Korean publishers.
+- [All Comics and Manga](https://tudohqemanga.com.br/) — A collection of comics to read online or download.
+- [Unyo](https://github.com/K3vinb5/Unyo) — A desktop app that combines a manga reader with anime streaming.
+- [Weeb Central](https://weebcentral.com/) — A broad manga collection spanning genres, with ongoing access for readers.
+
+[↑ Back to contents](#contents)
+
+
+## Music
+
+- [TuneFind](https://www.tunefind.com/) — Identify songs by movie, TV series, episode or scene.
+- [Shazam](https://www.shazam.com/pt-br/) — Identify songs from a recording.
+- [Palco MP3](https://www.palcomp3.com.br/) — A showcase for independent Brazilian artists, with music to listen to online.
+- [Bandcamp](https://bandcamp.com/) — Listen to records and buy music directly from artists and labels.
+- [YouTube Music](https://music.youtube.com/) — Search albums and playlists from different countries, including K-pop, J-rock and C-pop.
+- [Jamendo](https://www.jamendo.com/) — Listen to independent music and download tracks where the license permits.
+- [Free Music Archive](https://freemusicarchive.org/) — Search for tracks by genre and license for use in projects.
+- [Classic FM](https://www.classicfm.com/) — Radio and guides to classical composers and repertoire.
+- [Musopen](https://musopen.org/) — A library of classical recordings and scores with licensing information.
+- [ccMixter](https://ccmixter.org/) — A community for remixes and sound samples under various Creative Commons licenses.
+- [Dubroom](https://mp3.dubroom.org/) — MP3 track reviews focused on dub and reggae.
+- [Feels Like Christmas](https://feelslikechristmas.com/) — Christmas songs to stream or download.
+- [OverClocked ReMix](https://ocremix.org/) — Video game soundtrack arrangements organized by game, composer and platform.
+- [Five Field Forever](https://13thsieg.tumblr.com/tagged/DL) — A Tumblr archive of posts about Shintaro Asanuma and his discography.
+- [Classic Cat](https://www.classiccat.net/) — A classical music index organized by composer, performer, instrument and genre.
+- [Bach Organ Works](https://smtd.umich.edu/bach-organ-works/) — The University of Michigan's collection of Bach's organ works.
+- [Amazon Music EUA](https://www.amazon.com/s?rh=n%3A334897011\&rd=1) — The US Amazon catalog of MP3 music.
+- [Last.fm](https://www.last.fm/music/+free-music-downloads) — A track list with free download options.
+- [UnExoticA](https://www.exotica.org.uk/wiki/UnExoticA) — An archive of Amiga game soundtracks.
+- [WhoSampled](https://whosampled.com/) — Search for samples, versions and remixes of songs.
+- [Brazilian Nuggets](https://brnuggets.blogspot.com/) — Brazilian Nuggets collects Brazilian music recordings and rarities.
+- [Eu Ovo](https://euovo.blogspot.com/) — Records and recordings by Portuguese-speaking artists.
+- [Br-Instrumental](https://br-instrumental.blogspot.com/) — A blog specializing in Brazilian instrumental music.
+- [Trem de Minas](https://trem-de-minas.blogspot.com/) — The original Trem de Minas blog, dedicated to Brazilian records.
+- [Trem de Minas 2](https://tremdeminas2.blogspot.com/) — A second collection of Brazilian records from the Trem de Minas project.
+- [Rare Music](https://rarasmusicas.wordpress.com/) — A blog covering rare recordings and little-known records.
+- [Not So Popular](https://nsp-kmusic.blogspot.com/) — Not So Popular focuses on lesser-known Korean music.
+- [LE MP3](https://lemp3.blogspot.com/) — A selection of Asian music in MP3 format.
+- [K2Pop](https://k2popblogs.blogspot.com/) — A blog mixing Korean, Japanese, Chinese and Western pop.
+- [Alice no Kagami](https://alicenokagami.blogspot.com/p/musica.html) — The music section of the Alice no Kagami blog.
+- [Asia Collection](https://asiacollection2.blogspot.com/) — The Asia Collection blog, with selections of Asian music.
+- [J-Rock Vandalism](https://jrockvandalism.blogspot.com/) — J-Rock Vandalism is dedicated to Japanese rock.
+- [Folk & Indie](https://folkindie.blogspot.com/) — A blog about folk and indie records and artists.
+- [Música com Leite](https://musicacomleite.blogspot.com/) — The Música com Leite blog, with record selections across genres.
+- [SaravaClub](https://saravaclub.blogspot.com/) — SaravaClub collects posts for discovering music across styles.
+- [Outras Bossas](https://outrasbossas.blogspot.com/) — Outras Bossas revisits recordings from earlier eras.
+- [Música Social](https://musicasocial.blogspot.com/) — Music selections across several genres.
+- [The Superheroes 2000](https://ts2000music.blogspot.com) — The Italian music blog The Superheroes 2000, covering a range of music.
+- [Audio wareZ](https://audioz.download/) — AudioZ is a large library of FL Studio plugins, VSTs, sample packs and sheet music.
+- [doubledouble](https://doubledouble.top/) — Download music for free from Spotify, Apple Music, Amazon Music, SoundCloud, Qobuz, Deezer, Tidal, Napster, Beatport or KKBOX.
+- [Gyawun](https://jhelumcorp.github.io/) — Stream high-quality music directly on your phone.
+- [LibreScore](https://github.com/LibreScore/dl-librescore) — Download scores labeled "official" on MuseScore.
+- [Metrolist](https://metrolist.cc/) — Access the standard YouTube Music client's features offline at no cost.
+- [Music Megathread](https://github.com/MoonWalker440/Music-Megathread) — A music piracy megathread organized by GitHub users.
+- [MySpoti](https://github.com/kota-zo/myspoti) — An open-source Spotify client for Android that blocks ads and unlocks premium features.
+- [Nicotine+](https://nicotine-plus.org/) — A frequently updated Soulseek frontend with extra features that still uses the Soulseek protocol.
+- [Soulseek](https://slsknet.org/news) — A P2P music-sharing client for finding hard-to-locate tracks. Android clients 1 and 2 are available.
+- [spotDL](https://spotdl.readthedocs.io/en/latest) — Matches tracks in Spotify playlists to YouTube, downloads them and adds album art, lyrics and metadata.
+- [SpotiFLAC](https://github.com/afkarxyz/SpotiFLAC) — Get Spotify tracks in lossless FLAC from Amazon Music, Qobuz and Tidal using this app.
+- [SpotiFLAC-Mobile](https://github.com/zarzet/SpotiFLAC-Mobile) — A lightweight Flutter port of SpotiFLAC for iOS and Android, designed to run on modest devices.
+- [SpotiFlyer](https://github.com/Shabinder/SpotiFlyer) — An ad-free, cross-platform music downloader that needs no API keys.
+- [Spotube](https://spotube.krtirtho.dev/) — An open-source Spotify client for desktop and mobile that requires neither Premium nor Electron.
+- [SpotX](https://github.com/SpotX-Official/SpotX) — A modified Spotify client that blocks banner, video and audio ads and hides podcasts, episodes and audiobooks from the home page. It also offers themes.
+- [Stacher](https://stacher.io/) — A customizable graphical interface that can use any yt-dlp fork to download audio and video.
+- [YT-DLP](https://github.com/yt-dlp/yt-dlp) — Download music and video from more than 1,500 sites, including Crunchyroll, Funimation, SoundCloud and Bandcamp.
+- [3ost](https://3ost.ru/) — A collection of game, film and cartoon soundtracks in lossless FLAC and 320 kbps MP3.
+- [AnimeThemes](https://animethemes.moe/) — A collection of anime opening and ending themes with direct links to high-quality downloads.
+- [AudioFetcher](https://audiofetcher.com/) — An ad-free YouTube converter for MP3 and MP4, with original audio options in Opus and M4A. Free MP3 conversions support up to 60 minutes per item, with no fixed daily limit, subject to fair use and capacity.
+- [BestMP3Converter](https://bestmp3converter.com/) — Download audio from YouTube videos for free as 320 kbps MP3 files.
+- [BitMidi](https://bitmidi.com/) — Listen to and share MIDI audio tracks from classic and current movies, video games and TV series.
+- [Deemix](https://github.com/bambanah/deemix) — A revival of the Deemix team's project for downloading files from Deezer.
+- [DeezLoad](https://t.me/deezload2bot) — A bot that downloads entire Deezer playlists as 320 kbps MP3s, including regional and personalized playlists.
+- [Folksoundomy: Game Soundtracks](https://archive.org/details/folksoundomy_gamesoundtracks) — A volunteer-curated collection of video game music and some anime soundtracks, built for easy access.
+- [Harmony Music](https://github.com/anandnet/Harmony-Music) — A cross-platform music streaming app built with Flutter for Android, Windows and Linux.
+- [HydrogenAudio](https://wiki.hydrogenaudio.org/index.php?title=Hydrogenaudio_Knowledgebase:Main_Page) — A knowledge base and forum covering audio codecs, players, ripping guides and more.
+- [InnerTune](https://github.com/z-huang/InnerTune) — A YouTube Music client for Android built with Material 3.
+- [iTD Music](https://ww2.itdmusicy.com/) — A source for iTunes Plus M4A files and music video downloads from Apple Music and Tidal.
+- [KHInsider: Video Game Music](https://khinsider.squid.wtf/home) — A source for MP3 and lossless console and PC game soundtracks that can be hard to find elsewhere.
+- [LibreTube](https://libre-tube.github.io/) — Watch, listen to and download YouTube videos. SoundCloud downloads are also supported.
+- [Monochrome](https://monochrome.tf/) — A free, ad-free web app for listening to music from several streaming services. It includes Hi-Res FLAC downloads, karaoke and playlist creation.
+- [Murglar](https://murglar.app/docs/en/en-index.html) — Download music from Deezer and Spotify in several formats. The app is closed source.
+- [MusicBrainz](https://musicbrainz.org/) — An independent source for album covers, metadata, tags, EPs and singles, from the company behind the Picard desktop app.
+- [Musify](https://gokadzev.github.io/Musify) — A music streaming and download app built with Flutter.
+- [Namida](https://github.com/namidaco/namida) — A feature-rich music and video player built with Flutter, with YouTube support.
+- [Newpipe](https://newpipe.net/) — Watch and download YouTube videos, with SoundCloud downloads also available.
+- [OrpheusDL](https://github.com/yarrm80s/orpheusdl) — A modular Python tool for archiving music from providers including Deezer, Qobuz and Tidal.
+- [Pano Scrobbler](https://github.com/kawaiiDango/pano-scrobbler) — A versatile Android client for Last.fm, ListenBrainz, Libre.fm and GNU FM.
+- [Qobuz-DL](https://github.com/vitiko98/qobuz-dl) — Find, listen to and download lossless music from Qobuz. Spotify and Apple Music downloads are also supported.
+- [QobuzDownloaderX-MOD](https://github.com/DJDoubleD/QobuzDownloaderX-MOD) — Download lossless music from Qobuz, with sign-in via ID and token.
+- [r/AudiofiliaBrasil](https://reddit.com/r/audiofiliabrasil) — An audio enthusiast community sharing tips, giveaways, feedback and deals from major online stores.
+- [RMW](https://rock-metal-wave.ru/) — Heavy rock and metal in FLAC. Use Google Translate or the Firefox extension Translate Web Pages to read the site.
+- [SCDL](https://github.com/flyingrub/scdl) — A Windows, macOS and Linux script for downloading SoundCloud tracks and adding ID3 tags.
+- [Scnlog](https://scnlog.me/music) — A large music collection spanning nearly every genre and format, including FLAC.
+- [Sharemania](https://sharemania.us/) — A forum for HD performances by international artists, lossless albums and AC3 audio, including Dolby Atmos.
+- [SimpMusic](https://github.com/maxrave-dev/SimpMusic) — Stream music, videos, podcasts and radio for free.
+- [Soundbound](https://soundbound.app/) — A media player for continuous listening from your centralized music library.
+- [Soundloaders](https://soundloaders.com/) — Fast, free downloaders for a range of music platforms, with no stated usage limits.
+- [SpecialForDJs](https://specialfordjs.org/) — For over 13 years, this site has shared exclusive releases from the house and electronic dance music scenes.
+- [SpMp](https://github.com/toasterofbread/spmp) — A YouTube Music client with customizable language and metadata settings.
+- [Spot Transfer](https://spot-transfer.vercel.app/) — Transfer music from Spotify to YouTube.
+- [Spotify Downloader](https://spotdownloader.com/) — A simple web app for downloading individual tracks, albums or playlists.
+- [SpotifyMate](https://spotifymate.com/) — Paste a Spotify link into this free online tool to download tracks, playlists or albums as MP3s.
+- [streamrip](https://github.com/nathom/streamrip) — A cross-platform music downloader script.
+- [Sukidesuost](https://sukidesuost.info/) — A source for Asian music downloads, primarily hosted on MEGA.
+- [The Mod Archive](https://modarchive.org/) — A community archive of chiptune tracks, popular in the Commodore Amiga demoscene, active since 2006.
+- [TheMusicFire.net](https://themusicfire.net/) — Listen to and download paid electronic music without signing up, from mainstream EDM to underground techno.
+- [Tidal-Media-Downloader](https://doc.yaronzz.com/post/tidal_dl_installation) — Download music and videos from Tidal with metadata, and choose video resolution and audio quality.
+- [Wemor](https://wemor.vercel.app/) — An alternative tool for transferring music from Spotify to YouTube.
+- [yt-dlp-gui](https://github.com/dsymbol/yt-dlp-gui) — A cross-platform graphical interface for yt-dlp, built with PySide6.
+- [ytDownloader](https://ytdn.netlify.app/) — A modern graphical app for downloading video and audio from hundreds of sites.
+- [ytify](https://ytify.netlify.app/) — ytify is a free, resource-efficient audio streaming client for YouTube and YouTube Music.
+- [Zotify](https://gitlab.com/team-zotify/zotify) — A customizable Spotify music and podcast downloader. The project recommends using a streaming account with Zotify.
+
+[↑ Back to contents](#contents)
+
+
+## Software and Apps
+
+- [Ninite](https://ninite.com/) — Create an installer to install or update multiple Windows apps.
+- [Adobe](https://www.adobe.com/br/downloads.html) — Adobe's official page for trials and purchases.
+- [GIMP](https://www.gimp.org/) — A photo editor with layers, masks and retouching tools.
+- [darktable](https://www.darktable.org/) — Organize photo collections and develop RAW files.
+- [Inkscape](https://inkscape.org/pt-br/) — Create vector illustrations, icons and logos in SVG format.
+- [Kdenlive](https://kdenlive.org/pt-br/) — A video editor with multiple tracks, transitions and effects.
+- [Blender • Manual](https://docs.blender.org/manual/en/latest/video_editing/) — The official guide to editing and assembling video in Blender.
+- [Google Play](https://play.google.com/store/apps?hl=pt_BR) — An Android store for apps and games published by developers.
+- [F-Droid](https://f-droid.org/pt_BR/) — A catalog of open-source Android apps.
+- [AlternativeTo](https://alternativeto.net/) — Find software alternatives and filter by platform or license.
+- [qBittorrent](https://www.qbittorrent.org/) — A torrent client for transferring files.
+- [Adobe Software Alternatives](https://www.patreon.com/posts/26834357) — Michael Sexton's Patreon post on alternatives to Adobe software.
+- [Androeed](https://androeed.store/) — A selection of games, modified APKs and premium app versions offered for free.
+- [APKMirror](https://apkmirror.com/) — Free, unrestricted access to a wide range of Android APK downloads. Use AntiSplit-M to extract apps distributed in APKM format.
+- [App Manager](https://muntashirakon.github.io/AppManager/en) — Manage app permissions, block ads at the source and verify checksums. Works with or without root through wireless debugging.
+- [Aurora Store](https://auroraoss.com/) — An alternative Google Play client for finding, updating and downloading apps outside the Play Store when used with Shizuku and pairipfix.
+- [Autobrr](https://autobrr.com/) — Set rules to download automatically from any feed, such as filtering by category. A guide is available.
+- [CloudStream](https://github.com/recloudstream/cloudstream) — A media center written in Kotlin for smartphones and Android TV. Links to the Brazilian extension and a second resource are included.
+- [CRACKSurl](https://cracksurl.com/) — Software updated almost daily for fast, secure access.
+- [Droid-Ify](https://github.com/Droid-ify/client) — An F-Droid client built with Material UI. It can use Shizuku's package installer.
+- [EasyEffects](https://github.com/wwmm/easyeffects?tab=readme-ov-file) — Noise and background sound reduction software written in C++ and Python, ranked behind Fairlight in the listing.
+- [F-Droid](https://f-droid.org/) — A user-friendly installer for free and open-source software.
+- [GenP](https://wiki.dbzer0.com/genp-guides/guide) — A resource for extending Creative Cloud trials on Windows, with a Lemmy post and a simpler method using prepatched apps.
+- [GFX Hub](https://gfx-hub.co/) — A large collection of assets for Unity, CorelDRAW and graphic design.
+- [Jackett](https://github.com/Jackett/Jackett) — A local indexer for adding and searching multiple torrent trackers. Jackett can also be connected to Sonarr and Radarr.
+- [Jellyfin Media Server](https://jellyfin.org/) — An open-source, self-hosted Netflix-style server. Share your own media with other users on the same network through a familiar interface. A guide is included.
+- [Keygens.md](https://github.com/SeppPenner/awesome-german-piracy/blob/master/Pages/Keygens.md) — A GitHub list of active websites that also reports whether a given address is offline.
+- [LinuxToys](https://github.com/psygreg/linuxtoys) — A project that fixes OBS audio capture and installs Waydroid, Blender, Chaotic AUR, Bottles, lucidglyph and system administration tools. Listed as stable on Debian, Ubuntu and Arch.
+- [LiveContainer](https://github.com/LiveContainer/LiveContainer) — Run tasks on some iOS versions without limits such as the maximum number of sideloaded apps.
+- [LRepacks](https://lrepacks.net/) — A collection of portable apps and popular utilities, distributed free for over ten years.
+- [Lucky Patcher](https://luckypatchers.com/) — Unlock in-app purchases and remove ads from APKs. Download only from the official Balatan or Chelpus sources.
+- [M0nkrus](https://w18.monkrus.ws/) — A highly rated repacker for various apps, with installers included. Best known for Creative Cloud and Autodesk Fusion repacks.
+- [MAS](https://github.com/massgravel/Microsoft-Activation-Scripts) — Activate Windows and Office. Ohook handles Office activation, while HWID permanently activates Windows 10/11. It also converts Office Retail to Volume licensing. A guide is included.
+- [MODYOLO](https://modyolo.com/) — Specializes in modified premium apps and games from official and unofficial sources.
+- [Nuvio](https://github.com/NuvioMedia) — A modern media hub for Android and iOS that includes Stremio's paid features for free. See the linked post for details.
+- [OpCore Simplify](https://github.com/lzhoang2801/OpCore-Simplify) — Create a Hackintosh EFI in under five minutes. An explanatory video is included.
+- [OpenSnitch](https://github.com/evilsocket/opensnitch) — A desktop firewall. The listing recommends rejecting all incoming connections and allowing all outgoing ones.
+- [Remove WindowsAI](https://github.com/zoicware/RemoveWindowsAI) — Removes Copilot and prevents LLM features from being reinstalled. Some features still require manual disabling, including the local Studio Effects agent, Paint and Microsoft 365.
+- [Re𝕍anced](https://revanced.app/) — A manager that patches and builds YouTube with multiple mods, including ad removal. Requires the YouTube APK.
+- [Rutracker](https://rutracker.net/) — A general-purpose Russian tracker active since 2004. Registration is required to search.
+- [Sanet](https://softarchive.is/) — A scene site founded in 2004, known for new software, game, music, movie and e-book releases.
+- [Shizuku](https://github.com/thedjchi/Shizuku) — Elevate Android privileges without root or custom firmware. If it fails initially, try toggling Wireless Debugging more than once.
+- [ShizuWall](https://github.com/AhmetCanArslan/ShizuWall) — A firewall for Shizuku or ADB that can block internet access for one or several apps at once. An alternative to NetGuard.
+- [Sidestore](https://sidestore.io/) — Install apps outside the App Store without jailbreaking or USB debugging.
+- [Stremio](https://stremio.com/) — A streaming app for videos, movies and TV series.
+- [Stremio Desktop](https://github.com/Zaarrg/stremio-desktop-v5/releases) — A Stremio desktop app built with WebView2 and Qt6, bringing the latest web interface to desktop with improved performance and features.
+- [TimeShift](https://github.com/linuxmint/timeshift) — Create incremental system-file restore points to recover from failures caused by PGP keys or unstable PPA packages.
+- [ubuntu-debullshit!](https://github.com/polhdez/ubuntu-debullshit) — Removes Canonical's data collection and snapd. On newer Ubuntu versions, telemetry is largely opt-out and must be disabled during installation. Original post by u/klfld.
+- [UniGetUI](https://devolutions.net/unigetui) — A command dashboard for WinGet, Scoop, Chocolatey, pip and PowerShell Gallery.
+- [UnspamifyUbuntu](https://github.com/Skyedra/UnspamifyUbuntu) — Remove Canonical promotions such as Ubuntu Pro terminal ads and ESM messages using the method in the original Ask Ubuntu post.
+- [Uptodown](https://uptodown.com/) — A cross-platform Android app store with access to a wide range of apps.
+- [Violentmonkey](https://violentmonkey.github.io/) — An open-source userscript manager with custom JavaScript support and extra features.
+- [Wintoys](https://bogdan-patraucean.github.io/about/wintoys) — Uninstalls Edge and OneDrive with the Digital Markets Act option enabled and activates God Mode, an expanded control panel. The linked workaround may help if it fails.
+- [YTDLnis](https://github.com/deniscerri/ytdlnis) — A mobile video and audio downloader using yt-dlp. A recommended alternative to Snaptube because it collects no data and uses no telemetry.
+- [Nuvio](https://nuvio.tv/) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [NuvioTV](https://github.com/NuvioMedia/NuvioTV) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Requestrr](https://github.com/thomst08/requestrr) — An app for streaming and managing torrents.
+- [SmartTube](https://smarttubeapp.github.io/) — A streaming app for Smart TVs, Android TV or Fire TV Stick, with no pop-ups.
+- [TiviMate](https://tivimate.com/) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [TizenTube](https://tizentube.app/) — A streaming app for Smart TVs, Android TV or Fire TV Stick, with no pop-ups.
+- [Viren070's Guides](https://guides.viren070.me/stremio) — A streaming app or add-on for Stremio and Nuvio.
+- [Vyla Home](https://vyla.cc/products/home) — A movie and TV streaming app.
+- [webOS Homebrew](https://webosbrew.org/) — A streaming app for Smart TVs, Android TV or Fire TV Stick, with no pop-ups.
+- [9MOD](https://9mod.com/) — A public collection of mobile tools and paid apps.
+- [A2ZAPK](https://a2zapk.io/) — An index of cracked APKs posted daily.
+- [Absolute Enable Right Click and Copy](https://addons.mozilla.org/pt-BR/firefox/addon/absolute-enable-right-click) — Enable right-clicking and copying on sites that block them. It can also remove copy protections from videos and images.
+- [Accrescent](https://accrescent.app/) — An Android app store in alpha, focused on user privacy and developer accessibility.
+- [Adobe-Downloader](https://github.com/X1a0He/Adobe-Downloader/blob/main/readme-en.md) — Macked's script for downloading Creative Cloud apps. Once downloaded, drag the apps into Activation Tool to activate them.
+- [Advanced Google Play Search](https://playsearch.kaki87.net/) — A Play Store mirror that lets users search for APKs.
+- [Aedownload](https://aedownload.com/) — Hundreds of new After Effects and Premiere Pro templates, including sound effects.
+- [AIDente](https://apphousekitchen.com/) — Extend your MacBook battery's lifespan.
+- [AlveeMods](https://t.me/AlveeMods) — Modified ARM64-v8a APK releases for uses ranging from video editing to audio playback.
+- [AN1](https://an1.com/) — An index of the latest cracked Android games and apps from other groups, with direct downloads.
+- [Android Republic](https://androidrepublic.org/portal) — Advanced, exclusive Android mods since 2014, with an emphasis on distribution quality.
+- [anti-anti-copy](https://greasyfork.org/en/scripts/7197-anti-anti-copy) — Enable copying text on sites that try to disable it.
+- [AntiAdware](https://github.com/HandyUserscripts/AntiAdware) — Prevent unwanted apps from being installed.
+- [AntiSplit-M](https://github.com/AbdurazaaqMohammed/AntiSplit-M) — Convert APKS, APKM and XAPK files into APK packages, avoiding the need for proprietary stores bundled with mod sites.
+- [APK Amp](https://apkamp.com/) — Browse thousands of popular Android apps.
+- [APK Editor Studio](https://qwertycube.com/apk-editor-studio) — A powerful, accessible tool for reverse engineering APK packages.
+- [APK Home](https://apkhome.io/) — Get premium and paid Android apps and games for free with one click.
+- [APK Mods Search](https://apkmodsearch.pages.dev/) — Find reliable sources for modified APKs.
+- [APK Thing](https://apkthing.com/) — A source for free, open-source Android apps.
+- [APKCombo](https://apkcombo.com/) — More than 8 million Android games and apps, with an emphasis on safe downloads.
+- [APKdone](https://apkdone.com/) — The latest Android app updates and technology news across a wide range of topics.
+- [APKGIT](https://apkgit.co/) — An Android platform offering software for a wide range of needs.
+- [APKKIT](https://apkkit.com/) — A source of smartphone software downloads for the general public, with an emphasis on safety.
+- [APKMB](https://apkmb.com/) — Get modified Android apps and games for free.
+- [ApkModsApp](https://apkmodsapp.com/) — A selection of modified games and free premium apps.
+- [APKMODY](https://apkmody.io/) — A curated game collection updated regularly to follow widely accepted online safety standards.
+- [ApkMos](https://apkmos.com/) — Browse a selection of Android apps.
+- [APKSum](https://apksum.com/) — A range of Android apps for different user needs.
+- [APKToy](https://apktoy.com/) — Get APK files quickly, with a focus on avoiding security issues and fake apps.
+- [ApkVision](https://apkvision.org/) — Premium apps and games available across categories and processor architectures.
+- [AppDB](https://appdb.to/) — A large selection of paid iPhone and iPad apps and lossless releases available for free download.
+- [Apps Torrent](https://appstorrent.ru/) — A Russian-language Apple user blog with articles on disabling Gatekeeper and gaining full terminal access.
+- [Appteka](https://appteka.store/) — An Android store with a large collection of free and cracked apps.
+- [aria2](https://aria2.github.io/) — A download manager and BitTorrent client similar to cURL, supporting multiple files and transfer protocols at once.
+- [arquivo corenoc.de](https://archive.org/details/digital_river) — Windows 7 ISOs formerly hosted on DigitalRiverContent, part of the Microsoft 365 CDN.
+- [AutoHotkey](https://autohotkey.com/) — Create mouse and keyboard hotkeys. The listing recommends windows-ahk as a more convenient alternative.
+- [BetterDisplay](https://github.com/waydabber/BetterDisplay) — A near-essential tool if you're not using an Apple monitor.
+- [BiglyBT](https://biglybt.com/) — A feature-rich, open-source, ad-free BitTorrent client that continues the client formerly known as Vuze.
+- [Bitwarden](https://bitwarden.com/download) — Keep passwords in a vault designed to resist information stealers. The free plan covers the basics, with extra features available on paid plans.
+- [BleachBit](https://github.com/bleachbit/bleachbit) — A privacy-focused file cleaner with no affiliation to Avast.
+- [Sci-Hub Button](https://greasyfork.org/en/scripts/370246-sci-hub-button) — Adds a button for accessing academic article sites and unlocking the article you're viewing.
+- [Brisk Download Manager](https://github.com/AminBhst/brisk) — A capable download manager, though it can be a little slow.
+- [CanvasBlocker](https://github.com/kkapsner/CanvasBlocker) — A browser extension previously recommended by FMHY that blocks JavaScript APIs used for browser fingerprinting.
+- [Cmacked](https://cmacked.com/) — Popular macOS apps and games, updated daily.
+- [Codelist](https://codelist.cc/v3) — A source for nulled WordPress themes and plugins. The listing recommends using Wordfence.
+- [Cross-Seed](https://github.com/cross-seed/cross-seed) — Find eligible torrents or revive existing downloads and send them directly to your torrent client through a Torznab indexer.
+- [CrossOver](https://codeweavers.com/crossover) — Run Windows games on macOS.
+- [CyPwn](https://ipa.cypwn.xyz/) — Tweaks and IPAs in a lightweight, intuitive interface, with AltStore support.
+- [Czkawka](https://github.com/qarmin/czkawka) — Scan in batches for duplicate files, empty folders, similar images and large system files.
+- [Deluge](https://dev.deluge-torrent.org/wiki/Download) — An open-source torrent client.
+- [DIAKOV](https://diakov.net/) — A broad software collection updated daily, with recent versions and multiple file-hosting options.
+- [DlAndroid](https://dlandroid.com/) — Free premium APKs and games with download links refreshed when they go down.
+- [dmenu](https://tools.suckless.org/dmenu) — A minimalist launcher originally built for the X Window System that also works with Wayland dotfiles. Run user- or group-defined binaries and scripts.
+- [Doceru Userscript](https://github.com/etoshy/Doceru-Userscript) — Extract books and documents from docer.ar, docubra.com and doceru.com without opening the browser inspector. Includes a download button and progress bar.
+- [Download Pirate](https://downloadpirate.com/) — A collection of LUTs, textures, sound effects, video editing plugins and motion graphics assets.
+- [Downloadly.IR](https://downloadlynet.ir/) — Engineering software, reference material and useful add-ons for everyday work.
+- [Droid Haven](https://t.me/droidhaven) — A Russian channel publishing patched or cracked premium Android games and apps.
+- [EarTrumpet](https://github.com/File-New-Project/EarTrumpet) — A Windows volume control utility with more features than you might expect.
+- [Ecológica Verde](https://bsky.app/profile/ecologica.bsky.social) — A Bluesky profile sharing reliable links to cracked paid games and software, with an active Discord group.
+- [Emby Media Server](https://emby.media/) — A self-hosted Netflix-style service for enthusiasts.
+- [farsroid](https://farsroid.com/) — Android game and app mods. Uploaded APKs are tested and approved before publication.
+- [Fido](https://github.com/pbatard/Fido) — A PowerShell script to use alongside Rufus when creating a bootable USB drive.
+- [files.dog/MSDN](https://files.dog/MSDN) — An archive preserving ISOs from the now-defunct msdn.microsoft.com (MSDN).
+- [files.rg-adguard.net](https://files.rg-adguard.net/) — An alternative to tb.rg-adguard.net.
+- [Firefox Multi-Account Containers](https://github.com/mozilla/multi-account-containers) — Separate web browsing into containers to make it harder for CDNs to track your history and cookies.
+- [Fix Reddit and Twitter/X](https://greasyfork.org/en/scripts/591356-fix-reddit-and-twitter-x/code) — View X/Twitter and Reddit posts without an account.
+- [Flathub](https://flathub.org/pt-BR) — A repository using Flatpak to make apps available across Linux distributions, as an alternative to Canonical's Snaps.
+- [Freepreset](https://freepreset.net/) — A source for premium Lightroom presets, LUTs, Photoshop actions and other design materials.
+- [FSearch](https://github.com/cboxdoerfer/fsearch) — A counterpart to Windows' Everything. Search filenames with regex or wildcards, or use the faster find command in the terminal.
+- [G-MEH](https://g-meh.com/) — Music production tools including DAWs and plugins. Sample libraries are reserved for premium members.
+- [GFXDomain](https://gfxdomain.co/) — Resources for 3D modeling, animation, motion graphics, video editing and texturing software.
+- [GoodLIB](https://goodlib.vercel.app/) — Find titles listed on Goodreads in shadow libraries such as Anna's Archive and Z-Library.
+- [GraphicEx](https://graphicex.com/) — Vector graphics, stock images, free fonts and hundreds of brochures.
+- [greasyfork.org](https://greasyfork.org/pt-BR) — A repository of useful userscripts.
+- [Gustavortech](https://gustavortech.com/) — A Brazilian Portuguese portal offering free software cracks.
+- [Haxmac](https://haxmac.cc/) — Distributes unlocked Apple and Adobe apps.
+- [Hints](https://github.com/AlfredoSequeida/hints?tab=readme-ov-file) — A keyboard-focused workflow for window managers. Follow the walkthrough to configure your own setup.
+- [Hypnotix](https://github.com/linuxmint/hypnotix) — An IPTV client for live TV, movies and series. Actively developed for Linux Mint, it can also run on other distributions via a build or Distrobox.
+- [I still don't care about cookies](https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies) — Dismiss cookie prompts across websites. A fork of I Don't Care about Cookies.
+- [iHackedit](https://ihackedit.com/) — A broad selection of free games, apps and mods.
+- [Infuse](https://firecore.com/infuse) — A media center for managing streams alongside TorBox and macFUSE.
+- [Input Remapper](https://github.com/sezanzeb/input-remapper) — Remap the side buttons on your mouse without rebuilding the kernel. An alternative to Piper.
+- [Install IDM](https://rentry.org/installidm) — A tutorial for activating Internet Download Manager, with a fallback link if the first method fails.
+- [Internet Download Manager (IDM)](https://internetdownloadmanager.com/download.html) — A paid download manager supporting many file hosts and video sites. A free trial is available.
+- [IOSGods](https://iosgods.com/) — Known for posting recent iOS app unlocks.
+- [JDownloader2](https://jdownloader.org/jdownloader2) — A download manager supporting premium file hosts such as NitroFlare when no account is required. Collect and paste the links together.
+- [kTorrent](https://apps.kde.org/ktorrent) — A BitTorrent client for Linux.
+- [LACT](https://github.com/ilya-zlobintsev/LACT) — Control GPU fan speed and clock settings. Best used with thermald and thermal-conf.xml parameters; check your card manufacturer's boost clock specifications.
+- [Let Me Downgrade](https://github.com/DavidBerdik/Let-Me-Downgrade) — A module for Android 12–15 that bypasses system restrictions on app downgrades.
+- [LibreTorrent](https://github.com/proninyaroslav/libretorrent) — Designed for smartphones.
+- [Lidarr](https://lidarr.audio/) — A music album organizer that works much like Radarr.
+- [LinOffice](https://github.com/eylenburg/linoffice) — Office 365 LTSB/LTSC/CE in a podman-compose container, based on Fmstrat's WinApps, QEMU and Docker Engine. Includes a guide and a patch for Office 2013 and Wine with Autodesk Fusion.
+- [linuxtracker.org](https://linuxtracker.org/) — A large selection of custom ISOs shared daily.
+- [LITEAPKS](https://liteapks.com/) — A long-running piracy site offering exclusive mods to users.
+- [Little Snitch](https://obdev.at/products/littlesnitch/index.html) — Restrict internet access and data transfers to specific servers.
+- [LocalCDN](https://localcdn.org/) — An alternative to Decentraleyes that redirects common web library requests, including Cloudflare CDN requests, to local copies to reduce data use.
+- [lsfg-vk](https://github.com/PancakeTAS/lsfg-vk) — An unofficial Lossless Scaling port for GNU/Linux and Steam Deck. It requires the DLL extracted from a copy of Lossless Scaling; the listing also mentions a pirated copy as a source.
+- [MacBB](https://macbb.org/) — A longstanding source of pirated Apple operating systems and apps.
+- [Macked](https://macked.app/) — An early source of pirated Apple software, still active and now charging for some cracks.
+- [MacPass](https://github.com/MacPass/MacPass) — A macOS port of the original KeePass.
+- [MAD](https://macappdownload.com/) — A wide selection of OS X apps. The site uses premium file hosts, which can be inconvenient for free users.
+- [MaGeSY](https://magesy.blog/) — A collection focused on music production, including DAWs, sample libraries, VST plugins and multitracks.
+- [Material You](https://github.com/nyas1/Material-You-app-list) — A customizable design system with typography, colors, icons and more.
+- [MCPE APK Releases](https://t.me/mcperelease) — Stable Minecraft Pocket Edition APKs with working Xbox Live. No beta builds.
+- [Medusa](https://pymedusa.com/) — An alternative to Sonarr for automatically downloading TV series.
+- [microG](https://github.com/microg/GmsCore/wiki) — Integrate apps, services and the framework with Google's servers on rooted phones. Requires the microG companion and further setup described in the listing.
+- [Microsoft Media Creation Tool](https://microsoft.com/pt-br/software-download) — Microsoft's page for downloading Windows 10/11 and creating USB installation media.
+- [Microsoft Toolkit](https://gitlab.com/-/project/11037551/uploads/f73eea2588a1ba5e81e529658089b20d/MTKV274.7z) — A multipurpose utility for activating Windows, editing components and managing licenses. See the original MyDigitalLife post.
+- [MiniDL.org](https://minidl.org/) — For Windows and macOS. See the section on bypassing premium links for NitroFlare or Rapidgator downloads.
+- [Moe's App Hub](https://moe.mohkg1017.pro/) — Curated, optimized iOS apps, from Swiftgram mods to YouTube Premium.
+- [Morphe Manager](https://morphe.software/) — Morphe is an open-source app based on ReVanced for managing modifications and fixes for YouTube and Reddit.
+- [Motrix](https://motrix.app/) — A revival of the discontinued original project, supporting HTTP, FTP, BitTorrent, magnet links and more.
+- [MPV](https://github.com/mpv-android/mpv-android/releases) — A free, open-source video player written in C, with no ads. Similar in concept to Next Player.
+- [MSJ](https://macserialjunkie.com/forum) — A Macintosh discussion forum where members exchange cracked software and games.
+- [Mutaz](https://mutaz.pro/) — Software downloads for Windows, Mac and Android, with no registration required.
+- [NanaZip](https://github.com/M2Team/NanaZip) — A 7-Zip derivative designed for a modern, secure Windows experience.
+- [NNMClub](https://nnmclub.to/forum/portal.php?c=19) — A semi-private Russian tracker.
+- [NoScript](https://noscript.net/) — Blocks website scripts and helps prevent XSS attacks. It comes preinstalled in Tor Browser.
+- [NZBHydra2](https://github.com/theotherp/nzbhydra2?tab=readme-ov-file) — Search Newznab Usenet indexers and Torznab trackers, with integration for Jackett, Sonarr and Lidarr.
+- [Onyxbits](https://onyxbits.de/) — A software distribution hub focused primarily on Android.
+- [OpenCore Legacy Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher) — An option for older iMacs that cannot run the latest system version.
+- [openuserjs.org](https://openuserjs.org/) — An alternative userscript repository.
+- [Optimizer](https://github.com/hellzerg/optimizer) — Tools designed to improve privacy and security on Windows.
+- [OS.click](https://os.click/en/Windows) — Download intact copies of recent Windows releases.
+- [OSMC](https://osmc.tv/) — A home theater media center based on Kodi, with a simple interface for Raspberry Pi and Apple TV.
+- [Passei Direto Bypass](https://greasyfork.org/en/scripts/480840-passei-direto-bypass) — Unblurs answers on the Passei Direto website.
+- [PDALIFE](https://pdalife.com/) — An alternative to conventional app stores, offering free Android and iOS app downloads.
+- [Persepolis](https://persepolisdm.github.io/) — A graphical interface for aria2 with browser extensions for LibreWolf and Firefox, maintained by the open-source community.
+- [Phoenix Project](https://phoenixproject.app/) — A successor to iAnon with a large repository of Mac apps and DAWs. Request an invite via the official IRC at irc://irc.phoenixproject.app:+6697.
+- [Platinmods](https://platinmods.com/) — A community sharing Android and iOS mods and games.
+- [Plex Media Server](https://plex.tv/) — A self-hosted Netflix-style service for your own content. It can be set up with unRAID or TrueNAS SCALE.
+- [Plexamp](https://plexamp.com/) — A music-focused alternative to Plex, available for iOS, Mac, Windows, Linux and Android.
+- [PopUpOFF](https://popupoff.org/) — Blocks pop-ups and blockers, a useful tool for anyone who dislikes ads.
+- [Port Authority](https://github.com/ACK-J/Port_Authority) — Real-time protection against port-mapping attacks. Relevant when a private tracker or warez community requires port forwarding.
+- [PowerToys](https://learn.microsoft.com/pt-br/windows/powertoys) — An open-source toolkit that improves productivity, including regex-based file renaming through PowerRename.
+- [Prowlarr](https://prowlarr.com/) — A torrent indexer similar to Jackett, with improvements.
+- [PSD Keys](https://psdkeys.com/) — Flyer templates, Photoshop mockups and a large collection of tutorials.
+- [PT-depiler](https://github.com/pt-plugins/PT-depiler) — A torrent tool that works with private tracker frameworks including NexusPHP, Unit3D and Gazelle to streamline downloads and other tasks.
+- [pyLoad](https://pyload.net/) — A lightweight Python download manager with a web interface.
+- [qBit Manage](https://github.com/StuffAnThings/qbit_manage) — Automates time-consuming tasks in qBittorrent.
+- [qBittorrent Enhanced](https://github.com/c0re100/qBittorrent-Enhanced-Edition) — A qBittorrent fork designed to block leeching clients such as Xunlei.
+- [Radarr](https://radarr.video/) — A movie-focused counterpart to Sonarr.
+- [Raiyan Mods](https://t.me/raiyanmods) — Modified Android apps for ARM64-v8a and armeabi-v7a devices, including VPNs and Telegram clients.
+- [Random Cracks](https://randomcracks.com/) — Cracked software and plugins for macOS and especially Windows 11. The listing suggests checking suspicious files with VirusTotal or the tria.ge VM.
+- [RB Mods](https://rockmods.net/) — A curated source for reliable, working premium Android apps.
+- [ReleaseAPK](https://forum.release-apk.com/index.php) — Download games, apps and themes for your mobile device.
+- [Revdl](https://revdl.com/) — A portal offering apps and games with premium features unlocked.
+- [Re𝕍ɑnced Brasil](https://t.me/revancedbrasil) — A Portuguese-language group discussing ReVanced Manager patches for YouTube, Reddit and Twitter.
+- [rTorrent](https://github.com/rakshasa/rtorrent) — A terminal-based torrent client for Linux.
+- [ruTorrent for rTorrent](https://github.com/Novik/ruTorrent) — A web interface for managing rTorrent.
+- [Seal Plus](https://github.com/MaheshTechnicals/Sealplus) — A Seal fork for downloading video and audio without an account, built on yt-dlp with Material You styling.
+- [Seeker Android](https://github.com/jackBonadies/SeekerAndroid) — An Android client for Soulseek's peer-to-peer network, written in C# and inspired by Nicotine+ documentation.
+- [select-text-inside-a-link-like-opera](https://greasyfork.org/en/scripts/789-select-text-inside-a-link-like-opera) — Select and highlight links instead of dragging them by default.
+- [SerialShack](https://serialshack.com/) — A long-running serials site posting new download links daily, along with NFO files or patches from release groups.
+- [Shelter](https://github.com/PeterCxy/Shelter) — A virtualized work profile that acts like a second phone for installing and cloning apps in a separate space.
+- [SickChill](https://sickchill.github.io/) — An alternative to Sonarr for automatically downloading TV series.
+- [SmartSerials](https://smartserials.com/) — A former forum turned serials index, with a large user base and searchable archives.
+- [Sonarr](https://sonarr.tv/) — Monitor TV series and automatically download new episodes as they appear on trackers.
+- [Stats](https://github.com/exelban/stats) — An OS X counterpart to HWiNFO.
+- [StreamX](https://streamx-app.com/) — StreamX is a simple IPTV player for iOS, with access to channels, movies and series.
+- [Streamyfin](https://github.com/streamyfin/streamyfin) — A Jellyfin client for managing media files.
+- [Stylus](https://github.com/openstyles/stylus) — Install modified CSS themes to customize websites and give them a dark appearance.
+- [Tampermonkey](https://tampermonkey.net/) — A userscript manager.
+- [Team OS](https://teamos.xyz/) — A private tracker for several release groups, with direct and torrent downloads of a wide range of software.
+- [the-eye.eu/public/MSDN](https://archive.org/details/MSDNArchive) — A 2.7 TB backup of the former The Eye's MSDN archive. Download hard-to-find ISOs such as Windows 98 and XP for free.
+- [TinkerTool](http://bresink.com/osx/TinkerTool.html) — A utility for customizing the desktop environment and other settings.
+- [TinyShield](https://cdn.jsdelivr.net/npm/@list-kr/tinyshield@latest/dist/tinyShield.user.js) — Keeps websites from detecting your ad blocker.
+- [Tixati](https://tixati.com/download) — Rearrange menus and completely change the color scheme.
+- [Top-Androids](https://top-androids.com/) — Keep up with the latest downloads.
+- [Transmission](https://transmissionbt.com/about) — A simple torrent client with thousands of torrents (5,000–10,000+), stable in its CLI version.
+- [Transmission Web](https://reddit.com/r/pirataria/comments/1n3mffa/como_configurar_o_transmission_web_para_funcionar) — Run Transmission on Android through Termux and control it from your browser.
+- [TSforge](https://massgrave.dev/tsforge) — Enables three years of extended support for Windows 10 Pro 22H2 devices. For LTSC, the note recommends using the ODT volume license to download Office and Alt App.
+- [Unlimiteddownloader](https://github.com/A-SunsetMkt-Forks/Tampermonkey-Script/blob/main/Unlimited_downloader.js) — Download HLS videos.
+- [URL-Shortener-Unshortened](https://greasyfork.org/en/scripts/5359-url-shortener-unshortener) — Adds a button beside shortened links to reveal their destination URLs.
+- [User Agent Switcher and Manager](https://github.com/ray-lothian/UserAgent-Switcher) — Makes websites see a different device type, useful for finding gaps on pages that do not require JavaScript throughout.
+- [UTM](https://github.com/utmapp/UTM/releases) — A multi-system virtual machine built on QEMU.
+- [Vfxmed](https://vfxmed.com/) — Game add-ons, presets, Blender 3D models and visual effects plugins. Some software passwords require joining the owner's Discord.
+- [Web Archives](https://github.com/dessant/web-archives) — A browser extension for finding archived and cached web pages across more than 10 search engines.
+- [Webtorrent](https://webtorrent.io/desktop) — Play movie torrents and streams without waiting for the full download.
+- [Windhawk](https://windhawk.net/) — Customize taskbar icon sizes and transparency, restore the old context menu and adjust key behavior.
+- [Windows ISOs Pastebin](https://pastebin.com/ELUQdsvx) — Mirrors for Windows 10 LTSB, LTSC and consumer edition ISOs. See the original MyDigitalLife post.
+- [Winhancer](https://github.com/memstechtips/Winhance) — Customize and unlock Windows 11 features while improving system performance and responsiveness.
+- [WinUtil](https://github.com/ChrisTitusTech/winutil) — A PowerShell script from the Chris Titus Tech YouTube channel for installing software, applying tweaks and fixes, and running updates.
+- [Youtube Alchemy](https://greasyfork.org/en/scripts/521686-youtube-alchemy) — A Swiss army knife of features and improvements for YouTube.
+- [YouTube share url si parameter remover](https://greasyfork.org/en/scripts/474050-youtube-share-url-si-parameter-remover) — Removes tracking parameters from YouTube share links.
+- [Youtube Subtitle Downloader](https://greasyfork.org/en/scripts/5368-youtube-subtitle-downloader-v20) — A userscript for downloading YouTube subtitles.
+- [Ace Stream](https://acestream.org/) — An app for streaming and managing torrents.
+- [AIOMetadata](https://github.com/cedya77/aiometadata) — A streaming app or add-on for Stremio and Nuvio.
+- [AIOStreams](https://aiostreams.org/) — A movie and TV streaming app.
+- [Android TV Optimizer](https://github.com/bryanroscoe/shield_optimizer) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Android TV Piracy](https://rentry.co/androidtvpiracy) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Android TV Tools v4](https://xdaforums.com/t/tool-all-in-one-tool-for-windows-android-tv-tools-v4.4648239) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Anime Catalogs](https://1fe84bc728af-stremio-anime-catalogs.baby-beamup.club/configure) — A streaming app or add-on for Stremio and Nuvio.
+- [Apps2Samsung](https://github.com/Apps2Samsung) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Arr Scripts](https://github.com/RandomNinjaAtk/arr-scripts) — An app for streaming and managing torrents.
+- [Atlas](https://atlas.hls.lol/) — A movie and TV streaming app.
+- [ATVLoadly](https://github.com/bitxeno/atvloadly) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Autobrr](https://github.com/autobrr/autobrr) — An app for streaming and managing torrents.
+- [Autosearch Extension](https://github.com/trossr32/sonarr-radarr-lidarr-autosearch-browser-extension) — An app for streaming and managing torrents.
+- [Awesome \*Arr](https://ravencentri.cc/awesome-arr) — An app for streaming and managing torrents.
+- [Awesome Android TV](https://github.com/Generator/Awesome-Android-TV-FOSS-Apps) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Awesome WebOS](https://github.com/tolgakurtuluss/awesome-webos) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Blackb0x](https://github.com/NSSpiral/Blackb0x) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [ChanSort](https://github.com/PredatH0r/ChanSort) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [ClipsBoX](https://clipbox.mov/) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Flicky](https://github.com/mlm-games/flicky) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Gir Society](https://discord.gg/WHxeZ3aTtb) — A movie and TV streaming app.
+- [Go2TV](https://github.com/alexballas/go2tv) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [IbbyLabs Uptime Tracker](https://uptime.ibbylabs.dev/) — A streaming app or add-on for Stremio and Nuvio.
+- [iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Jellyfin Smart TV Clients](https://github.com/awesome-jellyfin/awesome-jellyfin/blob/main/CLIENTS.md) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Jellyfin Tizen](https://github.com/jellyfin/jellyfin-tizen) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Kaptain.Stream](https://kaptain.stream/) — A streaming app or add-on for Stremio and Nuvio.
+- [Magnolia](https://github.com/chwair/magnolia) — An app for streaming and managing torrents.
+- [MuTube](https://github.com/Exaphis/mutube) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Nuvio Desktop](https://github.com/NuvioMedia/NuvioDesktop) — An app for streaming and managing torrents.
+- [NuvioHub](https://nuviohub.pages.dev/) — A streaming app or add-on for Stremio and Nuvio.
+- [Powder](https://powder.media/) — An app for streaming and managing torrents.
+- [RapidBay](https://github.com/hauxir/rapidbay) — An app for streaming and managing torrents.
+- [RoMote](https://github.com/wseemann/RoMote) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [rqbit](https://github.com/ikatson/rqbit) — An app for streaming and managing torrents.
+- [Simkl Stremio](https://simkl.com/apps/stremio) — A streaming app or add-on for Stremio and Nuvio.
+- [SkyStream](https://skystream.site/) — A movie and TV streaming app.
+- [smart-tv-telegram](https://github.com/andrew-ld/smart-tv-telegram) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [SmartTwitchTV](https://github.com/fgl27/SmartTwitchTV) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Stremio Account Bootstrapper](https://github.com/DryKillLogic/stremio-account-bootstrapper) — A streaming app or add-on for Stremio and Nuvio.
+- [Stremio Addon Manager](https://addon-manager.viren070.me/) — A streaming app or add-on for Stremio and Nuvio.
+- [Torlink](https://torlink.bairon.dev/) — An app for streaming and managing torrents.
+- [Trakt Stremio](https://2ecbbd610840-trakt.baby-beamup.club/) — A streaming app or add-on for Stremio and Nuvio.
+- [Twoku](https://github.com/worldreboot/twitch-reloaded-roku) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+- [Unpackerr](https://unpackerr.zip/) — An app for streaming and managing torrents.
+- [Up Next](https://up-next.dontwanttos.top/) — A streaming app or add-on for Stremio and Nuvio.
+- [Vega-Desktop](https://github.com/vega-org/vega-desktop) — A movie and TV streaming app.
+- [VLC-Bittorrent](https://github.com/johang/vlc-bittorrent) — An app for streaming and managing torrents.
+- [WatchWave](https://watchwave.pro/) — A movie and TV streaming app.
+- [webtorrent-mpv-hook](https://github.com/mrxdst/webtorrent-mpv-hook) — An app for streaming and managing torrents.
+- [WizTorrent](https://wiztorrent.com/) — An app for streaming and managing torrents.
+- [Wyzie Subs](https://sub.wyzie.io/) — An app for streaming and managing torrents.
+- [YTCast](https://github.com/MarcoLucidi01/ytcast) — A streaming app for Smart TVs, Android TV or Fire TV Stick.
+
+[↑ Back to contents](#contents)
+
+## Conversion and Editing
+
+- [Media.io](https://www.media.io/) — Online AI tools for editing video, images and music.
+- [CloudConvert](https://cloudconvert.com/) — Convert documents, images, audio and video between formats.
+- [Kapwing](https://www.kapwing.com/) — A collaborative video editor with captioning and trimming tools.
+- [123Apps](https://123apps.com/pt/) — A Portuguese-language toolkit for editing media and working with PDFs.
+- [Clideo](https://clideo.com/) — Browser tools for trimming, joining and resizing videos.
+- [HandBrake](https://handbrake.fr/) — Convert local videos to formats such as MP4 and WebM.
+- [Audacity](https://www.audacityteam.org/) — Record, trim and export audio in several formats.
+- [VLC](https://www.videolan.org/vlc/) — Play multimedia files and convert local recordings.
+- [Ezgif](https://ezgif.com/video-to-gif) — Turn video clips into animated GIFs.
+- [Image Splitter](https://postcron.com/image-splitter/en/) — Split images into a grid for posting in separate pieces.
+- [OBS Studio](https://github.com/obsproject/obs-studio) — Open Broadcaster Software is a popular open-source tool for screen recording and live streaming.
+- [Tenacity](https://tenacityaudio.org/) — Tenacity is an Audacity fork that reduces background noise and uses spectrogram analysis to check the authenticity of FLAC transcodes.
+- [After Codecs](https://autokroma.com/AfterCodecs/Download) — Adds an option to convert videos to MP4 in After Effects.
+- [davincibox](https://github.com/zelikos/davincibox) — Installs DaVinci Resolve's required dependencies on Fedora and Nobara. The nonlinear video editor is described as watermark-free and free to use most of the time.
+- [eCut](http://eng.e-cut.ru/) — A plugin to optimize CorelDRAW Graphics Suite 2025/2026.
+- [MKVToolNix](https://mkvtoolnix.download/downloads.html) — Combine video formats into MKV files with one or more subtitle and audio tracks.
+- [OpenCut](https://opencut.app/) — An open-source CapCut alternative in beta, awaiting a major overhaul from the maintainer. Runs in a web UI without a dedicated app.
+- [Quod Libet](https://quodlibet.readthedocs.io/en/latest/downloads.html) — A free, regularly updated Linux audio player comparable to foobar2000 or AIMP, with tags, playlists, albums and ratings.
+- [RVE](https://github.com/TNTwise/REAL-Video-Enhancer) — An experimental continuation of RIFE ESRGAN for frame-rate interpolation and video optimization, mostly offline.
+- [SubtitleEdit](https://github.com/SubtitleEdit/subtitleedit/releases) — A tool for adjusting timing and streamlining work on SRT subtitles.
+- [VLsub](https://github.com/opensubtitles/vlsub-opensubtitles-com) — Download subtitles directly in VLC without opening the OpenSubtitles website.
+
+[↑ Back to contents](#contents)
+
+
+## Games and Piano
+
+- [itch.io](https://itch.io/games/html5) — Independent HTML5 games to play in your browser.
+- [Antstream Arcade](https://www.antstream.com/) — A catalog of retro games available through streaming, with paid plans.
+- [Board Game Arena](https://boardgamearena.com/) — Play online board games with friends.
+- [Akinator](https://pt.akinator.com/) — A question-based game that tries to guess the character you're thinking of.
+- [GeoGuessr](https://www.geoguessr.com/) — A geography guessing game with street imagery and a map for placing guesses.
+- [Virtual Piano Online](https://virtualpiano.online/) — A browser piano playable with your computer keyboard.
+- [Virtual Piano](https://virtualpiano.net/) — A virtual piano for playing melodies on your keyboard.
+- [Windows 93](https://www.windows93.net/) — An interactive art project simulating a fictional retro operating system.
+- [SNESFun](https://snesfun.com/) — SNESFun offers Super Nintendo games in the browser, including multiplayer.
+- [RetroGames](https://www.retrogames.cc/) — Browser emulation for classic games across several consoles.
+- [AnkerGames](https://ankergames.net/) — Popular nostalgic games packaged as preinstalled ZIP files.
+- [Axekin](https://axekin.com/) — A project from the AnkerGames development team offering free game download links without adware or unwanted extras.
+- [ClownMDEmu](https://clownacy.wordpress.com/tag/clownmdemu) — A frontend for games from the 16-bit Sega era.
+- [CrazyGames](https://crazygames.com/) — Free browser games, with new titles uploaded daily.
+- [Dolphin](https://br.dolphin-emu.org/) — An emulator with broad compatibility for Wii and GameCube games.
+- [DuckStation](https://duckstation.org/) — A PS1 emulator focused on gameplay, speed and long-term accessibility.
+- [ElAmigos](https://elamigos.site/) — Lossless PC game releases without audio re-encoding, including video and textures. A popular source for new PC games.
+- [ElEnemigos](https://elenemigos.com/) — A selection of Steam games with DRM restrictions removed, packaged as ZIP files.
+- [FitGirl Repacks](https://fitgirl-repacks.site/) — A Russian repacker that grew from a home archivist into a widely known lightweight release source.
+- [Flashpoint Archive](https://flashpointproject.github.io/flashpoint-database/search) — A preservation project for games and shorts made with Adobe Flash Player, including titles from the former Click Jogos and Ojogos sites.
+- [Friv](https://friv.com/) — A longstanding game portal for desktop and smartphones, without ad interruptions.
+- [Game Bounty](https://gamebounty.world/) — Preinstalled new and classic games across genres including shooters, action, racing and VR.
+- [GOG Games](https://gog.squid.wtf/) — Free downloads from the GOG library across genres such as RTS, boomer shooters and simulation. Unrelated to GOG.com.
+- [Heroic Games Launcher](https://heroicgameslauncher.com/) — Brazilian software adding compatibility for .NET and other Microsoft libraries through tools such as Proton GE, winecfg and Winetricks.
+- [Hydra](https://github.com/hydralauncher/hydra) — Hydra is a game launcher with an integrated BitTorrent client and a self-managed repack scraper.
+- [Internet Archive](https://archive.org/details/emulation) — A nonprofit open archive with hundreds of ROM sets, Xbox 360 games in GoD format for RGH and CD-ROM dumps as ISOs.
+- [Jacutem Sabão](https://jacutemsabao.bitbucket.io/download.html) — A fan-made Brazilian Portuguese translation of Phoenix Wright / Ryūichi Naruhodō.
+- [KaOsKrew](https://kaoskrew.org/) — Veteran rippers who have produced rips and repacks for at least two decades.
+- [Kega Fusion](https://carpeludum.com/kega-fusion) — A highly optimized emulator focused on accuracy.
+- [MiNERVA Archive](https://minerva-archive.org/browse/No-Intro) — A backup organized by r/savemyrient of the now-defunct Myrient collection, over 200 TB in size.
+- [Not UltraNX](https://not.ultranx.ru/en) — The UltraNX project site, covering Switch custom firmware focused on tweaks and fast, ad-free ROM downloads.
+- [Online Fix](https://online-fix.me/) — Play pirated games online with friends for free, with Steam invitation support.
+- [PCSX2](https://pcsx2.net/) — A project over 20 years old that runs most games at full speed. Its BIOS is listed in the r/Roms megathread under Emulation Lair.
+- [Ported2Browser](https://ported2browser.com/?lang=pt) — A hub for community ports of AAA games to browsers. Some require a capable GPU.
+- [Project Restoration](https://github.com/leoetlino/project-restoration) — A 3DS Majora's Mask patch addressing several well-known issues.
+- [r/Roms Megathread](https://r-roms.github.io/) — ROM dumps for many consoles, with popular titles linked through archive.org.
+- [RetroArch](https://retroarch.com/) — A graphical interface for running DOS and PC-98 programs on various PCs and platforms.
+- [RHDN](https://romhacking.net/) — ROM hacks, quality-of-life patches and other projects for 8-, 16-, 32- and 64-bit games.
+- [Rom Hustler](https://romhustler.org/) — A broad selection of ROMs available to download for free.
+- [RomUlation](https://romulation.org/) — Revisit retro console games from the fifth and sixth generations on your computer.
+- [Ryujinx](https://git.ryujinx.app/ryubing/ryujinx) — A fork by GreemDev of the discontinued original C# Switch emulator.
+- [shadPS4](https://shadps4.net/downloads) — A Qt-based emulator for running PS4 games on Windows, Linux and macOS.
+- [Smash Remix](https://smash64.online/remix) — Adds new levels and extensive content to a classic Nintendo 64 brawler.
+- [SMWC](https://smwcentral.net/?p=main) — A preservation space for ROM hacks and fan games based on Nintendo's popular franchises.
+- [SSega](https://ssega.com/) — Classic 16-bit Sega Genesis/Mega Drive games in your browser.
+- [Steam Ticket Generator](https://github.com/denuvosanctuary/steam-ticket-generator) — A method previously recommended by cs.rin.ru for sharing a Denuvo token between users.
+- [Unleashed Recompiled](https://github.com/hedge-dev/UnleashedRecomp?tab=readme-ov-file) — An unofficial Windows and Linux port of Sonic Unleashed from Xbox 360, reimplemented in C++.
+- [Vimm's Lair](https://vimm.net/) — A ROM preservation site covering hundreds of systems and games, described as a particularly safe and reliable source.
+- [General Emulation Wiki](https://emulation.gametechwiki.com/index.php/Main_Page) — A regularly updated list of active emulators.
+- [Abandonware Games](https://abandonwaregames.net/) — An archive preserving classic games for many systems and consoles, with downloads available.
+- [Addicting Games](https://addictinggames.com/) — A popular gaming site reaching more than ten million distinct users each month.
+- [Appnetica](https://appnetica.com/) — A Russian-language site that often posts GOG.com rips in advance.
+- [ares](https://ares-emu.net/) — An open-source, cross-platform emulator focused on accuracy and smooth performance.
+- [Arkadium Games](https://arkadium.com/) — Free online games including cards, puzzles and crosswords.
+- [Best NES Games](https://archive.org/details/best-nes-games) — A collection of 180 games in a 19 MB ZIP file. Download and extract it to play.
+- [BlueRoms](https://blueroms.ws/) — A large ROM collection for PS1, PS2, PS3, PSP, Wii, 3DS and more.
+- [Brazil Alliance](https://brazilalliance.com.br/) — An emulator or tool for classic console games.
+- [CDRomance](https://cdromance.com/) — A collection of sixth-generation 128-bit console games and 8-bit titles, with a redesigned mobile interface.
+- [Cemu](https://cemu.info/) — Play most games for an underrated Nintendo console, with new features added annually.
+- [Translation Hub](https://centraldetraducoes.net.br/) — An emulator or tool for classic console games.
+- [Classic games online](https://playclassic.games/) — Play classic DOS and other nostalgic system games directly in your browser.
+- [ClassicReload](https://classicreload.com/) — More than 6,000 preserved abandonware titles that run natively in the browser.
+- [CODEX](https://skidrowcodex.net/) — A warez group founded in mid-2014, known for repacks of popular games with Denuvo removed.
+- [Cool Math Games](https://coolmathgames.com/) — A site designed to look educational when you're idle in class or at work.
+- [Cylum's Sega Master System ROM Collection](https://archive.org/details/cylums-sega-master-system-rom-collection) — A selection of familiar games from several Sega platforms.
+- [Decomp.dev](https://decomp.dev/projects) — Progress reports for decompilation projects on GitHub and other sites.
+- [Decompedia](https://wiki.decomp.dev/) — A community-run wiki for video game decompilation.
+- [DODI Repacks](https://dodi-repacks.site/) — A well-known repacker considered among the best in pirated PC games.
+- [DOSBox-X](https://dosbox-x.com/) — Preserves DOS classics and variants by making them playable on modern desktops and laptops.
+- [Ecológica Verde](https://x.com/Ecologica2Verde) — A profile sharing torrent links for games, with an active Discord group.
+- [edge](https://edgeemu.net/) — Classic Atari, Nintendo and Sega games available as free ROM downloads.
+- [Egg NS Roms](http://eggnsemulator.com/nintendo-switch-roms) — Nintendo Switch ROMs in NCP and XCI formats. The listing recommends a VPN for access.
+- [EPINGI](https://epingi.com/) — A newer site. The listing advises checking downloads in a VM or Windows Sandbox first.
+- [ePSXe](https://epsxe.com/) — A fast, approachable emulator for revisiting the PSX library.
+- [FCEUX](https://fceux.com/web/home.html) — A package combining casual games with advanced emulation.
+- [Flycast](https://github.com/flyinghead/flycast) — A cross-platform emulator supporting Naomi, Naomi 2 and Atomiswave.
+- [Free 80s Arcade](https://free80sarcade.com/) — Free classic games for Atari, NES, ColecoVision, Sega and more, playable in browsers or on smartphones.
+- [Free GOG PC Games](https://freegogpcgames.com/) — DRM-free games from sources screened before downloads are made available.
+- [Free Linux PC Games](https://freelinuxpcgames.com/) — Preinstalled games and installers that run directly on Linux without Wine.
+- [Fórum RHDNBR](https://romhacking.net.br/) — An emulator or tool for classic console games.
+- [Gamdie](https://gamdie.com/) — A source of newly added free, preinstalled games. Its name combines game and indie.
+- [Games 4 You](https://g4u.to/) — A gamer-built catalog with details for each release, including genre, year and description.
+- [GamesPCFull](https://gamepcfull.com/) — Modern games from release and cracking groups including Tenoke, Goldberg and ElAmigos.
+- [GAMEVICIO](https://gamevicio.com/traducoes) — An emulator or tool for classic console games.
+- [GGames](https://ggames.com.br/) — An emulator or tool for classic console games.
+- [GLOAD](https://gload.to/) — A release site known in the scene, with a range of free, easy-to-use file hosts.
+- [GOG Galaxy](https://gog.com/galaxy) — A Windows and macOS gaming app developed and maintained by the company behind GOG.com.
+- [Hyper DBZ](https://network.mugenguild.com/balthazar/hyperdbz/index.html) — A Mugen-based fan game refined over the years, inspired by DBZ Hyper Dimension for SNES.
+- [Iguinho](https://iguinho.com.br/jogos-m.html) — A well-known Brazilian site from the 2000s and 2010s that still offers games for learning and entertainment.
+- [io Games](https://iogames.space/) — A large game collection updated daily.
+- [Subtitled and Dubbed Games](https://jogostraduzidos.com/) — An emulator or tool for classic console games.
+- [KikaChan](https://kikachangames.github.io/projetos) — A group translating, adapting and porting Higurashi games into Brazilian Portuguese, with care for the original works.
+- [Legacy Launcher](https://llaun.ch/pt-BR) — A Minecraft app without bundled software, presented as an alternative to TLauncher. The Portuguese site remains active without DMCA issues.
+- [Lemuroid](https://f-droid.org/en/packages/com.swordfish.lemuroid) — An ad-free, open-source Android emulator released under GPLv3.
+- [Lutris](https://lutris.net/) — A universal game launcher for GNU/Linux, similar in concept to Heroic Games Launcher.
+- [MAME](https://mamedev.org/) — Simulation of Capcom, SNK and GAELCO arcade systems on ARM and x64 PCs.
+- [Mednafen](https://mednafen.github.io/) — A lightweight terminal-based emulator using OpenGL and SDL.
+- [melonDS](https://melonds.kuribo64.net/) — Fast, accurate emulation with a range of features.
+- [Mesen](https://github.com/nesdev-org/MesenCE) — A multi-system emulator built in C++ and C#, with its own debugger and support for Windows and macOS.
+- [mGBA](https://mgba.io/) — Fast enough for lower-powered hardware while remaining portable.
+- [My Abandonware](https://myabandonware.com/) — Founded in February 2009, this archive has preserved thousands of retro and vintage games.
+- [Nitrome](https://nitrome.com/all-games) — A page from the creators of Shovel Knight and Magic Touch, featuring mobile and HTML5 games.
+- [NSW Torrent Library](https://nswtl.info/) — A Telegram bot offering Switch ROMs as an alternative if a favorite ROM site goes down.
+- [NXBrew](https://nxbrew.net/) — One-click downloads of recent Nintendo Switch NSP, XCI and NSZ files. The listing recommends PopupOFF because of anti-adblock prompts.
+- [Old Games Download](https://oldgamesdownload.com/) — A project preserving nostalgic games no longer sold or available for download.
+- [Old-Games.RU](https://old-games.ru/) — A resource on classic computer games. Use a translator or Filipe Dev's Translate Web Pages extension.
+- [OpenEmu](https://openemu.org/) — Customizable software that emulates a wide range of game systems.
+- [Ova Games](https://ovagames.com/) — A game catalog, download site or platform.
+- [PiviGames](https://pivigames.blog/) — Free game downloads, sometimes based on ElAmigos releases, with MediaFire and MEGA hosting options.
+- [Play Retro Games Online](https://playretrogames.com/) — Play retro classics online from SNES, NES, Sega, GBA, GBX and more.
+- [Playnite](https://playnite.link/) — A Windows-only app that syncs favorite games with your Steam and Epic Games accounts.
+- [Portal Digerati](https://digerati.vinizinho.net/) — A catalog of Digerati Editorial media hosted on the Internet Archive.
+- [PPSSPP](https://ppsspp.org/) — Play in Full HD or higher with post-processing shaders and other effects.
+- [Prism Launcher Cracked](https://github.com/Diegiwg/PrismLauncher-Cracked?tab=readme-ov-file) — A community-maintained, free and open-source Prism Launcher derivative that supports offline Minecraft accounts. Also available for Unix and OS X.
+- [Project64](https://pj64-emu.com/) — A free, open-source C++ emulator currently available only for Windows.
+- [PSX Downloads](https://psxdownloads.us/) — Selected PS1, PS2 and PS3 games translated and fan-dubbed into Brazilian Portuguese.
+- [PT-BR Hud • SRB2](https://mb.srb2.org/addons/pt-br-hud-hud-brasileiro.5400) — Sonic Robo Blast 2 is a fan game updated since 1998. This small mod translates only the score and time HUD. You can also play in your browser.
+- [puNES](https://github.com/punesemu/puNES) — A Nintendo Entertainment System emulator built with Qt.
+- [Rave](https://ravegamesearch.pages.dev/) — A search engine for finding free video game downloads, with new links and an updated list of sites.
+- [redream](https://redream.io/) — This compact package, under 4 MB, can render Dreamcast classics in 1080p or 4K.
+- [Reloaded Steam](https://reloadedsteam.com/) — Preinstalled games with direct download links and full DLC content.
+- [Retro Games](https://retrogamesonline.io/) — Preserves retro games across many systems and genres.
+- [Retro Games Lib](https://retrogameslib.com/) — Play NES, SNES, Mega Drive, Game Boy, PlayStation, Nintendo 64, MSX, arcade and other games in your browser, including on mobile. The interface is in Portuguese.
+- [Retro Roms "Best" Set](https://archive.org/details/retro-roms-best-set) — A selection of classic games from the Internet Archive, based on popular recommendations.
+- [RetroGames](https://retrogames.cz/) — Video games from the 1980s and 1990s for consoles and platforms no longer available.
+- [Rezi](https://rezi.one/) — A fast, ad-free game search engine with a database updated every 24 hours and a broad catalog.
+- [Rippersanime](https://forum.rippersanime.info/viewforum.php?f=17) — An English translation of the PS1 game Gunnm (Battle Angel Alita).
+- [RomHack Plaza](https://romhackplaza.org/) — A site similar to RHDN, useful as a backup if romhacking.net goes offline.
+- [ROMSFUN](https://romsfun.com/) — A directory of hard-to-find PS3 and Xbox 360 ISOs. The site is relatively stable.
+- [Romspedia](https://romspedia.com/) — An encyclopedia of ROMs and ISOs with game downloads. The listing recommends a VPN for access.
+- [RomsPortugues](https://romsportugues.com/) — An emulator or tool for classic console games.
+- [ROMSPURE.CC](https://romspure.cc/) — Browse more than 30,000 verified ROMs, including 3,000 with updates already applied and 5,000 fan translations.
+- [Rosalie's Mupen GUI](https://github.com/Rosalie241/RMG) — A C++ frontend and wrapper for Mupen64Plus with a simple interface.
+- [RPCS3](https://rpcs3.net/) — Bring the console's extensive game library to PC to preserve its legacy.
+- [SameBoy](https://sameboy.github.io/) — A user-friendly, open-source emulator for all operating systems.
+- [Scene.cat](https://scene.cat/) — A friendly forum focused on repacks from DODI, FitGirl and other repackers.
+- [Snes9x](https://github.com/snes9xgit/snes9x) — A Linux-compatible emulator optimized and updated each year.
+- [Steam Auto Crack](https://gitlab.com/steamautocracks/Steam-auto-crack) — A graphical tool for offline games that require a Steam license. It removes Steam DRM and the need for the official desktop client.
+- [SteamRIP](https://steamrip.com/) — Free, preinstalled games with no content removed or compressed. The listing describes the source as reliable.
+- [The Collection Chamber](https://collectionchamber.blogspot.com/) — A substantial selection of classic games optimized for modern Windows.
+- [Torrminatorr](https://torrminatorr.com/) — Free games for Unix systems, including GOG and other scene releases.
+- [Tribo Gamer](https://tribogamer.com/traducoes) — An emulator or tool for classic console games.
+- [VisualBoyAdvance-M](https://vba-m.com/) — A fast, lightweight, easy-to-use emulator focused on handheld consoles.
+- [Vita3K](https://vita3k.org/) — An experimental, open-source emulator available across platforms.
+- [VNDB](https://vndb.org/) — A database for visual novels and fan translation teams, including Portuguese-language projects.
+- [webЯcade](https://webrcade.com/) — A cloud-hosted library of homebrew games across many platforms.
+- [WinWorld](https://winworldpc.com/library/games) — An archive of shareware and abandonware from the DOS and Unix microcomputer era.
+- [Xatab](https://byxatab.com/) — A widely recognized repacker in the pirated games scene.
+- [xemu](https://xemu.app/) — An open-source app for playing original Xbox titles.
+- [xenia](https://xenia.jp/download) — An experimental fork for running Xbox 360 games on modern desktops.
+- [yuzu](https://krakenfiles.com/view/xFdCTjoGjv/file.html) — Development has ended, but games can still be tried with this open-source emulator.
+
+[↑ Back to contents](#contents)
+
+## Writing
+
+- [WordCounter](https://wordcounter.net/) — Counts words and characters and shows how often terms appear.
+- [DeepL Write](https://www.deepl.com/pt-BR/write) — Suggests improvements to grammar, vocabulary and style.
+- [Honorless](https://honorless.net/progressbar.htm) — A progress bar for tracking a project's word-count goal.
+- [Writertopia](https://www.writertopia.com/toolbox/wordcount) — Writertopia's word meter shows how much writing remains.
+- [Random Words](https://www.palavrasaleatorias.com/) — Generates random Portuguese words for creativity exercises.
+- [RanGen](https://www.rangen.co.uk/chars/pergen.php) — RanGen suggests personality traits for characters.
+- [Springhole • Perfil](https://www.springhole.net/writing_roleplaying_randomators/profilecreator.htm) — Springhole generates character profiles with random attributes.
+- [Springhole • Nomes](https://www.springhole.net/writing_roleplaying_randomators/namegens.htm) — Springhole's collection of name generators for different settings.
+- [Behind the Name](https://www.behindthename.com/random/?) — Behind the Name generates names with filters for linguistic origin.
+- [Springhole • Enredos](https://www.springhole.net/writing_roleplaying_randomators/plotgens.htm) — Story generators for plots, genres and starting prompts.
+- [Fan Fiction Prompts](https://perfectlyrose.tumblr.com/post/101118660910/au-prompts-masterlist-of-lists) — A list of ideas for reimagining characters in alternate universes.
+- [Springhole • Fanfic](https://www.springhole.net/writing_roleplaying_randomators/fanfictionplot.htm) — Generates scenarios for writing fan fiction.
+
+[↑ Back to contents](#contents)
+
+## Art and History
+
+- [Getty Museum](https://www.getty.edu/art/collection/) — Search for artworks and objects in the museum's collection.
+- [Make 8-bit Art](https://make8bitart.com/) — A pixel art editor for drawing in an 8-bit style.
+- [Picrew](https://picrew.me/) — Create avatars by combining parts illustrated by community artists.
+- [Artchive](https://www.artchive.com/) — An art gallery with works, artist biographies and information on art movements.
+- [Google Arts & Culture](https://artsandculture.google.com/?hl=pt) — Google's museum collections, virtual tours and themed exhibitions.
+
+
+- [Monoskop](https://monoskop.org/Monoskop) — A wiki of references and articles on art, media and the humanities.
+- [Old Book Illustrations](https://www.oldbookillustrations.com/illustrations/) — An archive of illustrations from older books.
+- [Rijksmuseum](https://www.rijksmuseum.nl/en/collection) — Explore the Rijksmuseum collection and examine details of individual works.
+- [Charlie Chaplin Archive](https://www.charliechaplinarchive.org/en) — Documents, scripts and photographs from Charlie Chaplin's career.
+- [Cartas de Van Gogh](https://vangoghletters.org/vg/letters.html) — A digital edition of Vincent van Gogh's correspondence.
+- [Victoria and Albert Museum](https://www.vam.ac.uk/articles/entartete-kunst-the-nazis-inventory-of-degenerate-art) — The V\&A presents the Nazi inventory of works classified as "degenerate art."
+- [Universidade Livre de Berlim](https://emuseum.campus.fu-berlin.de/eMuseumPlus?service=ExternalInterface\&lang=en) — A Free University of Berlin database for researching artworks confiscated by the Nazis.
+- [LIFE Archive](https://images.google.com/hosted/life) — LIFE magazine's photo archive, hosted by Google.
+- [NASA Images](https://www.nasa.gov/images/) — Image galleries of space missions, planets and telescopes.
+
+
+- [Arthur Holmes](https://www.youtube.com/playlist?list=PL9GwT4_YRZdBf9nIUHs0zjrnUVl-KBNSM) — Wheaton College's 81-video playlist on the history of philosophy.
+- [Harvard • Virginia Woolf Album](https://nrs.lib.harvard.edu/URN-3:FHCL.HOUGH:4395032:VIEW?n=1) — A photo album of Monk's House preserved by Harvard University.
+- [Art Institute of Chicago](https://www.artic.edu/collection) — Search the Art Institute of Chicago's collection by work or artist.
+
+[↑ Back to contents](#contents)
+
+## Jobs and Remote Work
+
+- [Coursera](https://www.coursera.org/articles/how-to-prepare-for-an-interview) — An English-language guide to preparing for a job interview.
+- [Dicas de emprego de Martha Pagani](https://docs.google.com/spreadsheets/d/1J3Anw_o4vqZdnXIgnEL5rBhmoPYo8QNjih_ntt2GSA0/edit?usp=sharing) — A spreadsheet with guidance for job seekers.
+- [Vagas.com](https://www.vagas.com.br/) — A Brazilian platform for posting resumes and applying for jobs.
+- [InfoJobs](https://www.infojobs.com.br) — A job board with company profiles and employee reviews.
+- [Trampos](https://trampos.co/) — Jobs and projects, with an emphasis on communications, creative work and technology.
+- [Curriculum](https://www.curriculum.com.br) — A resume database and job listings for Brazil.
+- [Indeed Brasil](https://br.indeed.com/) — Search jobs by title, company and location.
+- [CIEE](https://portal.ciee.org.br/) — Internships and apprenticeships for students and young people.
+- [Catho](https://www.catho.com.br/) — A Brazilian portal for finding jobs and posting resumes.
+- [99Freelas](https://www.99freelas.com.br/) — Brazilian freelance projects open to proposals from professionals.
+- [We Work Remotely](https://weworkremotely.com/) — An international job board exclusively for remote roles.
+- [Workana](https://www.workana.com/) — Project-based hiring with a strong presence in Latin America.
+- [Upwork](https://www.upwork.com/) — An international platform for hourly and project-based work.
+- [SkipTheDrive](https://www.skipthedrive.com/#browse) — Search remote jobs by field.
+- [Remote OK](https://remoteok.com/) — International remote jobs across several fields.
+- [99designs](https://99designs.com.br/) — Design projects and contests for brands, websites and other creative work.
+- [VintePila](https://www.vintepila.com.br/) — A Brazilian freelance services catalog with fixed prices and deadlines.
+- [Freelancer.com.br](https://freelancer.com.br/) — A Brazilian directory for finding independent professionals.
+- [GetNinjas](https://www.getninjas.com.br/) — Request quotes for local or digital services.
+- [Working Nomads](https://www.workingnomads.com/jobs) — Remote opportunities organized by profession, for work from anywhere.
+- [Freelancer internacional](https://www.br.freelancer.com/) — The Brazilian version of Freelancer, where professionals can bid on projects.
+- [Virtual Vocations](https://www.virtualvocations.com/) — A catalog of remote jobs focused on the United States.
+- [Toptal](https://www.toptal.com/) — A network of selected professionals for technology, design and business projects.
+- [Jobspresso](https://jobspresso.co/) — A selection of remote jobs in technology, marketing and support.
+- [Remotive](https://remotive.com/) — A remote job board with filters by profession and region.
+- [Job Interview Guide](https://gallery.mailchimp.com/e3ab10e0da70e9f121f037e2b/files/how_to_prepare_for_an_interview.2.pdf) — An English-language guide to preparing for job interviews.
+- [Home Agent](https://www.homeagent.com.br/) — A remote customer service site with a "Quero ser agente" (Become an Agent) application option.
+- [WeLancer](https://cc.welancer.com/defaultwelancer.aspx) — The WeLancer community for design professionals.
+- [Authentic Jobs](https://authenticjobs.com/) — Jobs for designers, developers and creative professionals.
+- [PartnerHero](https://www.partnerhero.com/) — Customer support services from the team that joined Crescendo.
+
+[↑ Back to contents](#contents)
+
+## Selling Art and Design
+
+- [Zazzle](https://www.zazzle.com.br/) — Personalized invitations, stationery and gifts for sale.
+- [Redbubble](https://www.redbubble.com/) — Artist-designed prints applied to clothing and objects on demand.
+- [Society6](https://society6.com/) — Art prints for home decor and framing.
+- [Colab55](https://www.colab55.com/) — A shop for decor, fashion and stationery featuring original art.
+- [VideoHive](https://videohive.net/) — A stock library of videos, effects and templates for audiovisual editing.
+- [3DOcean](https://3docean.net/) — A marketplace for 3D models, textures and print-ready files.
+- [ThemeForest](https://themeforest.net/) — WordPress themes and website templates for different platforms.
+- [GraphicRiver](https://graphicriver.net/) — A marketplace for fonts, logos, icons and other graphic assets.
+- [IdeaSlides](https://ideaslides.com/) — A global platform offering premium, original, fully editable PowerPoint templates for business presentations, investor pitch decks, marketing plans and data reports. Create professional, visually compelling presentations with less effort.
+- [Adobe Stock](https://stock.adobe.com/br/) — A library of photos, vectors and videos to license or contribute to.
+- [iStock](https://www.istockphoto.com/br) — A stock library of photos, videos and illustrations for licensing.
+- [Loja Integrada](https://lojaintegrada.com.br/) — Set up a shop for handmade products and manage orders.
+- [Urban Arts](https://www.urbanarts.com.br/) — A catalog of paintings, compositions and galleries.
+- [Etsy Brasil](https://www.etsy.com/) — Browse and search handmade products with prices in Brazilian reais.
+
+[↑ Back to contents](#contents)
+
+
+## Privacy and Communication
+
+- [Proton Mail](https://proton.me/pt-br/mail) — An email service with encryption and privacy features.
+- [SimpleLogin](https://simplelogin.io/) — Create alternate email addresses that forward messages to your personal inbox.
+- [Mozilla Monitor](https://monitor.mozilla.org/) — Mozilla Monitor checks whether an email address appears in known data breaches.
+- [Google Finder](https://www.google.com/android/find/) — Find Android devices associated with your Google Account.
+- [Telegram • Figurinhas](https://t.me/stickers) — The @stickers bot creates and manages sticker packs.
+- [Bitly](https://bitly.com/) — Shorten web addresses and generate QR codes.
+- [10 Minute Mail](https://10minutemail.com) — A disposable inbox that initially lasts ten minutes.
+- [Guerrilla Mail](https://www.guerrillamail.com/pt/) — Disposable email with a Portuguese interface for receiving and sending messages.
+- [DispoEmail](https://dispoemail.org/) — DispoEmail is a free, multilingual disposable email service that helps users protect their personal email addresses from spam and unwanted exposure.
+- [Exchange Rate Bot](https://t.me/exchangeratebot) — The @exchangeratebot Telegram bot checks exchange rates.
+- [Google Search Bot](https://t.me/glegoobot) — The @glegoobot Telegram bot searches Google.
+- [YouTube Bot](https://t.me/youtube) — The @vid bot finds and shares YouTube videos in chats.
+- [nuMatrix](https://codeberg.org/arek/nuMatrix) — Controls third-party requests to prevent ads from malicious URLs, such as embedmovies.org, from appearing. Pay attention to the XHR category, which covers scripts.
+- [uBlock Origin](https://github.com/gorhill/uBlock) — Blocks most ads and pop-ups.
+- [abuse.ch](https://abuse.ch/) — A database of domains and IP addresses used by cybercriminals. Add them to your firewall blocklist or use Portmaster, which already includes the list.
+- [AdAway](https://adaway.org/) — AdAway is an open-source Android ad blocker that works best on rooted devices.
+- [AdGuard](https://adguard-dns.io/pt_br/public-dns.html) — AdGuard includes a browser extension and DNS server with DoH and DoT support for network-wide ad and tracker blocking.
+- [AdNauseam](https://adnauseam.io/) — Built on uBlock Origin, it obscures browsing data and protects against advertising trackers.
+- [AirVPN](https://airvpn.org/buy) — Supports port forwarding for peer-to-peer networking and accepts Monero.
+- [av-comparatives.org](https://av-comparatives.org/) — Antivirus protection scans.
+- [AyuGram](https://t.me/AyuGramReleases) — A noticeable improvement in upload and download speeds on Android devices.
+- [BlockTheSpot](https://github.com/mrpond/BlockTheSpot) — Blocks ads and lets you skip tracks in the Spotify desktop app on Windows.
+- [Blokada 5](https://blokada.org/) — Blokada is an Android app for ad blocking and privacy.
+- [ControlD](https://controld.com/free-dns?freeResolverType=blockMalwareAndAds\&helpPane=dns) — A DNS server similar to AdGuard that blocks ads even inside apps.
+- [Cromite](https://github.com/uazo/cromite) — A Chromium-based browser with Adblock Plus built in.
+- [Dig Deeper](https://digdeeper.club/) — Listed in the Piracy Megathread.
+- [Discord3rdparties](https://github.com/Discord-Client-Encyclopedia-Management/Discord3rdparties) — A directory of unofficial clients, including Revenge for Android and BetterDiscord for PC.
+- [EZblocker](https://github.com/Xeroday/Spotify-Ad-Blocker) — A lightweight Windows executable that blocks and mutes Spotify ads.
+- [Fanboy Annoyances List](https://secure.fanboy.co.nz/fanboy-annoyance_ubo.txt) — Removes pop-ups and other interruptions.
+- [GrapheneOS](https://grapheneos.org/) — Supports Google Pixel phones only, which are uncommon in Brazil. It can fully restrict individual apps' internet access.
+- [Hattered: Post-Malware Cleanup](https://web.archive.org/web/20260529233119/https://mefrraz.github.io/hattered/pages/guides/guia_de_limpeza_pos_infecao.html) — Listed in the Piracy Megathread.
+- [Helium](https://helium.computer/) — Includes a uBlock Origin fork by Raymond Hill. You can use your own instance for browsing services.
+- [Iploggerfilter](https://github.com/piperun/iploggerfilter) — The name describes its function.
+- [IronFox](https://gitlab.com/ironfox-oss/IronFox) — Advanced browser fingerprinting protection with uBlock Origin built in.
+- [IVPN](https://ivpn.net/) — An alternative to Mullvad VPN.
+- [KeePassXC](https://keepassxc.org/) — A tool focused on digital privacy and security.
+- [LegitimateURLShortener](https://raw.githubusercontent.com/DandelionSprout/adfilt/refs/heads/master/LegitimateURLShortener.txt) — Removes tracking parameters from Google, YouTube and other URLs.
+- [LibreWolf](https://librewolf.net/) — Strong anti-fingerprinting protection with no usage telemetry.
+- [LineageOS](https://lineageos.org/) — Supports older phones that no longer receive security updates. Motorola models are the most affordable option in Brazil.
+- [LUKS](https://gitlab.com/cryptsetup/cryptsetup) — A tool focused on digital privacy and security.
+- [Meawfy](https://meawfy.com/) — A search engine for files hosted on Mega.nz.
+- [Mediafire Trend](https://mediafiretrend.com/) — A search tool for MediaFire.
+- [Mendeley Web Importer](https://mendeley.com/reference-management/web-importer) — A tool with the same purpose as Unpaywall.
+- [Mullvad Browser](https://mullvad.net/en/browser) — Private browsing with anti-fingerprinting protection.
+- [Nextcloud](https://nextcloud.com/install) — A tool focused on digital privacy and security.
+- [OISD](https://oisd.nl/) — Prevents your device from connecting to unwanted or malicious domains.
+- [First Steps to Prevent Malware Infections](https://reddit.com/r/Piracy/wiki/browsing_and_downloading_guide) — Listed in the Piracy Megathread.
+- [Pi-hole](https://pi-hole.net/) — Network-wide ad blocking.
+- [Private Internet Access](https://privateinternetaccess.com/) — Supports port forwarding for peer-to-peer networking.
+- [ProtonVPN](https://protonvpn.com/) — Supports port forwarding for peer-to-peer networking.
+- [RestrictedContentDL](https://github.com/bisnuray/RestrictedContentDL) — Run a Docker container locally and enter content IDs in its configuration to download protected content. Original post by u/c5e3.
+- [sandboxie+](https://sandboxie-plus.com/) — A sandbox for lower-powered computers.
+- [Save restricted content bot](https://t.me/Ai1t_src1Bot) — A last resort if tg mirror or tdl cannot save protected content.
+- [Scanbitbot](https://t.me/scanbitbot) — Displays the ID of any channel or group, including private ones.
+- [SMSPVA](https://smspva.com/) — An international virtual number for regional access restrictions. The listing recommends numbers from Romania and the Balkans.
+- [Spotify-Site-Adblocker](https://gist.github.com/Simonwep/24f8cdcd6d32d86e929004013bd660ae) — Blocks ads on the Spotify website.
+- [tdl](https://docs.iyear.me/tdl) — Forward messages from private chats or channels with an automatic fallback. Forward one message at a time.
+- [Tg mirror](https://github.com/viniped/tg_mirror) — Automatically clones channels and groups. Start the script with foward_module.py.
+- [tg-archive](https://github.com/knadh/tg-archive) — Archives groups as static HTML pages on the web.
+- [Thunderbird](https://thunderbird.net/pt-BR) — A reference for projects independent of Mozilla, including Betterbird and Pelton.
+- [tria.ge](https://tria.ge/) — An online testing environment.
+- [TwitchAdSolutions](https://github.com/pixeltris/TwitchAdSolutions) — A GitHub project for removing Twitch ads, with a basic guide.
+- [uBlock Origin](https://ublockorigin.com/) — A tool focused on digital privacy and security.
+- [ublock-hide-yt-shorts](https://github.com/i5heu/ublock-hide-yt-shorts) — Hide YouTube Shorts from your default feed.
+- [uBlockOrigin & uBlacklist Huge AI Blocklist](https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist) — A curated collection of sites that host AI-generated content. Import the raw blocklists on desktop or mobile.
+- [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium) — A tool focused on digital privacy and security.
+- [Unpaywall](https://unpaywall.org/products/extension) — Checks whether the research article you're reading is available to download for free.
+- [VeraCrypt](https://veracrypt.fr/en/Home.html) — A tool focused on digital privacy and security.
+- [Vidsender](https://github.com/viniped/vidsender) — Upload multiple videos at once in an organized batch.
+- [VirusTotal](https://virustotal.com/) — Web services for checking files and URLs.
+- [Waterfox](https://waterfox.com/) — A built-in ad blocker with an option to disable WebRTC connections.
+- [ycombinator.com](https://news.ycombinator.com/news) — A cybersecurity news aggregator. Use a translator to read it.
+
+[↑ Back to contents](#contents)
+
+## Calculations and Conversions
+
+- [Banco Central do Brasil](https://www.bcb.gov.br/conversao) — The Central Bank of Brazil's currency conversion tool.
+- [Mathway](https://www.mathway.com/pt) — Solve math problems in subjects including algebra and calculus.
+- [GeoGebra](https://www.geogebra.org/calculator) — Interactive calculators for algebra, geometry and graphing.
+- [Desmos](https://www.desmos.com/calculator?lang=pt-BR) — Plot graphs and compare equations with adjustable parameters.
+- [Calcule.net](https://www.calcule.net/) — A portal of calculators and simulators for everyday calculations.
+- [Time and Date](https://www.timeanddate.com/date/duration.html) — Calculate the number of days between two dates.
+- [Meta Calculator](https://www.meta-calculator.com/) — An online graphing calculator for exploring equations and functions.
+- [Online Conversion](https://www.onlineconversion.com/) — Convert units across different types of measurement.
+- [A Calculadora](https://acalculadora.com.br/calculadora-de-horas) — Add and subtract hours, minutes and seconds.
+- [WolframAlpha](https://www.wolframalpha.com/) — Answer questions with calculations, graphs and structured data.
+- [OANDA](https://www.oanda.com/currency-converter/pt/) — A Portuguese-language currency converter with historical exchange rates.
+- [Calculadora Online](https://www.calculadora-online.xyz/calculadora-horario.php) — Add or subtract durations in hours and minutes.
+
+[↑ Back to contents](#contents)
+
+
+## Research and Learning
+
+- [Google Imagens](https://images.google.com/) — Search the web for images by keyword or visual reference.
+- [TinEye](https://tineye.com/) — Reverse image search to find other versions of the same image.
+- [wikiHow](https://pt.wikihow.com/P%C3%A1gina-principal) — Illustrated Portuguese-language guides for everyday tasks.
+- [TED](https://www.ted.com) — Video talks on science, culture, technology and society.
+- [Politize!](https://cursos.politize.com.br/) — Courses on political education and citizenship.
+- [DivulgaCandContas](https://divulgacandcontas.tse.jus.br/divulga/#/) — The TSE portal for checking candidates, declared assets and election accounts.
+- [Jusbrasil](https://www.jusbrasil.com.br/home) — Search Brazilian case law, proceedings, legislation and legal texts.
+- [Google Scholar](https://scholar.google.com.br/) — Search academic articles, theses, books and citations.
+- [Google Search Help](https://support.google.com/websearch/answer/2466433?hl=pt-BR) — A guide to filters and operators for more precise searches.
+- [Stellarium Web](https://stellarium.com/sky/) — An interactive sky map with stars, constellations and planets.
+- [ManualsLib](https://www.manualslib.com/) — A library of product manuals searchable by brand and model.
+- [Google Dataset Search](https://datasetsearch.research.google.com/) — Search datasets published by institutions and researchers.
+- [Breathing Information](https://www.reddit.com/r/breathinginformation/) — A Reddit community for video data visualizations.
+- [CuteDrop](https://www.cutedrop.com.br/2014/07/truques-para-usar-a-busca-do-google-de-um-jeito-que-voce-nao-imaginava-que-podia/) — An article with tips for refining Google searches.
+- [Polemic Knowledge](https://bio.site/bepolemic) — Groups sharing courses, movies and documentaries, created to carry on the former Polemic community.
+- [coderprog](https://coderprog.com/) — Mostly English-language courses, with a focus on IT books.
+- [Course Club](https://courseclub.me/) — Online courses, lessons and educational materials.
+- [Course Torrent / DDL CSE](https://cse.google.com/cse?cx=37dfc1f1ac9ef45e7) — Online courses, lessons and educational materials.
+- [Courses - Online](https://t.me/+gHMdPm0z3RFiNmYx) — Download zipped video lessons or stream them directly in Telegram.
+- [Curso em Vídeo](https://cursoemvideo.com/) — Online courses, lessons and educational materials.
+- [Dev Samurai - Acervo](https://t.me/devsamurai_acervo) — Lessons that were available for free on Dev Samurai through December 2025.
+- [Docspedia](https://docspedia.world/signup.php) — Online courses, lessons and educational materials.
+- [Download Cursos Gratis](https://downloadcursos.gratis/) — Use PopUpOFF and disable JavaScript.
+- [Download Cursos Top](https://downloadcursos.top/) — Online courses, lessons and educational materials.
+- [DownloadFreeCourse](https://downloadfreecourse.com/) — Free downloads of paid Udemy courses on programming, IT and other subjects. Torrent links are sometimes available.
+- [Drive de pobre](https://drivedepobre.com/) — A platform for free access to files. Support it by contributing relevant educational materials or money.
+- [ENEM SOLIDÁRIO 2026!⏳📚!](https://t.me/enemsolidario2026) — An active community sharing study materials for Brazil's ENEM exam.
+- [Escola Virtual Gov](https://escolavirtual.gov.br/catalogo) — Online courses, lessons and educational materials.
+- [Eu Capacito](https://eucapacito.com.br/) — Online courses, lessons and educational materials.
+- [Extreme Cursos](https://t.me/Extreme_CursosGratis) — Online courses, lessons and educational materials.
+- [FreeCourseSite](https://freecoursesite.com/) — Free downloads, including torrents, of paid Udemy courses in programming, marketing and IT.
+- [FreeEducationWeb](https://freeeducationweb.com/) — Thousands of courses from providers including Udemy, LinkedIn, Pluralsight and Packt.
+- [GGTE Unicamp](https://moocs.ggte.unicamp.br/) — Online courses, lessons and educational materials.
+- [Hackers do Bem](https://hackersdobem.org.br/) — Online courses, lessons and educational materials.
+- [Handmade Hero](https://guide.handmadehero.org/) — Online courses, lessons and educational materials.
+- [iEstudar](https://iestudar.com/) — Online courses, lessons and educational materials.
+- [Império Cursos](https://t.me/imperiocursos) — A landing page that directs visitors to the official channel.
+- [Integra Univesp](https://apps.univesp.br/integra) — Online courses, lessons and educational materials.
+- [Kultivi](https://app.kultivi.com/) — Online courses, lessons and educational materials.
+- [Aviation Study Materials](https://linktr.ee/aviationPiracy) — Three folders of aviation materials, including practice tests and books for Brazil's ANAC private pilot, commercial pilot and flight attendant exams.
+- [Mente Binária](https://mentebinaria.com.br/cursos) — Online courses, lessons and educational materials.
+- [Meu Pato Clone](https://t.me/+UuFl_e1X01VkODMx) — Online courses, lessons and educational materials.
+- [moodle.ifrs](https://moodle.ifrs.edu.br/course/index.php?categoryid=38) — Online courses, lessons and educational materials.
+- [Mundi](https://mundi.ifsul.edu.br/portal) — Online courses, lessons and educational materials.
+- [Omie.Academy](https://academy.omie.com.br/) — Online courses, lessons and educational materials.
+- [Online Courses](https://online-courses.club/) — Videos on 3D modeling and animation, including a large selection of CG Persia material.
+- [Online Free Course](https://onlinefreecourse.net/) — Online courses, lessons and educational materials.
+- [Persar Cursos](https://pensarcursos.com.br/) — Online courses, lessons and educational materials.
+- [Pimp My Money](https://pimpmymoney.net/) — Online courses, lessons and educational materials.
+- [Math Portal](https://portaldaobmep.impa.br/) — Online courses, lessons and educational materials.
+- [Recode](https://recode.org.br/) — Online courses, lessons and educational materials.
+- [Rumo ao ITA](https://t.me/rumoaoita) — Study materials and a handbook for preparing for the ITA entrance exam from the basics.
+- [Search bot](https://t.me/en_SearchBot) — A replacement for Telegram's limited built-in search, useful for finding hard-to-access files and courses.
+- [SetusCursos](https://setuscursos.com.br/nossos-cursos) — Online courses, lessons and educational materials.
+- [Solidários](https://t.me/GrupoSolidarios) — Online courses, lessons and educational materials.
+- [Tecpop Minas](https://tecpop.mg.gov.br/) — Online courses, lessons and educational materials.
+- [TIC em trilhas](https://ticemtrilhas.org.br/) — Online courses, lessons and educational materials.
+- [UDEMY 24](https://coursesbag.com/) — Easy-to-follow free Udemy courses and tutorials for independent study.
+- [UNA-SUS](https://unasus.gov.br/cursos) — Online courses, lessons and educational materials.
+- [UNIASSELVI](https://portal.uniasselvi.com.br/cursolivre) — Online courses, lessons and educational materials.
+- [WR Educacional](https://wreducacional.com.br/lista-de-cursos) — Online courses, lessons and educational materials.
+- [Tree of Knowledge - Channel](https://t.me/arveduconhecimentu) — Online courses, lessons and educational materials.
+
+[↑ Back to contents](#contents)
+
+
+## Documents and Utilities
+
+- [PrintFriendly](https://www.printfriendly.com/) — Clean up web pages for printing or PDF export.
+- [Sejda](https://www.sejda.com/html-to-pdf) — Convert a web page or HTML code into a PDF.
+- [Smallpdf](https://smallpdf.com/compress-pdf) — Compress PDF documents to reduce file size.
+- [iLovePDF](https://www.ilovepdf.com/pt) — Merge, split, convert and reorder PDF files.
+- [Correios](https://rastreamento.correios.com.br/app/index.php) — Official postal tracking using a shipment code.
+- [Muambator](https://www.muambator.com.br/) — Organize multiple parcels and their tracking updates.
+- [17TRACK](https://www.17track.net/pt) — Track shipments from several international carriers.
+- [URL Decoder](https://www.urldecoder.org/) — Encode or decode special characters in web addresses.
+- [ROT13](https://rot13.com/) — Apply ROT13, a simple letter substitution that offers no secrecy.
+- [Mockaroo](https://www.mockaroo.com/) — Generate tables of fake test data with custom columns.
+- [Rainy Mood](https://www.rainymood.com/) — Play rain sounds for concentration or relaxation.
+- [Space Jam • 1996](https://www.spacejam.com/1996/jam.html) — The original 1996 Space Jam promotional website, with its period design.
+- [PrintWhatYouLike](https://www.printwhatyoulike.com/) — Select which parts of a web page to print.
+- [Flip Text](https://www.toolsbytek.com/flip-text/) — Turn text upside down.
+- [Generate Data](https://generatedata.com/) — Generate dummy data for software testing.
+- [Picasion](https://picasion.com/glitter-maker/) — Create decorative text with animated sparkles.
+- [Bypass All Shortlinks Debloated](https://codeberg.org/gongchandang49/bypass-all-shortlinks-debloated) — Speed up timers and extract destination links from waiting pages such as Linkvertise (formerly adf.ly), daughablelea and stfly-me.
+- [Bypass Paywalls Clean](https://twstalker.com/Magnolia1234B) — A Twitter profile developing a Firefox extension for bypassing paywalls.
+- [Cobalt](https://cobalt.tools/) — Download video or audio from TikTok, Reddit, Twitter and other sites. If the main instance fails on YouTube, try another instance.
+- [SteamDB](https://steamdb.info/extension) — Retrieve DLC information for tools such as CreamAPI, GreenLuma and SmartSteamEmu.
+- [torbox.app](https://torbox.app/) — A partly free seedbox with a 10 GB torrent download limit. The listing advises against buying premium access from seeders because of the cost.
+- [1DM](https://apps2sd.info/idmp/faq) — An Android browser and video downloader for several platforms.
+- [22.Do](https://22.do/pt) — Disposable Outlook, Hotmail and Gmail addresses for short-term needs such as registrations and download links.
+- [9xbuddy](https://9xbuddy.com/) — A media download site for YouTube and other platforms.
+- [adLBypasser](https://greasyfork.org/en/scripts/439469-adlbypasser-v1-6-ouo-io-uii-io-exe-io-bc-vc-adf-ly-more-no-ads/code) — Quickly bypass paid-traffic links.
+- [AdsBypasser](https://adsbypasser.github.io/) — Bypass countdown and "continue to page" ads and avoid advertising pop-ups.
+- [AdvancedRenamer](https://advancedrenamer.com/) — A free alternative to FileBot.
+- [All Debrid](https://alldebrid.com/) — A service similar to Real-Debrid.
+- [anonfile.de](https://anonfile.de/upload) — An alternative if file.kiwi goes offline.
+- [Ant Renamer](https://antp.be/software/renamer) — Quickly manage strings in bulk, for example when working with Plex.
+- [ArchiveIs](https://archive.is/) — Listed in the Piracy Megathread.
+- [Arroxy](https://github.com/antonio-orionus/Arroxy) — A free, open-source yt-dlp interface for Windows, macOS and Linux. Download videos, audio, playlists, channels and subtitles from YouTube and other supported sites, with SponsorBlock support.
+- [Better xCloud](https://github.com/redphx/better-xcloud) — A userscript that improves Xbox Cloud (Xbox Game Pass) and Remote Play in browsers.
+- [Black Flag Archives](https://blackflagarchives.com/) — Listed in the Piracy Megathread.
+- [Borderless Gaming](https://github.com/Codeusa/Borderless-Gaming) — Play games in a borderless window for quicker switching between apps.
+- [BrainlyBypassPaywall](https://gitlab.com/Dwyriel/Greasyfork-Scripts/-/tree/main/BrainlyBypassPaywall?ref_type=heads) — Reset Brainly's daily counter to bypass its daily-limit paywall.
+- [Bulk Renamer Utility](http://bulkrenameutility.co.uk/) — Another tool for quickly renaming files.
+- [Bypass-vip](https://bypass.vip/) — Another bypass tool with the same function.
+- [CapFrameX](https://github.com/CXWorld/CapFrameX?tab=readme-ov-file) — Uses the RivaTuner overlay to capture frame rates during gameplay. RTSS acts only as a provider here; the full program is not installed.
+- [Cat-Catch](https://github.com/xifangczy/cat-catch/blob/master/README_en.md) — Cat-catch is a Chinese browser extension that filters, displays and plays page media as it loads.
+- [catbox.moe](https://catbox.moe/) — Upload videos in WebM or MP4 and images. EXE, SCR, CPL, DOC and JAR files are not accepted.
+- [Cleverget All-In-One](https://cleverget.org/) — A PC video downloader free for personal use, with modes tailored to Netflix, Amazon Prime and Apple TV.
+- [Clonezilla](https://clonezilla.org/) — Create and fully back up system partitions to a USB drive. An explanatory video is included.
+- [CocoCut](https://cococut.net/locales/pt-br) — Download files in formats including MP4, MP3 and AAC, with a focus on Edge and Chromium.
+- [Convertidor.mx](https://convertidor.mx/pt-br) — A free online MP4-to-MP3 converter in early development. For 320 kbps YouTube or TikTok audio, paste a video downloaded from another platform.
+- [CrackingX](https://crackingx.com/) — Combo lists and streaming accounts.
+- [Côc Côc](https://coccoc.com/) — A free Vietnamese browser that downloads videos and other content from Hotmart and Kiwify on desktop only.
+- [Dash-MPD-File](https://github.com/emarsden/dash-mpd-cli) — A command-line utility for downloading media from MPD (MPEG-DASH) manifests.
+- [Debrid Media Manager](https://github.com/debridmediamanager/debrid-media-manager?tab=readme-ov-file) — Shows which files are cached on Real-Debrid.
+- [Downie](https://software.charliemonroe.net/downie) — An OS X downloader supporting multiple content hosts beyond YouTube.
+- [DownThemAll](https://github.com/downthemall/downthemall) — A tool for bulk downloading large files, whether protected or unprotected.
+- [Ezmp3](https://ezmp3.co/) — EzMP3 is an ad-free YouTube-to-MP3 converter for videos up to 12 hours long. Trim audio and choose a bitrate from 64 to 320 kbps.
+- [FastForward](https://github.com/FastForwardTeam/FastForward) — An open-source browser extension for bypassing waiting and action-gated pages, including show.co and sub2unlock.com, as well as redirect trackers such as bit.ly and t.co.
+- [Faugus Launcher](https://github.com/Faugus/faugus-launcher) — An extra compatibility layer for .NET and other Microsoft libraries on Unix, using Proton GE and Winetricks for cracked games.
+- [FeedFlow](https://feedflow.dev/) — An open-source RSS reader for Android and desktop. Follow websites and YouTube channels without an account.
+- [FetchV](https://fetchv.net/pt-br) — FetchV downloads videos directly in your browser.
+- [file.kiwi](https://file.kiwi/) — Host files for up to 90 hours, with no upload limit.
+- [file.pizza](https://file.pizza/) — Secure peer-to-peer file transfers for sending individual files quickly.
+- [Filebot](https://filebot.net/) — Rename media files to a naming scheme you define. The license costs US$6 per year.
+- [Filedot](https://filedot.to/) — Cloud hosting similar to MEGA.
+- [Free-games-claimer](https://github.com/vogler/free-games-claimer) — Automatically claim free games from the Epic Games Store.
+- [Freedium](https://freedium.cfd/) — Removes paywalls on Medium only.
+- [G4F](https://g4f.dev/) — Run Antigravity and OpenRouter models through a local setup. Some providers, such as Azure, require an API key for g4f.client.
+- [gallery-dl](https://github.com/mikf/gallery-dl) — gallery-dl is a command-line tool for downloading image galleries from Pinterest, Reddit, Imgur and Twitter.
+- [GameMode](https://github.com/FeralInteractive/gamemode) — A Linux optimization approach for games that reduces CPU/GPU processing demands. See the original mastercomfig thread.
+- [getedumail](https://getedumail.com/) — The same concept as 22.Do, for educational institutions' email addresses.
+- [Goldberg Emulator](https://github.com/Detanup01/gbe_fork) — A Steam emulator for your own games or clean Steam files shared in cs.rin.ru's Steam Content Sharing subforum.
+- [Hax.co.id](https://hax.co.id/create-vps) — A community service used in China to bypass the firewall. Speeds may drop substantially.
+- [HTTP Injector](https://httpinjector.com/) — Listed in the Piracy Megathread.
+- [Instaloader](https://instaloader.github.io/) — Download Instagram metadata, videos and photos without signing in. Restricted and private accounts are not supported.
+- [instant.io](https://instant.io/) — A service similar to file.pizza.
+- [IPFS](https://github.com/ipfs/ipfs-desktop/releases) — Serves files that can be cached temporarily or pinned for long-term storage. Access them through your own node or through gateways.
+- [Katomart](https://github.com/katomaro/katomart) — A tool in development for downloading videos from online learning platforms. The listing cites Article 184 of Brazil's Penal Code in support of private copying.
+- [KickNoSub](https://github.com/Enmn/KickNoSub/tree/main/extension) — Like twitch-dl, but for kick.com. Use your preferred extension.
+- [Kotas](https://kotas.com.br/servico/kotas) — Share logins for Udemy, Babbel, Proton VPN, CapCut and Canva Pro with other web users.
+- [LanXchange](https://github.com/tfg13/LanXchange) — Transfer files between a PC and smartphone over local Wi-Fi without internet access.
+- [Leech Master](https://t.me/leechmaster_bot) — A Telegram bot for downloading NitroFlare files up to 100 MB without a premium account. The affiliate program offers additional credits.
+- [leechpremium](https://leechpremium.net/) — A free download service offering access to premium downloads.
+- [Linksnappy](https://linksnappy.com/) — An aggregator for extracting files from multiple cloud storage services.
+- [Linux Crack Tips](https://reddit.com/r/LinuxCrackSupport) — A subreddit for technical support with cracked games on Linux.
+- [Litterbox](https://litterbox.catbox.moe/) — Similar to catbox.moe, with a higher limit of 1 GB.
+- [LocalSend](https://github.com/localsend/localsend) — A private, secure, cross-platform tool designed to be easy to use.
+- [Ludusavi](https://github.com/mtkennerly/ludusavi) — Ludusavi backs up PC game saves. Written in Rust, it works across platforms and supports multiple game stores.
+- [Marreta](https://marreta.pcdomanual.com/) — Listed in the Piracy Megathread.
+- [Media Downloader](https://github.com/mhogomchungu/media-downloader) — A simple wrapper for wget, you-get, svtplay-dl, lux and safaribooks. The official wiki explains how to install other extensions manually as JSON packages.
+- [Mega Debrid](https://mega-debrid.eu/) — A service similar to Real-Debrid.
+- [Megabasterd](https://github.com/tonikelope/megabasterd) — A guide to bypassing MEGA's usage quota through proxies. The listing describes a 5 Gbps limit over six hours.
+- [MPMux](https://mpmux.com/pt) — Download videos in HLS, M3U8, MP4 and WebM, with several recording modes and extra features.
+- [NetMod VPN Client](https://sourceforge.net/projects/netmodhttp) — Listed in the Piracy Megathread.
+- [NoiseCloud](https://github.com/unlucas-br/noisecloud) — Use YouTube as a storage drive by embedding files of any format inside videos.
+- [offcloud.com](https://offcloud.com/) — A service similar to Real-Debrid that also supports Usenet downloads.
+- [OmniGet](https://github.com/tonhowtf/omniget) — Extract courses from Hotmart, Udemy, Kiwify, Teachable and six other platforms. Sign in once to download full lessons with attachments and descriptions.
+- [OnionShare](https://onionshare.org/) — Similar in concept to IPFS, with a self-hosted .onion site for anonymous file transfers over Tor.
+- [OpenClaude](https://github.com/Gitlawb/openclaude) — A reimplementation of leaked Claude Code source, supporting paid and free models from OpenAI, Alibaba, Anthropic and Google Gemini, among others.
+- [Oracle Cloud Free Tier](https://oracle.com/br/cloud/free) — A Linux server with 4 cores and 24 GB of RAM. Credit card verification requires at least R$600 in available credit; the listing mentions Inter Global and Mercado Pago cards. A guide is included.
+- [Pairdrop](https://pairdrop.net/) — Local file sharing in your browser, inspired by Apple AirDrop and forked from Snapdrop.
+- [Parabolic](https://github.com/NickvisionApps/Parabolic) — Another yt-dlp frontend for Unix and Windows.
+- [PocketPal](https://github.com/a-ghorbani/pocketpal-ai) — Store LLMs on your phone and interact with them offline.
+- [Premiumize](https://premiumize.me/) — A service similar to Real-Debrid that also supports Usenet downloads.
+- [ProtonDB](https://protondb.com/) — A database of games that do or do not run on Linux distributions.
+- [pyVideoTrans](https://en.pyvideotrans.com/) — Like Legen, it uses Whisper to embed hardcoded subtitles in videos. It can also dub and automatically synchronize speech, with better performance on more capable hardware.
+- [Rclone](https://github.com/rclone/rclone) — A command-line tool for transferring cracked game saves to the cloud.
+- [Real Debrid](https://real-debrid.com/) — An online service that downloads torrents and files from premium hosts such as MediaFire and Uploadly to its servers for later download.
+- [Remove paywall](https://removepaywall.com/) — Listed in the Piracy Megathread.
+- [Rename My TV Series 2](https://tweaking4all.com/home-theatre/rename-my-tv-series-v2) — A free alternative to FileBot.
+- [RetroReversing](https://retroreversing.com/) — Reverse-engineering articles focused on backward compatibility.
+- [RetroSix Wiki](https://retrosix.wiki/) — Clear explanations of how retro consoles work and how to repair them.
+- [Save Terabox Videos](https://t.me/TeraboxDownloader_aBot) — Removes Terabox's download speed limit.
+- [ScreamAPI](https://github.com/acidicoala/ScreamAPI) — A DLC unlocker for Epic Online Services. It works only with games you own, while multiplayer and achievements remain functional.
+- [ShareDrop.io](https://sharedrop.io/) — A service similar to file.pizza.
+- [Simplaza-org](https://simplaza.org/) — A download site for Microsoft Flight Simulator 2020 add-ons, aircraft and scenery.
+- [Skip Redirect](https://github.com/sblask-webextensions/webextension-skip-redirect) — Extracts the final URL from intermediary sites.
+- [Smart Online Fix](https://github.com/BadKiko/steam-online-fix-launcher) — Launch and organize online-fix-me games on Linux.
+- [Smry](https://smry.ai/) — Listed in the Piracy Megathread.
+- [snapdrop.net](https://snapdrop.net/) — A service similar to file.pizza.
+- [SocksLite](https://sockslite.com/) — Listed in the Piracy Megathread.
+- [SorryWatermark](https://sorrywatermark.com/video-watermark-remover-free) — A filter for blurring watermarks in videos.
+- [SSHconnect](https://sshconect.com.br/) — Listed in the Piracy Megathread.
+- [STEAM7](https://t.me/steamiq) — Steam accounts.
+- [SteamEmuUtility](https://github.com/turusudiro/SteamEmuUtility) — A Playnite launcher extension for running GreenLuma and SmartSteamEmu.
+- [Steamless](https://github.com/atom0s/Steamless) — Removes SteamStub DRM from Steam game executables that contain it. It can be used alongside a Steam emulator when the emulator alone is insufficient.
+- [StreamFab](https://streamfab.com/) — A tool for direct downloads from streaming platforms, including Globoplay, Disney+ and HBO Max. The listing credits a post by u/The_Dukes_Of_Hazzard.
+- [SyncThing](https://syncthing.net/) — Share files and folders between computers, with shared folders synced automatically across devices.
+- [Tailscale](https://tailscale.com/) — Access your computer remotely without opening router ports.
+- [Take-me-to-space](https://take-me-to.space/) — Host images. Registration is required.
+- [The Cutting Room Floor](https://tcrf.net/The_Cutting_Room_Floor/pt-br) — Research unused or removed content from older games.
+- [Torrent Mirror](https://torrentmirror.net/) — Listed in the Piracy Megathread.
+- [TorrentBay](https://torrentbay.to/) — Listed in the Piracy Megathread.
+- [TTM](https://t.me/TTMlogsBot) — A bot that collects user credentials from various sites.
+- [TubeDigger](https://tubedigger.com/) — A file converter that can download SubRip subtitles and, in some cases, Hotmart videos.
+- [TurboScribe](https://matheusbach.github.io/legen) — Create subtitle files for videos. Legen runs with Google Colab, so no dedicated app is needed.
+- [twitch-dl](https://github.com/ihabunek/twitch-dl) — Twitch Downloader is a free tool for retrieving subscriber-only VODs.
+- [Udemy Downloader](https://github.com/Puyodead1/udemy-downloader) — Downloads DRM-protected Udemy videos in some cases, similar to TubeDigger.
+- [ultra.cc](https://ultra.cc/) — The basic plan lists 1 to 50 Gbps of bandwidth. Set a seeding limit in qBittorrent to avoid affecting other users.
+- [Uploaded Premium Link](https://uploadedpremiumlink.net/) — A link generator for several premium file hosts.
+- [Vdownloaders](https://scribd.vdownloaders.com/) — View and download Scribd documents without signing in or having a premium account.
+- [Video Downloader Professional](https://chromewebstore.google.com/detail/video-downloader-professi/elicpjhcidhpjomhibiffojpinpmmpil?hl=en) — A Chrome extension for downloading and scraping media from multiple domains.
+- [Video DownloadHelper](https://downloadhelper.net/) — Pin the extension and play a video. It detects the stream and offers several download qualities.
+- [Voicebox Studio](https://voicebox.sh/) — Clone a voice in seconds with Qwen TTS using a local file, ambient audio or your microphone.
+- [wetransfer.com](https://wetransfer.com/) — Send self-expiring links to files up to 2 GB.
+- [whatbox.ca](https://whatbox.ca/plans) — A US-based server with more traffic than the Ultra seedbox, described as a good option for Brazilian users.
+- [Wii U Downloader](https://github.com/Xpl0itU/WiiUDownloader/releases/tag/v2.66) — Download Wii U NUS games directly from Nintendo's servers. The tool is updated almost daily, unlike USB Helper.
+- [Wii U USB Helper](https://github.com/FailedShack/USBHelperInstaller/releases) — A game downloader for Cemu. Enter titlekeys.ovh in the "For Wii U" field.
+- [Winlator-Ludashi](https://github.com/StevenMXZ/Winlator-Ludashi) — An Android fork of Wine's emulator with additional features.
+- [Xinyu Store](https://xinyustore.com/) — Shared subscriptions to Alura, Qconcursos and Estratégia at lower prices.
+- [xkcd949.com](http://xkcd949.com/) — A service similar to file.pizza.
+- [ytDownloader](https://github.com/aandrew-me/ytDownloader) — A graphical app for downloading video and audio tracks from hundreds of thousands of sites.
+
+[↑ Back to contents](#contents)
+
+
+## Trackers and Directories
+
+- [Alternativas ao STREMIO](https://reddit.com/r/pirataria/comments/1rk440m/alternativas_ao_stremio) — A community guide by u/EltonR94.
+- [Bitmagnet](https://bitmagnet.io/setup/installation.html) — An MIT-licensed BitTorrent indexer, DHT tracker and torrent search engine.
+- [BT4G](https://bt4g.org/) — A DHT-based way to find and download torrents.
+- [BTDigg](https://btdig.com/) — A BitTorrent DHT search engine that collects metadata and returns magnet links instead of hosting files.
+- [EXT Torrents](https://ext.to/) — A versatile magnet search engine for quick downloads across media genres.
+- [Internet Archive](https://archive.org/) — A nonprofit library with millions of free books, movies, recordings and other files.
+- [TRaSH Guides](https://trash-guides.info/) — Learn to set up a media server, organize folders in the *arr ecosystem and configure qBittorrent.
+- [1337x](https://1337x.to/home) — A large torrent collection hosting releases from several well-known repackers and crackers.
+- [4get](https://4get.ca/instances) — With Yandex selected, DRM-related browsing results remain visible. Use a nonofficial instance to avoid frequent CAPTCHAs.
+- [If Only I Could Translate Content in Real Time!](https://phtn.app/post/lemmy.dbzer0.com/4186580) — A community guide by u/Dreadwhole.
+- [AlphaRatio](https://alpharatio.cc/) — A general-purpose tracker that opens registration annually.
+- [Amigos Share Club](https://cliente.amigos-share.club/) — A general-content UNIT3D tracker active since 2019, among Brazil's oldest after BJ.
+- [Animebytes](https://animebytes.tv/) — A large anime archive with strong retention, though less organized than many other major trackers.
+- [AudioNews](https://audionews.org/) — AudioNews is a torrent tracker for music producers.
+- [AvistaZ](https://avistaz.to/) — Focuses on Asian media in its original language, including dramas. Discord announces when registration opens.
+- [BakaBT](https://bakabt.me/) — A long-running anime tracker known for retention, with a smaller catalog than AB or Nyaa. Entry requires an interview.
+- [Bitsearch](https://bitsearch.to/) — An advanced search tool that collects torrent filenames, sizes and magnet links. Its torrents have plenty of seeders.
+- [Brasil Japão Share](https://bj-share.info/) — A general-content tracker active since 2002, described as Brazil's longest-standing. It began as a warez site and moved to private torrents in 2016.
+- [Brasil Tracker](https://brasiltracker.org/index.php) — A general-content Gazelle tracker active since 2018, part of the Brazilian tracker trio alongside ASC and BJ.
+- [CapybaraBR](https://capybarabr.com/register) — A general-content UNIT3D tracker launched in March 2024 by members with experience in the Brazilian scene.
+- [Como aplicar o patch ReVanced no YouTube.](https://phtn.app/post/lemmy.dbzer0.com/2897980) — A community guide by u/Heus-Sueh.
+- [Como ativar o Windows 10 e 11](https://reddit.com/r/pirataria/s/eaNUQ4V21B) — A community guide by u/Ozamatheus.
+- [How to Download Games Using 1337x and TorrentGalaxy](https://phtn.app/post/lemmy.dbzer0.com/2903152) — A community guide by u/Heus-Sueh.
+- [How to Play Denuvo-Protected Games Offline for Free](https://reddit.com/r/pirataria/comments/1lsnswb/como_jogar_jogos_com_denuvo_drm_offline_gratuito?share_id=FMajA2wQvfeSRY_w8xv4C) — A community guide by u/Eduardo1502.
+- [How to Pirate Books](https://phtn.app/post/lemmy.dbzer0.com/1808349) — A community guide by u/Hittstain.
+- [How to Pirate Manga and Comics](https://phtn.app/post/lemmy.dbzer0.com/1923254) — A community guide by u/Hittstain.
+- [How to Use Private DNS on Android to Block Ads and Access Censored Sites](https://reddit.com/r/pirataria/comments/1ip6236/como_trocar_o_dns_no_windows_e_android) — A community guide by u/YuriRosas.
+- [CopyrightBR](https://t.me/CopyrightBR) — News and releases from the Brazilian piracy scene, including notices about open warez sites and trackers.
+- [Deck Pirata](https://t.me/trackerslist) — A channel dedicated to tracker information. See the important note.
+- [DigitalCore](https://digitalcore.club/signup) — A general-purpose tracker that's easy to learn, though it lacks some cutting-edge content.
+- [Extremlymtorrents](https://extremlymtorrents.ws/) — A Romanian semi-private general-purpose tracker.
+- [FileList](https://filelist.io/login.php?returnto=%2F) — A general-content tracker with good seeds and internal releases. A useful intermediate option.
+- [FileWarez](https://filewarez.com.br/) — Movies, TV series, games and software. Invitation required.
+- [GazelleGames](https://gazellegames.net/) — Described as the world's largest video game tracker, GazelleGames is accessible through OPS or RED. Both require PU status and an account at least three months old.
+- [HD-Torrents](https://hd-torrents.org/register.php) — Movies and TV series, with an option to pay for an invitation.
+- [iDope](https://idope.se/) — Search a large KAT tribute collection anonymously. Users are not tracked and IP addresses are removed.
+- [Public Brazilian Movie and TV Index for Prowlarr](https://reddit.com/r/pirataria/comments/1o4awqj/index_p%C3%BAblico_e_brasileiro_para_filmes_e_s%C3%A9ries) — A community guide by u/dougppaz\_.
+- [Minecraft Launcher Features and Security](https://reddit.com/r/pirataria/s/Uig8dZ3aKa) — A community guide by M1chelon.
+- [InstallGentoo](https://igwiki.lyci.de/wiki/Private_trackers) — A page by <u>g</u> covering the history of the tracker scene in detail, with practical tips.
+- [IPTorrents](https://iptorrents.com/signup.php) — A general-purpose tracker offering paid invitations. It cannot be used to get invites to other trackers because it is blacklisted by r/OpenSignups.
+- [JPopsuki](https://jpopsuki.eu/) — No recruitment at present.
+- [Knaben Database](https://knaben.org/) — Brings together torrents through a multi-tracker indexing tool.
+- [LearnFlakes](https://learnflakes.net/) — A tracker focused on IT courses. No recruitment at present.
+- [LimeTorrents](https://limetorrents.lol/) — A peer-to-peer file-sharing service with music, video and software files.
+- [Locadora](https://locadora.cc/) — High-quality movies, TV series and anime. Active since December 2022, with selective release standards.
+- [Lumpysoft](https://lumpysoft.com/) — Automatically finds Google search dorks, useful for locating PDFs, EPUBs and other documents.
+- [Milkie](https://milkie.cc/) — A general-purpose tracker on r/OpenSignups' banned list because registration is almost always open.
+- [Nebulance](https://nebulance.io/) — TV series accessible through MAM. The only requirement listed is PU status.
+- [OnlyEncodes+](https://onlyencodes.cc/application) — x265 and AV1 encodes for streaming. A growing P2P tracker with near-daily freeleech tokens.
+- [Orpheus](https://orpheus.network/) — A music-focused tracker. OPS can also be accessed through MAM if you prefer to skip the interview or its long wait.
+- [Otther](https://otther.org/) — Movies, TV series, games and software. Invitation required.
+- [Plusteca](https://plusteca.com/register) — A general-content UNIT3D tracker founded by former TcS members. Described as the smallest Brazilian tracker at the time of writing.
+- [predb.me](https://predb.me/) — A scene release tracker.
+- [predb.net](https://predb.net/) — A scene release tracker.
+- [predb.org](http://predb.org/) — A scene release tracker.
+- [Private Trackers Spreadsheet](https://hdvinnie.github.io/Private-Trackers-Spreadsheet) — A comprehensive list covering nearly all private trackers in use online.
+- [RARBG Dump Index](https://rarbgdump.com/) — Preserves the defunct RARBG index and adds new and old public trackers.
+- [Redacted](https://interviewfor.red/en/index.html) — A music-focused forum used for official recruitment by many international private trackers.
+- [Samaritano](https://samaritano.cc/) — A general-content UNIT3D tracker with an active community and a section dedicated to entertainment.
+- [Scene-RLS RELEASES](https://scene-rls.net/releases/index.php) — Current information relevant to each type of media release.
+- [Secret Cinema](https://secret-cinema.pw/) — A cult film tracker accessible through MAM with VIP status, 50 GB uploaded and an account at least six months old.
+- [Share Flash](https://shareflash.xyz/) — Movies and cartoons. Open for registration.
+- [Sktorrent](https://sktorrent.org/) — A semi-private gaming tracker. Registration is always open and required.
+- [snowfl](https://snowfl.com/) — A torrent aggregator that finds software, movies, games, e-books, TV shows and music through other torrent search services.
+- [SpeedApp](https://speedapp.io/) — A Romanian movie and TV tracker. Seeding is required for two days, and PUs can create public channels in its subforums.
+- [srrdb.com](http://srrdb.com/) — A scene release tracker.
+- [Automated Home Streaming (Sonarr, Radarr and Plex)](https://reddit.com/r/pirataria/s/xzkgWdj1E1) — A community guide by u/lolado06.
+- [Tela de Cinema](https://teladecinema.forumeiros.com/) — Movies and TV. Open for registration.
+- [TheToonZ](https://thetoonz.com/) — Classic and new cartoons, including local productions. Invitation required.
+- [Toca Share](https://tocashare.biz/register) — A general-content UNIT3D tracker founded in January 2024. Internal disagreements led part of the team to start Plusteca.
+- [Torrent Downloads](https://torrentdownloads.pro/) — A large torrent catalog spanning several media types, with plenty of seeders.
+- [Torrentfreak](https://torrentfreak.com/) — A news portal covering copyright, privacy and file sharing.
+- [TorrentLeech](https://torrentleech.org/) — A sought-after private tracker with torrents across categories and frequent invitations for users.
+- [TorrentSeeker](https://torrentseeker.com/) — An aggregator that searches popular torrent sites and other specific addresses.
+- [UnCopy Group](https://t.me/UnCopyGroup) — A group for sharing material and discussing trackers, warez and Usenet, whether the source is P2P or the scene.
+- [Usina Virtual](https://usinavirtual.com/) — Movies, TV series, games and software since 2004. Invitation required.
+- [Using Autobrr to Automatically Download New Tracker Releases](https://copyrightbr.com/CFPpqO-yjNL) — A useful community guide and post.
+- [Warez Directory](https://94fbrdl.com/) — A directory of the most active international warez sites.
+- [xrel.to/releases.html](https://xrel.to/releases.html) — A scene release tracker.
+
+[↑ Back to contents](#contents)
