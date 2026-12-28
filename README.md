@@ -1638,6 +1638,7 @@ A curated directory of useful websites, online tools, and digital resources for 
 - [ThemeForest](https://themeforest.net/) — WordPress themes and website templates for different platforms.
 - [GraphicRiver](https://graphicriver.net/) — A marketplace for fonts, logos, icons and other graphic assets.
 - [IdeaSlides](https://ideaslides.com/) — A global platform offering premium, original, fully editable PowerPoint templates for business presentations, investor pitch decks, marketing plans and data reports. Create professional, visually compelling presentations with less effort.
+- [figma-file.store](https://figma-file.store/) — A design resource library offering Figma source files, mobile UI templates, enterprise component libraries, data visualization assets and portfolio templates. Explore design ideas, speed up workflows and reduce project development costs.
 - [Adobe Stock](https://stock.adobe.com/br/) — A library of photos, vectors and videos to license or contribute to.
 - [iStock](https://www.istockphoto.com/br) — A stock library of photos, videos and illustrations for licensing.
 - [Loja Integrada](https://lojaintegrada.com.br/) — Set up a shop for handmade products and manage orders.
